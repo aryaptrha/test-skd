@@ -1,0 +1,342 @@
+[
+  {
+    "id": "tiu-011",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Sebuah proyek direncanakan selesai dalam 60 hari oleh 24 pekerja yang berkemampuan sama. Setelah 20 hari bekerja, ternyata baru seperempat bagian proyek yang selesai. Agar proyek tetap selesai tepat pada hari ke-60, pimpinan proyek menambah sejumlah pekerja dengan kemampuan yang sama sejak hari ke-21.\nJumlah pekerja tambahan yang diperlukan adalah ... orang.",
+    "options": [
+      {
+        "key": "A",
+        "text": "3"
+      },
+      {
+        "key": "B",
+        "text": "16"
+      },
+      {
+        "key": "C",
+        "text": "12"
+      },
+      {
+        "key": "D",
+        "text": "18"
+      },
+      {
+        "key": "E",
+        "text": "36"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Kemampuan kerja sebenarnya: 24 pekerja selama 20 hari = 480 pekerja-hari menghasilkan 1/4 proyek, sehingga seluruh proyek = 480 × 4 = 1.920 pekerja-hari. Sisa pekerjaan = 3/4 × 1.920 = 1.440 pekerja-hari. Sisa waktu = 60 − 20 = 40 hari, sehingga pekerja yang dibutuhkan = 1.440 ÷ 40 = 36 orang. Tambahan = 36 − 24 = 12 orang. Pengecoh 3: memakai rencana awal (24 × 60 = 1.440 total), sisa 1.080 ÷ 40 = 27 orang, tambahan 3, padahal kemajuan nyata menunjukkan beban proyek lebih besar. Pengecoh 36: lupa mengurangi 24 pekerja yang sudah ada. Pengecoh 16: perbandingan berbalik nilai dipakai terbalik (24 × 40 ÷ 60). Pengecoh 18: mengalikan 24 dengan 3/4 tanpa memperhitungkan sisa waktu.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-012",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Sebuah bak kosong berkapasitas 1.400 liter diisi oleh pipa A dengan debit 30 liter/menit dan pipa B dengan debit 20 liter/menit. Kedua pipa dibuka bersamaan pada menit ke-0. Setelah 12 menit, sebuah pipa pembuangan C dengan debit 15 liter/menit dibuka (pipa A dan B tetap terbuka). Sepuluh menit kemudian, pipa B ditutup, sedangkan pipa A dan C tetap terbuka sampai bak tepat penuh.\nWaktu total sejak pipa A dan B pertama kali dibuka hingga bak penuh adalah ... menit.",
+    "options": [
+      {
+        "key": "A",
+        "text": "52"
+      },
+      {
+        "key": "B",
+        "text": "30"
+      },
+      {
+        "key": "C",
+        "text": "37"
+      },
+      {
+        "key": "D",
+        "text": "42"
+      },
+      {
+        "key": "E",
+        "text": "92"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Tahap 1 (0-12 menit): A + B = 50 L/menit, 12 × 50 = 600 liter. Tahap 2 (10 menit): A + B - C = 50 − 15 = 35 L/menit, 10 × 35 = 350 liter, total 950 liter. Tahap 3: B ditutup, debit bersih = 30 − 15 = 15 L/menit. Sisa = 1.400 − 950 = 450 liter, waktu = 450 ÷ 15 = 30 menit. Total = 12 + 10 + 30 = 52 menit. Pengecoh 30: hanya menjawab waktu tahap terakhir. Pengecoh 37: pada tahap 3 pipa C lupa dihitung (450 ÷ 30 = 15 menit). Pengecoh 42: pada tahap 2 pipa C dianggap belum mempengaruhi (debit 50, volume 1.100, sisa 300 ÷ 15 = 20 menit) lalu dijumlah 12 + 10 + 20. Pengecoh 92: air tahap 1 dan 2 tidak dihitung pada tahap 3 (1.050 ÷ 15 = 70 menit) sehingga diperoleh 12 + 10 + 70.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-013",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Huruf-huruf pada kata SEMARANG disusun kembali menjadi susunan delapan huruf (susunan tidak harus bermakna). Dua susunan dianggap sama jika urutan hurufnya sama.\nBanyak susunan yang tidak memiliki dua huruf vokal bersebelahan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "2400"
+      },
+      {
+        "key": "B",
+        "text": "7200"
+      },
+      {
+        "key": "C",
+        "text": "3600"
+      },
+      {
+        "key": "D",
+        "text": "14400"
+      },
+      {
+        "key": "E",
+        "text": "20160"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Vokal: E, A, A (3 huruf). Konsonan: S, M, R, N, G (5 huruf berbeda). Langkah 1: susun konsonan, 5! = 120 cara. Langkah 2: lima konsonan membentuk 6 celah (termasuk ujung); pilih 3 celah berbeda untuk vokal agar tidak bersebelahan, C(6,3) = 20 cara. Langkah 3: isi tiga celah dengan E, A, A; karena dua A identik, ada 3!/2! = 3 cara. Total = 120 × 20 × 3 = 7200. Pengecoh: 14400 muncul jika kedua A dianggap berbeda (6 cara, bukan 3); 20160 adalah semua susunan 8!/2! tanpa syarat; 2400 lupa mengatur ulang E dan A di celah (120 × 20); 3600 memakai 5 celah (lupa celah ujung kedua) yaitu 120 × C(5,3) × 3 = 3600.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-014",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Sebuah kotak berisi 4 bola merah, 3 bola biru, dan 3 bola hijau. Bola-bola hanya dibedakan menurut warnanya, tetapi setiap bola memiliki peluang terambil yang sama. Tiga bola diambil sekaligus secara acak.\nPeluang terambil tepat dua bola yang berwarna sama (dan bola ketiga berwarna lain) adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "30%"
+      },
+      {
+        "key": "B",
+        "text": "60%"
+      },
+      {
+        "key": "C",
+        "text": "70%"
+      },
+      {
+        "key": "D",
+        "text": "35%"
+      },
+      {
+        "key": "E",
+        "text": "65%"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Banyak cara mengambil 3 dari 10 bola = C(10,3) = 120. Hitung kejadian tepat dua sewarna per warna. Merah: C(4,2) × 6 bola non-merah = 6 × 6 = 36. Biru: C(3,2) × 7 bola non-biru = 3 × 7 = 21. Hijau: C(3,2) × 7 = 21. Total = 78. Peluang = 78/120 = 0,65 = 65%. Pengecoh: 70% adalah peluang paling sedikit dua sewarna (menyertakan 6 kasus tiga bola sewarna); 30% adalah peluang ketiga bola berbeda warna (4×3×3 = 36 dari 120); 35% muncul jika kasus merah terlupa (42/120); 60% muncul jika bola ketiga untuk pasangan biru dan hijau dihitung dari 6 bola, bukan 7 (36+18+18 = 72).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-015",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Seorang pedagang membeli 200 kg beras dengan harga Rp10.000 per kg. Sebanyak 10% dari beras yang dibeli rusak sehingga tidak dapat dijual. Dari beras yang masih baik, 120 kg dijual dengan untung 25% dari harga beli per kg, dan sisanya dijual dengan rugi 20% dari harga beli per kg.\nTotal uang hasil penjualan beras tersebut adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp2.140.000"
+      },
+      {
+        "key": "B",
+        "text": "Rp2.000.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp1.800.000"
+      },
+      {
+        "key": "D",
+        "text": "Rp1.980.000"
+      },
+      {
+        "key": "E",
+        "text": "Rp2.100.000"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Beras rusak = 10% × 200 = 20 kg, sehingga beras baik = 180 kg. Bagian pertama 120 kg dijual dengan harga 10.000 × 1,25 = Rp12.500 per kg, hasilnya 120 × 12.500 = Rp1.500.000. Sisanya 180 − 120 = 60 kg dijual rugi 20% dari harga beli, yaitu 10.000 × 0,8 = Rp8.000 per kg, hasilnya 60 × 8.000 = Rp480.000. Total = 1.500.000 + 480.000 = Rp1.980.000. Pengecoh Rp2.140.000 muncul bila beras rusak diabaikan sehingga sisanya dianggap 80 kg (1.500.000 + 640.000). Rp2.000.000 muncul bila untung 25% dan rugi 20% dianggap saling meniadakan. Rp1.800.000 muncul bila 180 kg dianggap dijual sebesar harga beli. Rp2.100.000 muncul bila rugi 20% dihitung dari harga jual Rp12.500 (60 × 10.000 = 600.000), padahal dasarnya harga beli.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-016",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Dani menyimpan uang Rp25.000.000 di sebuah deposito dengan bunga majemuk 10% per tahun. Setiap akhir tahun, bunga yang diperoleh dikenai pajak 20% dan hanya bunga setelah pajak yang ditambahkan ke saldo. Tepat setelah bunga tahun pertama ditambahkan, Dani menambah setoran Rp5.000.000.\nSaldo Dani pada akhir tahun ketiga adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rp36.492.800"
+      },
+      {
+        "key": "B",
+        "text": "Rp37.460.000"
+      },
+      {
+        "key": "C",
+        "text": "Rp37.324.800"
+      },
+      {
+        "key": "D",
+        "text": "Rp37.791.360"
+      },
+      {
+        "key": "E",
+        "text": "Rp39.325.000"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Bunga setelah pajak per tahun = 10% × (1 − 20%) = 8% dari saldo. Akhir tahun 1: 25.000.000 × 1,08 = 27.000.000, lalu ditambah setoran 5.000.000 menjadi 32.000.000. Akhir tahun 2: 32.000.000 × 1,08 = 34.560.000. Akhir tahun 3: 34.560.000 × 1,08 = Rp37.324.800. Pengecoh Rp39.325.000 muncul bila pajak diabaikan (tarif 10%). Rp37.460.000 muncul bila pajak hanya dipotong sekali dari total bunga di akhir, bukan setiap tahun sehingga pajak tidak ikut memengaruhi bunga berbunga. Rp37.791.360 muncul bila setoran tambahan dianggap sudah ada sejak awal (30.000.000 × 1,08 pangkat 3). Rp36.492.800 muncul bila setoran tambahan tidak ikut berbunga (31.492.800 + 5.000.000).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-017",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Jarak kota P dan kota Q adalah 280 km. Pukul 06.00 sebuah sepeda motor berangkat dari kota P menuju kota Q dengan kecepatan tetap 40 km/jam. Pukul 07.30 sebuah mobil berangkat dari kota Q menuju kota P melalui jalan yang sama dengan kecepatan tetap 60 km/jam. Keduanya tidak berhenti di perjalanan.\nMobil dan sepeda motor berpapasan setelah mobil berjalan selama ... menit.",
+    "options": [
+      {
+        "key": "A",
+        "text": "168"
+      },
+      {
+        "key": "B",
+        "text": "114"
+      },
+      {
+        "key": "C",
+        "text": "222"
+      },
+      {
+        "key": "D",
+        "text": "120"
+      },
+      {
+        "key": "E",
+        "text": "132"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Jeda berangkat 06.00 sampai 07.30 = 1,5 jam. Saat mobil berangkat, motor sudah menempuh 40 × 1,5 = 60 km, sehingga sisa jarak 280 − 60 = 220 km. Setelah itu keduanya saling mendekat, kecepatan relatif 40 + 60 = 100 km/jam. Waktu berpapasan = 220 : 100 = 2,2 jam = 132 menit setelah mobil berangkat. Pengecoh: 168 muncul bila jeda berangkat diabaikan (280 : 100 = 2,8 jam). 222 muncul bila waktu dihitung dari pukul 06.00 (132 + 90). 114 muncul bila jarak tempuh motor selama jeda dihitung dengan kecepatan mobil (90 km, sisa 190 km). 120 muncul bila jeda dianggap 2 jam (sisa 200 km).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-018",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Sebuah perahu motor menempuh 48 km searah arus sungai dalam waktu 3 jam. Perahu yang sama menempuh 48 km melawan arus sungai dalam waktu 4 jam. Kecepatan perahu di air tenang dan kecepatan arus sungai selalu tetap. Sebuah rakit tanpa mesin dilepas di sungai itu dan hanyut hanya terbawa arus.\nWaktu yang diperlukan rakit untuk hanyut sejauh 56 km adalah ... jam.",
+    "options": [
+      {
+        "key": "A",
+        "text": "14"
+      },
+      {
+        "key": "B",
+        "text": "28"
+      },
+      {
+        "key": "C",
+        "text": "4"
+      },
+      {
+        "key": "D",
+        "text": "7"
+      },
+      {
+        "key": "E",
+        "text": "3,5"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Kecepatan searah arus = 48 : 3 = 16 km/jam; melawan arus = 48 : 4 = 12 km/jam. Kecepatan arus = (16 − 12) : 2 = 2 km/jam, dan kecepatan perahu di air tenang = (16 + 12) : 2 = 14 km/jam. Rakit bergerak sama dengan arus, jadi waktunya 56 : 2 = 28 jam. Pengecoh: 14 muncul bila arus dianggap 16 − 12 = 4 km/jam tanpa dibagi dua (56 : 4). 4 muncul bila rakit dianggap bergerak dengan kecepatan perahu 14 km/jam (56 : 14). 7 muncul bila arus dianggap setengah kecepatan searah arus, yaitu 8 km/jam (56 : 8). 3,5 muncul bila rakit dianggap bergerak 16 km/jam (56 : 16).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-019",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Bilangan N = 7^2026 + 3^2026.\nDua angka terakhir dari N (puluhan dan satuan) membentuk bilangan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "78"
+      },
+      {
+        "key": "B",
+        "text": "58"
+      },
+      {
+        "key": "C",
+        "text": "18"
+      },
+      {
+        "key": "D",
+        "text": "29"
+      },
+      {
+        "key": "E",
+        "text": "98"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Dua angka terakhir suatu bilangan adalah sisanya bila dibagi 100, jadi cukup mencari N mod 100. Langkah 1: pangkat 7 modulo 100 berulang dengan siklus 4 (7^2 = 49, 7^3 = 343 ≡ 43, 7^4 = 2401 ≡ 1). Karena 2026 mod 4 = 2, maka 7^2026 ≡ 7^2 = 49 (mod 100). Langkah 2: pangkat 3 modulo 100 berulang dengan siklus 20 (3^10 ≡ 49, sehingga 3^20 ≡ 49^2 = 2401 ≡ 1). Karena 2026 mod 20 = 6, maka 3^2026 ≡ 3^6 = 729 ≡ 29 (mod 100). Langkah 3: N ≡ 49 + 29 = 78 (mod 100). Pengecoh paling menggoda adalah 58, hasil dari memakai siklus 4 juga untuk basis 3 (3^2026 dianggap sama dengan 3^2 = 9, lalu 49 + 9 = 58). Pengecoh 18 muncul bila hanya satuan yang dijumlahkan (satuan 7^2026 adalah 9 dan satuan 3^2026 adalah 9). Pengecoh 29 muncul bila suku 7^2026 terlupakan. Pengecoh 98 muncul bila 3^2026 disamakan dengan 7^2026 (49 + 49).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-020",
+    "component": "TIU",
+    "topic": "numerik",
+    "stem": "Perhatikan barisan bilangan berikut yang dibentuk dari dua pola bersilang, yaitu suku ke-1, 3, 5, ... dan suku ke-2, 4, 6, ... :\n3, 1, 6, 4, 12, 7, 24, 10, 48, 13, ...\nJumlah suku ke-11 sampai suku ke-16 (termasuk kedua suku tersebut) adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "681"
+      },
+      {
+        "key": "B",
+        "text": "707"
+      },
+      {
+        "key": "C",
+        "text": "726"
+      },
+      {
+        "key": "D",
+        "text": "729"
+      },
+      {
+        "key": "E",
+        "text": "742"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Suku ganjil (posisi 1, 3, 5, ...) = 3, 6, 12, 24, 48, yaitu dikali 2 setiap langkah. Suku ke-(2k-1) = 3 × 2^(k-1). Suku genap (posisi 2, 4, 6, ...) = 1, 4, 7, 10, 13, yaitu ditambah 3 setiap langkah. Suku ke-2k = 3k - 2. Untuk posisi 11 sampai 16: suku ke-11 (k = 6) = 3 × 2^5 = 96; suku ke-12 (k = 6) = 18 - 2 = 16; suku ke-13 (k = 7) = 3 × 2^6 = 192; suku ke-14 (k = 7) = 21 - 2 = 19; suku ke-15 (k = 8) = 3 × 2^7 = 384; suku ke-16 (k = 8) = 24 - 2 = 22. Jumlah: 96 + 16 + 192 + 19 + 384 + 22 = 729. Pengecoh 681 muncul bila suku ke-11 dihitung dengan indeks k yang keliru (3 × 2^4 = 48). Pengecoh 707 muncul bila suku ke-16 terlewat (hanya lima suku). Pengecoh 726 paling menggoda: rumus suku genap 3k - 3 (off-by-one pada indeks) mengurangi tiga suku genap masing-masing 1. Pengecoh 742 muncul bila rentang dimulai dari suku ke-10 (13 ikut dijumlahkan).",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

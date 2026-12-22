@@ -7,6 +7,31 @@ Legenda status:
 - ⚠️ **Sekunder**: dari situs bimbel/Wikipedia/repo komunitas, bukan dokumen resmi.
 - ❌ **Tidak ditemukan**.
 
+## 0. Dokumen resmi BPK TA 2026 (sumber utama)
+
+Dua PDF dari Portal Informasi Rekrutmen ASN disimpan di `docs/` dan dibaca langsung (teks dan gambar halaman):
+
+- Pengumuman Nomor 01/B/S.Peng/SETJEN/KPG.02.01/11/2026 (27 November 2026), pengadaan CPNS pelaksana BPK TA 2026.
+- Pengumuman Nomor 02/B/S.Peng/SETJEN/KPG.02.01/12/2026 (2 Desember 2026), kualifikasi pendidikan yang bersesuaian.
+
+| Fakta | Status | Catatan |
+|---|---|---|
+| Dasar: Kepmen PANRB 641/2026 (kebutuhan BPK) dan 674/2026 (mekanisme seleksi dan ambang batas SKD TA 2026) | ✅ | Keberadaan dan judul disebut dalam pengumuman. **Isi Kepmen sendiri belum dibaca** |
+| 952 formasi, 14 jabatan. JF Pemeriksa Ahli Pertama 570 (564 umum, 6 Putra/Putri Papua) | ✅ | Tidak ada jabatan "Ahli Utama" di dokumen ini |
+| Ambang batas SKD kebutuhan **umum**: TWK 65, TIU 80, TKP 166, kumulatif 311 | ✅ | Pengumuman 01, halaman 5 |
+| Ambang batas Putra/Putri Papua dan Disabilitas: TIU 60, kumulatif 286 | ✅ | Sel TWK dan TKP pada tabel kosong (abu-abu). Tidak jelas apakah tanpa ambang atau sama dengan umum. Tidak relevan untuk kebutuhan umum |
+| SKD memakai CAT, terdiri atas TKP, TIU, TWK | ✅ | Jumlah soal, durasi, dan skor per soal **tidak disebut** di dokumen ini |
+| SKB hanya diikuti maksimal 3× kebutuhan, urut peringkat SKD | ✅ | |
+| SKB tahap 1: CAT (Tes Kemampuan Umum dan Tes Kemampuan Khusus) | ✅ | |
+| SKB Tambahan: Psikologi Lanjutan (≥51, menggugurkan), Psikiatri (≥51, menggugurkan), Wawancara Pengguna (tidak menggugurkan) | ✅ | |
+| Bobot akhir: SKD 40%, SKB 60% (SKB CAT 50%; SKB Tambahan 50% dengan Psikologi 25%, Psikiatri 15%, Wawancara 10%) | ✅ | Persentase rincian dibaca sebagai bagian dari SKB (25+15+10 = 50). Itu tafsiran, belum dikonfirmasi |
+| Jadwal tentatif (Surat Kepala BKN 7758/B-KS.04.01/SD/K/2026): SKD 2–21 Februari 2027, hasil SKD 1–7 Maret, SKB CAT 30 Maret–6 April | ✅ | Tentatif, bisa berubah |
+| Pendaftaran s.d. 21 Desember 2026 menurut PDF, sedangkan portal menampilkan 27 Desember 2026 | ⚠️ berbeda | Cek di sscasn.bkn.go.id. Bila PDF yang benar, pendaftaran sudah ditutup per 22 Desember |
+| Usia pelamar 18–35 tahun pada saat mendaftar, satu pelamar hanya satu jabatan di satu instansi | ✅ | |
+| Jabatan "Ahli Utama" | ❓ | Formasi di PDF adalah **Ahli Pertama**. Perlu dikonfirmasi apakah salah sebut atau ada jabatan lain |
+
+**Acuan 2027:** dokumen ini berlaku untuk TA 2026 dan jadwalnya jatuh pada Februari 2027. Untuk seleksi tahun-tahun berikutnya, angka ini hanya patokan. Profil ujian tetap berupa konfigurasi sehingga mudah diganti.
+
 ## 1. Dasar hukum
 
 | Fakta | Status | Sumber |
@@ -16,7 +41,7 @@ Legenda status:
 | Kepmen PANRB 651/2023 adalah ambang batas SKD 2023 | ✅ (judul) | [PDF](https://www.bkn.go.id/storage/2023/09/2023kepmenpanrb651.pdf) |
 | SKD CPNS 2024 diatur Kepmen 321/2024 dan Peraturan BKN 5/2024 (CAT); hanya peringkat sampai 3× formasi lanjut ke SKB | ✅ | [siaran pers BKN](https://www.bkn.go.id/3-juta-pelamar-cpns-2024-berkompetisi-di-tahap-skd/) |
 | Hasil SKD berlaku untuk satu periode seleksi berikutnya; jika ikut SKD lagi, nilai lama tidak berlaku | ✅ | [BKN](https://www.bkn.go.id/hasil-skd-cpns-dapat-digunakan-pada-1-satu-periode-berikutnya/) |
-| Kepmen 674/2026 (mekanisme dan ambang batas SKD TA 2026) | ⚠️ disebut di beranda JDIH dan situs bimbel; dokumennya belum dibuka | [jdih.menpan.go.id](https://jdih.menpan.go.id) |
+| Kepmen 674/2026 (mekanisme dan ambang batas SKD TA 2026) | ✅ keberadaan (dikutip pengumuman BPK 01/2026). Isi dokumennya belum dibuka | [jdih.menpan.go.id](https://jdih.menpan.go.id) |
 | Kepmen ambang batas 2025 | ❌ tidak ada di arsip BKN (belum tentu tidak ada) | |
 
 ## 2. Format dan penilaian (CPNS)
@@ -39,8 +64,10 @@ Semua baris di bagian ini ⚠️ **sekunder**. Angka konsisten antara dua situs 
 | Formasi | TWK | TIU | TKP | Status |
 |---|---:|---:|---:|---|
 | Umum, CPNS 2024 | 65 | 80 | 166 | ⚠️ sekunder (total 311) |
-| Khusus (cumlaude, disabilitas, Papua, diaspora, olahragawan) | | | | ❌ tidak diperoleh |
-| 2025, 2026 | | | | ❌ belum diverifikasi |
+| **Umum, BPK TA 2026** | 65 | 80 | 166 | ✅ Pengumuman BPK 01/2026 (kumulatif 311) |
+| Putra/Putri Papua dan Disabilitas, BPK TA 2026 | kosong | 60 | kosong | ✅ TIU 60, kumulatif 286. Sel TWK/TKP kosong di tabel |
+| Khusus lain (cumlaude, diaspora, olahragawan) | | | | ❌ tidak diperoleh |
+| 2025 | | | | ❌ belum diverifikasi |
 
 Angka 65/80/166 dikaitkan dengan Kepmen 321/2024 dan dipakai di repo komunitas sebagai acuan 2021–2024. Perlu dicek apakah berubah di Kepmen 2026.
 
@@ -94,8 +121,8 @@ Keluhan pengguna terhadap aplikasi tryout: ❌ tidak ditemukan (ulasan Play Stor
 
 Alat kami tidak bisa menjangkau ini. Butuh Anda:
 
-1. Buka PDF [Kepmen 321/2024](https://www.bkn.go.id/storage/2024/08/2024kepmenpanrb321-Nilai-Ambang-Batas.pdf) dan baca tabel ambang batas formasi umum dan khusus.
-2. Cari Kepmen 2026 (apakah "674/2026" benar ada) di [jdih.menpan.go.id](https://jdih.menpan.go.id/dokumen-hukum) dan baca ambang batasnya.
+1. (Opsional, 2024) Buka PDF [Kepmen 321/2024](https://www.bkn.go.id/storage/2024/08/2024kepmenpanrb321-Nilai-Ambang-Batas.pdf) sebagai pembanding.
+2. Ambil Kepmen 674/2026 dari [jdih.menpan.go.id](https://jdih.menpan.go.id/dokumen-hukum). Ambang batas sudah ✅ dari pengumuman BPK, tetapi Kepmen ini yang kemungkinan memuat **jumlah soal, durasi, dan skor TKP**, yang belum ada di sumber primer mana pun. Ini sisa verifikasi yang paling penting.
 3. Buka `https://sscasn.bkn.go.id/buku-petunjuk` di browser (halaman dimuat dinamis), simpan isinya.
 4. Daftar dan jalankan [simulasi resmi](https://cat.bkn.go.id/simulasi), lalu catat/screenshot tampilan dan perilaku ujian.
 5. Untuk kedinasan: cek pengumuman resmi tiap sekolah (STIS, PKN STAN, IPDN, STIN, STMKG) atau tanya helpdesk BKN (helpdesk.casn@bkn.go.id).

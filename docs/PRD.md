@@ -8,9 +8,10 @@ Membuat alat latihan SKD pribadi yang terasa seperti CAT BKN, supaya terbiasa de
 
 | Topik | Keputusan |
 |---|---|
-| Pengguna | Satu orang, tanpa login |
-| Data | Disimpan lokal di browser |
-| Soal | Gabungan manual + AI, wajib direview |
+| Pengguna | Satu orang. Akses dikunci Cloudflare Access, tanpa fitur login di aplikasi |
+| Data | Disimpan di Cloudflare D1, bisa dibuka dari perangkat mana pun |
+| Soal | Dibuat AI (Claude) lewat riset, wajib diverifikasi dan direview |
+| Target | CPNS BPK TA 2026, kebutuhan umum |
 | Cakupan MVP | Simulasi CAT, latihan per kategori, riwayat dan analitik |
 
 ## Fitur
@@ -57,14 +58,15 @@ Membuat alat latihan SKD pribadi yang terasa seperti CAT BKN, supaya terbiasa de
 - **Akurasi timer:** berbasis waktu absolut (`endsAt`), bukan hitungan interval.
 - **Responsif:** nyaman di laptop, dapat dipakai di tablet.
 - **Aksesibilitas:** navigasi keyboard (1–5/A–E untuk pilih, panah untuk pindah soal), kontras memadai.
-- **Privasi:** tidak ada data dikirim ke server.
+- **Privasi dan akses:** seluruh situs di belakang Cloudflare Access. Tidak ada halaman atau API publik.
+- **Tahan koneksi buruk:** jawaban ditulis lokal dulu lalu disinkronkan, ujian tidak boleh berhenti karena request gagal.
 - **Konfigurabel:** ambang batas dan komposisi soal berupa profil, bukan konstanta di kode.
 
 ## Di luar cakupan (MVP)
 
-- Login, multi-user, leaderboard.
-- Backend dan database server.
-- Pembuatan soal AI di dalam aplikasi. Soal AI dibuat di luar lalu diimpor.
+- Login buatan sendiri, multi-user, leaderboard.
+- Pembuatan soal AI di dalam aplikasi. Soal dibuat di luar (sesi Claude), disimpan sebagai berkas JSON di git, lalu di-seed.
+- Soal SKB (Tes Kemampuan Umum/Khusus). Ditunda sampai SKD selesai.
 - Proctoring atau mode kunci layar.
 - Aplikasi mobile native.
 

@@ -3,12 +3,14 @@
 ## Fase
 
 ### Fase 0. Verifikasi dan fondasi
-- [ ] **(Manual, Anda)** Baca PDF Kepmen 321/2024 dan cari Kepmen 2026 (apakah "674/2026" ada) untuk mengunci ambang batas. Lihat `RESEARCH.md` bagian 8.
+- [x] Ambang batas kebutuhan umum terkunci dari pengumuman BPK TA 2026: 65 / 80 / 166 (kumulatif 311).
+- [ ] **(Manual, Anda)** Ambil Kepmen PANRB 674/2026 dari JDIH untuk jumlah soal, durasi, dan skor TKP.
+- [ ] **(Manual, Anda)** Konfirmasi jabatan: pengumuman memuat Pemeriksa **Ahli Pertama**, bukan Ahli Utama. Cek juga batas pendaftaran (PDF 21 Des, portal 27 Des).
 - [ ] **(Manual, Anda)** Daftar dan jalankan simulasi `cat.bkn.go.id/simulasi`, catat/screenshot perilaku antarmuka.
-- [ ] Putuskan profil awal: **CPNS umum**. Profil kedinasan ditunda sampai ada dokumen resmi (belum ada angka terverifikasi).
-- [ ] Sampai verifikasi selesai, profil CPNS 2024 dibuat dengan `verified: false`.
+- [x] Profil awal: **BPK CPNS 2026 kebutuhan umum**. Profil kedinasan tidak dibuat.
+- [ ] Profil dibuat dengan `verified.format: false` sampai jumlah soal dan durasi terbaca dari Kepmen.
 - [ ] Hapus asumsi pembanding seri (TKP → TIU → TWK) dari kode; tidak terverifikasi.
-- [ ] Inisialisasi proyek Next.js + TypeScript.
+- [ ] Inisialisasi proyek Vite + React + TypeScript dengan Hono di Workers, D1, dan Cloudflare Access.
 
 ### Fase 1. Domain dan data
 - [ ] Skema Zod untuk `Question` dan `ExamProfile`.
@@ -49,19 +51,20 @@
 | Angka regulasi salah atau usang | Hasil latihan menyesatkan | Profil dengan flag `verified` dan `sourceNote`, verifikasi di Fase 0 |
 | Kunci jawaban AI salah | Belajar dari informasi keliru | Review wajib, status draft/approved, verifikasi independen |
 | Pembobotan TKP subjektif | Skor TKP tidak mencerminkan ujian asli | Review manual, pembahasan per bobot |
-| Data hilang (clear browser) | Riwayat dan bank soal hilang | Ekspor/impor berkala |
+| Situs terbuka lewat URL bawaan (`workers.dev`) | Bank soal dan riwayat bisa diakses publik | Access di semua hostname, verifikasi JWT di Worker |
+| Koneksi putus saat ujian | Jawaban hilang | Tulis lokal dulu, sinkron dengan antrean ulang |
 | Timer drift saat tab di background | Sisa waktu tidak akurat | Pakai `endsAt` absolut |
 | Bank soal terlalu kecil | Soal berulang cepat | Target kuantitas bertahap |
 | Pelanggaran hak cipta | Masalah hukum jika dibagikan | Tidak menyalin soal pihak lain |
 
 ## Pertanyaan terbuka
 
-1. **Jalur seleksi:** Anda mengincar CPNS atau sekolah kedinasan? Format dan ambang batas kedinasan belum ditemukan di sumber resmi, jadi jawaban ini menentukan profil mana yang dibuat dulu.
-2. **Tahun acuan:** pakai ketentuan 2024 (Kepmen 321/2024), atau 2026 (Kepmen 674/2026 bila terbukti ada)? Perlu dibaca manual.
-3. **Soal TIU figural:** butuh gambar. Dibuat bagaimana (SVG, gambar hasil AI, atau dilewati dulu)?
-4. **Sinkronisasi antar perangkat:** apakah suatu saat perlu pindah laptop/HP? Jika ya, pertimbangkan backend ringan nanti.
-5. **Hosting:** hanya lokal (`npm run dev`) atau di-deploy agar bisa dibuka dari mana saja?
-6. **Kisi-kisi sub-topik:** daftar final topik per komponen setelah verifikasi.
+Terjawab: jalur (CPNS BPK umum), tahun acuan (TA 2026), hosting dan data (Cloudflare), framework (Vite + Hono).
+
+1. **Jabatan:** Pemeriksa Ahli Pertama atau Ahli Utama? Menentukan apakah dokumen ini berlaku untuk Anda.
+2. **Jumlah soal, durasi, skor TKP:** menunggu Kepmen 674/2026.
+3. **Soal TIU figural:** SVG buatan sendiri atau dilewati dulu?
+4. **Kisi-kisi sub-topik:** daftar final per komponen. Sementara memakai daftar sekunder di `RESEARCH.md`.
 
 ## Langkah berikutnya
 

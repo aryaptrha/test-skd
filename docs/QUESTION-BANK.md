@@ -1,6 +1,6 @@
 # Bank Soal
 
-Sumber soal: **gabungan** input manual dan buatan AI. Semua soal wajib direview sebelum dipakai di ujian.
+Sumber soal: **dibuat AI (Claude)** dari riset kisi-kisi, lalu diverifikasi dan direview sebelum dipakai di ujian. Berkas JSON di `content/questions/` adalah sumber utama (di git), di-seed ke D1 oleh skrip setelah validasi lolos.
 
 ## Skema soal
 

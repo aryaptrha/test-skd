@@ -8,10 +8,12 @@ Website latihan **Seleksi Kompetensi Dasar (SKD)** untuk penggunaan pribadi. Men
 
 | Item | Keputusan |
 |---|---|
-| Pengguna | Hanya pemilik (personal), tanpa login |
-| Stack | Next.js (App Router) + TypeScript |
-| Penyimpanan | Local-first (IndexedDB di browser), tanpa backend wajib |
-| Sumber soal | Gabungan: input manual + dibuat AI, semua melewati review |
+| Pengguna | Hanya pemilik (personal). Akses dikunci Cloudflare Access, tanpa kode login |
+| Target | CPNS BPK TA 2026, kebutuhan umum (SKD 2–21 Februari 2027, tentatif) |
+| Stack | Vite + React + TypeScript (frontend), Hono di Cloudflare Workers (API) |
+| Penyimpanan | Cloudflare D1. Soal disimpan sebagai berkas JSON di git, lalu di-seed ke D1 |
+| Hosting | Cloudflare (Workers + static assets), seluruhnya di ekosistem Cloudflare |
+| Sumber soal | Dibuat AI (Claude) berdasarkan riset, diverifikasi, dan direview sebelum `approved` |
 | MVP | Simulasi CAT penuh, latihan per kategori, riwayat dan analitik |
 
 ## Daftar dokumen
@@ -26,5 +28,7 @@ Website latihan **Seleksi Kompetensi Dasar (SKD)** untuk penggunaan pribadi. Men
 
 ## Catatan penting
 
-- Angka regulasi (110 soal, 100 menit, ambang batas 65/80/166) baru berstatus **sekunder**: konsisten di banyak sumber, tetapi belum dibaca dari Kepmen resmi. Format dan ambang batas sekolah kedinasan belum ditemukan sama sekali. Lihat `docs/RESEARCH.md` untuk status per fakta dan langkah verifikasi manual.
+- **Terverifikasi** dari pengumuman resmi BPK TA 2026 (PDF di `docs/`): ambang batas SKD kebutuhan umum TWK 65, TIU 80, TKP 166, kumulatif 311; urutan tahapan; bobot akhir SKD 40% dan SKB 60%.
+- **Belum terverifikasi:** jumlah soal (110), durasi (100 menit), dan skor per soal. Pengumuman BPK tidak memuatnya. Kemungkinan ada di Kepmen PANRB 674/2026 yang belum dibaca. Lihat `docs/RESEARCH.md`.
+- Formasi di pengumuman adalah **JF Pemeriksa Ahli Pertama**, bukan Ahli Utama. Perlu dikonfirmasi.
 - Ambang batas berubah per tahun dan per jenis formasi, jadi harus berupa **konfigurasi**, bukan angka yang ditanam di kode.
