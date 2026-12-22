@@ -1,0 +1,48 @@
+{
+  "id": "bpk-cpns-2026-umum",
+  "label": "CPNS BPK 2026 - Kebutuhan Umum (SKD)",
+  "durationMinutes": 100,
+  "components": [
+    {
+      "id": "twk",
+      "label": "Tes Wawasan Kebangsaan",
+      "questionCount": 30,
+      "scoring": { "kind": "correct-or-zero", "points": 5 },
+      "threshold": 65,
+      "topics": ["nasionalisme", "integritas", "bela-negara", "pilar-negara", "bahasa-negara"]
+    },
+    {
+      "id": "tiu",
+      "label": "Tes Intelegensia Umum",
+      "questionCount": 35,
+      "scoring": { "kind": "correct-or-zero", "points": 5 },
+      "threshold": 80,
+      "topics": [
+        "verbal-analogi", "verbal-silogisme", "verbal-analitis",
+        "numerik-berhitung", "numerik-deret-angka", "numerik-perbandingan-kuantitatif", "numerik-soal-cerita",
+        "figural-analogi", "figural-ketidaksamaan", "figural-serial"
+      ]
+    },
+    {
+      "id": "tkp",
+      "label": "Tes Karakteristik Pribadi",
+      "questionCount": 45,
+      "scoring": { "kind": "weighted-option", "min": 1, "max": 5 },
+      "threshold": 166,
+      "topics": ["pelayanan-publik", "jejaring-kerja", "sosial-budaya", "tik", "profesionalisme", "anti-radikalisme"]
+    }
+  ],
+  "cumulativeThreshold": 311,
+  "tkpUniqueWeights": true,
+  "ui": {
+    "navigation": "free",
+    "shuffleQuestions": false,
+    "shuffleOptions": false,
+    "flagForReview": true,
+    "confirmFinish": "two-step",
+    "warnAtMinutes": [10, 1]
+  },
+  "formatSource": "kepmen-321-2024",
+  "verified2026": false,
+  "sourceNote": "Format dan ambang dari Kepmen PANRB 321/2024 (TA 2024) dan Pengumuman BPK 01/2026. Kepmen 674/2026 belum terbaca. Perilaku layar ujian (ui) belum terverifikasi terhadap CAT BKN."
+}

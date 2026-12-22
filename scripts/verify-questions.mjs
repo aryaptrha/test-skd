@@ -10,18 +10,11 @@ import { createHash } from "node:crypto";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
-// Konfigurasi sementara. Akan pindah ke profil ujian (content/profiles/*.json).
-const KOMPONEN = ["twk", "tiu", "tkp"];
-const TOPIK = {
-  twk: ["nasionalisme", "integritas", "bela-negara", "pilar-negara", "bahasa-negara"],
-  tiu: [
-    "verbal-analogi", "verbal-silogisme", "verbal-analitis",
-    "numerik-berhitung", "numerik-deret-angka", "numerik-perbandingan-kuantitatif", "numerik-soal-cerita",
-    "figural-analogi", "figural-ketidaksamaan", "figural-serial",
-  ],
-  tkp: ["pelayanan-publik", "jejaring-kerja", "sosial-budaya", "tik", "profesionalisme", "anti-radikalisme"],
-};
-const TKP_UNIK = true; // bobot 1-5 harus unik per soal (belum terverifikasi, lihat DECISIONS.md butir 11)
+// Komponen, topik, dan flag bobot unik dibaca dari profil ujian.
+const profile = JSON.parse(readFileSync("content/profiles/bpk-cpns-2026-umum.json", "utf8"));
+const KOMPONEN = profile.components.map((c) => c.id);
+const TOPIK = Object.fromEntries(profile.components.map((c) => [c.id, c.topics]));
+const TKP_UNIK = profile.tkpUniqueWeights === true; // lihat DECISIONS.md butir 11
 const KUNCI = ["A", "B", "C", "D", "E"];
 
 // Gambar soal (SVG) hanya untuk topik figural. Harus mandiri dan aman ditanam di halaman.
@@ -178,6 +171,13 @@ if (tkp.length) {
 // Bias panjang TKP: bila opsi berbobot 5 hampir selalu yang terpanjang, jawaban bisa ditebak dari panjang kalimat.
 const tkpValid = tkp.filter((q) => q.options.length === 5 && q.options.every((o) => Number.isInteger(o.weight)));
 if (tkpValid.length >= 5) {
+  const terpanjang = tkpValid.filter((q) => {
+    const L = q.options.map((o) => o.text.length);
+    return q.options.find((o) => o.weight === 5).text.length === Math.max(...L);
+  }).length;
+  const rasio = terpanjang / tkpValid.length;
+  console.log(`TKP bobot 5 terpanjang: ${terpanjang} dari ${tkpValid.length} (${Math.round(rasio * 100)}%)`);
+  if (rasio > 0.35) err("tkp", `bias panjang: opsi bobot 5 terpanjang di ${Math.round(rasio * 100)}% soal (maks 35%)`);
 
   // Sebaran peringkat panjang opsi bobot 5 (1 = terpendek ... 5 = terpanjang). Acak murni: 20% per peringkat.
   // Hanya peringatan: memangkas opsi terpanjang cenderung memindahkan bias ke peringkat 4 atau 1.
@@ -191,13 +191,6 @@ if (tkpValid.length >= 5) {
   console.log(`TKP peringkat panjang bobot 5 (terpendek..terpanjang): ${peringkat.join("/")}  (acak murni sekitar 20% per peringkat)`);
   const dominan = Math.max(...peringkat) / tkpValid.length;
   if (dominan > 0.4) console.log(`PERINGATAN: satu peringkat panjang memuat ${Math.round(dominan * 100)}% opsi bobot 5. Peserta bisa menebak dari urutan panjang opsi.`);
-  const terpanjang = tkpValid.filter((q) => {
-    const L = q.options.map((o) => o.text.length);
-    return q.options.find((o) => o.weight === 5).text.length === Math.max(...L);
-  }).length;
-  const rasio = terpanjang / tkpValid.length;
-  console.log(`TKP bobot 5 terpanjang: ${terpanjang} dari ${tkpValid.length} (${Math.round(rasio * 100)}%)`);
-  if (rasio > 0.35) err("tkp", `bias panjang: opsi bobot 5 terpanjang di ${Math.round(rasio * 100)}% soal (maks 35%)`);
 }
 
 const twk = questions.filter((q) => q.component === "twk");
