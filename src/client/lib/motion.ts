@@ -1,0 +1,11 @@
+export const easeOut = [0.22, 1, 0.36, 1] as const;
+export const easeOutLong = [0.16, 1, 0.3, 1] as const;
+export const springSnap = { type: "spring", visualDuration: 0.22, bounce: 0 } as const;
+export const springSoft = { type: "spring", visualDuration: 0.3, bounce: 0.12 } as const;
+export const springStamp = { type: "spring", visualDuration: 0.28, bounce: 0.25 } as const;
+export const dur = { fast: 0.12, base: 0.18, slow: 0.28, reveal: 0.4 } as const;
+export const tFast = { duration: dur.fast, ease: easeOut };
+export const tBase = { duration: dur.base, ease: easeOut };
+export const tBaseOut = { duration: dur.base * 0.7, ease: easeOut };
+export const tSlow = { duration: dur.slow, ease: easeOutLong };
+export const tSlowOut = { duration: dur.slow * 0.7, ease: easeOutLong };
