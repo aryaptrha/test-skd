@@ -2,16 +2,21 @@
 
 Seluruh sistem berjalan di ekosistem Cloudflare. Akses dikunci dengan Cloudflare Access, jadi aplikasi tidak punya kode login sendiri.
 
+> Keputusan dan alasannya ada di `DECISIONS.md`. Jika dokumen ini bertentangan dengannya, `DECISIONS.md` yang benar.
+
 ## Stack
 
 | Lapisan | Pilihan | Alasan |
 |---|---|---|
 | Frontend | Vite + React + TypeScript (SPA) | Ujian murni interaktif, tidak butuh SSR |
-| Routing | React Router (atau TanStack Router) | Halaman: beranda, simulasi, latihan, riwayat, bank soal |
+| Routing | React Router | Halaman: beranda, simulasi, latihan, riwayat, bank soal |
+| Data klien | TanStack Query; Zustand hanya untuk state sesi ujian | Cache dan sinkron API; state ujian yang cepat |
+| Animasi | `motion` (`motion/react`) dengan `LazyMotion` dan `m`; CSS transition untuk status kecil | Lihat aturan animasi di `DECISIONS.md` butir 23 |
 | API | Hono di Cloudflare Workers | Ringan, tipe end-to-end lewat `hono/client` |
-| Hosting | Satu Worker dengan static assets (Vite plugin Cloudflare) | Frontend dan API satu deployment, satu domain. Cloudflare Pages tetap bisa, tetapi Workers dengan static assets adalah arah yang disarankan Cloudflare untuk proyek baru. **Cek dokumentasi terbaru sebelum memilih** |
+| Hosting | Satu Worker dengan static assets (`@cloudflare/vite-plugin`) | Frontend dan API satu deployment. Cloudflare menyarankan Workers untuk proyek baru |
 | Database | Cloudflare D1 (SQLite) | Data relasional: soal, percobaan, jawaban |
-| ORM/query | Drizzle ORM (atau SQL mentah + migrasi Wrangler) | Tipe aman, migrasi terversi |
+| ORM/query | Drizzle ORM, migrasi lewat `wrangler d1 migrations`. Fallback: SQL tulisan tangan | Tipe aman. Lihat `DECISIONS.md` butir 17 |
+| Paket | pnpm | Dipakai juga oleh Workers Builds |
 | Validasi | Zod + `@hono/zod-validator` | Satu skema dipakai klien, server, dan skrip impor |
 | Autentikasi | Cloudflare Access (Zero Trust) | Email One-time PIN atau Google, tanpa kode login. Gratis hingga 50 pengguna |
 | Aset gambar | Inline SVG di soal (TIU figural). R2 hanya bila nanti perlu | Sederhana, tanpa hak cipta |
@@ -23,9 +28,9 @@ Tidak dipakai di MVP: KV, Durable Objects, Queues, Workers AI. Soal AI dibuat di
 
 ## Keamanan dengan Cloudflare Access
 
-1. Buat aplikasi Access (self-hosted) untuk domain situs, dengan kebijakan *Allow* hanya untuk email pemilik.
-2. Bila memakai `*.workers.dev` atau `*.pages.dev`, aktifkan Access juga di URL tersebut (termasuk preview), atau matikan akses publiknya. Kalau tidak, situs tetap terbuka lewat URL bawaan.
-3. **Pertahanan berlapis di Worker:** middleware Hono memeriksa header `Cf-Access-Jwt-Assertion` (verifikasi tanda tangan JWT terhadap JWKS tim Access, cek `aud`). Tanpa ini, request yang melewati Access akan dipercaya begitu saja.
+1. Buat aplikasi Access (self-hosted) untuk domain situs, dengan kebijakan *Allow* dan **Include "Emails"** berisi email pemilik. Jangan memakai Include "Login Methods": dengan One-time PIN itu membuka akses ke siapa pun yang bisa menerima email.
+2. Matikan URL publik bawaan: `"workers_dev": false` dan `"preview_urls": false`. Preview (Version URLs) bersifat publik secara default dan memakai sumber daya produksi.
+3. **Pertahanan berlapis di Worker:** middleware Hono memeriksa header `Cf-Access-Jwt-Assertion` dengan pustaka `jose` (`createRemoteJWKSet` dan `jwtVerify`): cek tanda tangan terhadap JWKS `https://<team>.cloudflareaccess.com/cdn-cgi/access/certs`, serta `iss`, `aud`, dan `exp`. JWKS di-cache karena batas CPU paket gratis hanya 10 ms per permintaan. Kunci dirotasi sekitar 6 minggu sekali, jadi jangan menanam kunci.
 4. Simpan `ACCESS_TEAM_DOMAIN` dan `ACCESS_AUD` sebagai variabel/secret Worker. Jangan ditulis di kode.
 5. Aplikasi satu pengguna, jadi tidak ada tabel pengguna. Email dari JWT cukup dicatat sebagai `owner` bila nanti diperlukan.
 
@@ -70,20 +75,41 @@ skd-project/
 
 ## Model data
 
+Komponen bersifat **generik**: tidak ada tipe `"TWK" | "TIU" | "TKP"` di kode. Daftar komponen datang dari profil, sehingga SKB bisa ditambahkan sebagai profil baru tanpa migrasi skema (`DECISIONS.md` butir 5).
+
 ```ts
-type Component = "TWK" | "TIU" | "TKP";
+type ComponentId = string;          // "twk", "tiu", "tkp" (nilai dari profil)
+
+type ScoringRule =
+  | { kind: "correct-or-zero"; points: number }          // TWK, TIU: benar 5, selain itu 0
+  | { kind: "weighted-option"; min: number; max: number } // TKP: bobot 1-5 per opsi, kosong 0
+
+interface ComponentConfig {
+  id: ComponentId;
+  label: string;
+  questionCount: number;            // 30, 35, 45
+  scoring: ScoringRule;
+  threshold: number;                // 65, 80, 166
+  topics: string[];                 // slug resmi, lihat DECISIONS.md bagian D
+}
 
 interface ExamProfile {
   id: string;                       // "bpk-cpns-2026-umum"
   label: string;
-  durationMinutes: number;          // 100 (belum terverifikasi)
-  composition: Record<Component, number>;   // {TWK:30, TIU:35, TKP:45}
-  pointsPerCorrect: { TWK: number; TIU: number };  // 5
-  tkpWeightRange: [number, number]; // [1, 5]
-  thresholds: Record<Component, number>;    // {TWK:65, TIU:80, TKP:166}
+  durationMinutes: number;          // 100
+  components: ComponentConfig[];
   cumulativeThreshold: number;      // 311
-  topics: Record<Component, string[]>;      // daftar topik yang diizinkan
-  verified: { thresholds: boolean; format: boolean };
+  tkpUniqueWeights: boolean;        // true (belum terverifikasi)
+  ui: {                             // perilaku layar ujian, semuanya belum terverifikasi
+    navigation: "free" | "sequential";
+    shuffleQuestions: boolean;
+    shuffleOptions: boolean;
+    flagForReview: boolean;
+    confirmFinish: "none" | "single" | "two-step";
+    warnAtMinutes: number[];
+  };
+  formatSource: string;             // "kepmen-321-2024"
+  verified2026: boolean;            // false sampai Kepmen 674/2026 terbaca
   sourceNote: string;
 }
 
@@ -108,7 +134,7 @@ interface AnswerState {
 }
 
 interface ScoreResult {
-  perComponent: Record<Component, { score: number; max: number; passed: boolean }>;
+  perComponent: Record<ComponentId, { score: number; max: number; passed: boolean }>;
   total: number;
   passedAll: boolean;             // tiap komponen >= ambang DAN total >= kumulatif
 }
@@ -138,14 +164,16 @@ Skema soal ada di `QUESTION-BANK.md`.
 
 ## Scoring engine
 
+Aturan dibaca dari `ComponentConfig.scoring`, bukan dari nama komponen:
+
 ```
-TWK/TIU : skor = jumlah_benar * 5
-TKP     : skor = jumlah bobot opsi terpilih (1-5), kosong = 0
-passed  : skor_komponen >= ambang_komponen  (ketiganya)
-          DAN total >= nilai kumulatif (311 untuk kebutuhan umum)
+correct-or-zero : skor = jumlah_benar * points          (TWK dan TIU: points = 5)
+weighted-option : skor = jumlah bobot opsi terpilih     (TKP: 1-5, kosong = 0)
+passed          : skor_komponen >= threshold komponen   (semua komponen)
+                  DAN total >= cumulativeThreshold      (311 untuk kebutuhan umum)
 ```
 
-Catatan: ambang batas kumulatif 311 sama dengan 65+80+166, sehingga syarat total otomatis terpenuhi bila ketiga komponen lulus. Syarat total tetap disimpan di profil karena kebutuhan khusus memakai angka kumulatif yang tidak sama dengan jumlah ambang komponennya (lihat `RESEARCH.md`).
+Catatan: ambang kumulatif 311 sama dengan 65+80+166, sehingga syarat total otomatis terpenuhi bila semua komponen lulus. Syarat total tetap disimpan di profil karena kebutuhan khusus memakai kumulatif yang tidak sama dengan jumlah ambang komponen (lihat `RESEARCH.md` bagian 0b).
 
 Aturan uji yang wajib ada:
 - Semua kosong = 0.
@@ -171,7 +199,9 @@ Kasus tepi:
 
 ## Deployment dan lingkungan
 
-- `wrangler.jsonc` mengikat D1 dan static assets. Variabel Access disimpan sebagai secret.
+- `wrangler.jsonc` mengikat D1 dan static assets. Pengaturan penting: `assets.not_found_handling: "single-page-application"`, `assets.run_worker_first: ["/api/*"]`, `workers_dev: false`, `preview_urls: false`. `name` harus sama dengan nama Worker di dashboard. Variabel Access disimpan sebagai secret.
+- Produksi dan staging adalah dua Worker terpisah dengan D1 masing-masing (`DECISIONS.md` butir 20).
+- Domain kustom dipasang di dashboard Cloudflare. Domain harus memakai nameserver Cloudflare.
 - Migrasi: `wrangler d1 migrations apply`. Seed soal: skrip `seed-questions.ts` setelah validasi lolos.
 - Pengembangan lokal memakai D1 lokal bawaan Wrangler, tanpa menyentuh data produksi.
 - Cadangan: D1 punya Time Travel, dan skrip ekspor `wrangler d1 export` dijadwalkan manual. Berkas soal sudah aman di git.

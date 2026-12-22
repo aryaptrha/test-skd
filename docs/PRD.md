@@ -56,7 +56,8 @@ Membuat alat latihan SKD pribadi yang terasa seperti CAT BKN, supaya terbiasa de
 
 - **Ketahanan:** state ujian disimpan setiap perubahan jawaban.
 - **Akurasi timer:** berbasis waktu absolut (`endsAt`), bukan hitungan interval.
-- **Responsif:** nyaman di laptop, dapat dipakai di tablet.
+- **Responsif:** simulasi penuh di laptop. Latihan dan review nyaman di HP.
+- **Animasi:** memakai Motion secara terukur agar UI intuitif. Menghormati `prefers-reduced-motion`, tidak menganimasikan timer.
 - **Aksesibilitas:** navigasi keyboard (1–5/A–E untuk pilih, panah untuk pindah soal), kontras memadai.
 - **Privasi dan akses:** seluruh situs di belakang Cloudflare Access. Tidak ada halaman atau API publik.
 - **Tahan koneksi buruk:** jawaban ditulis lokal dulu lalu disinkronkan, ujian tidak boleh berhenti karena request gagal.

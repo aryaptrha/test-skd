@@ -19,18 +19,40 @@ Dua PDF dari Portal Informasi Rekrutmen ASN disimpan di `docs/` dan dibaca langs
 | Dasar: Kepmen PANRB 641/2026 (kebutuhan BPK) dan 674/2026 (mekanisme seleksi dan ambang batas SKD TA 2026) | ✅ | Keberadaan dan judul disebut dalam pengumuman. **Isi Kepmen sendiri belum dibaca** |
 | 952 formasi, 14 jabatan. JF Pemeriksa Ahli Pertama 570 (564 umum, 6 Putra/Putri Papua) | ✅ | Tidak ada jabatan "Ahli Utama" di dokumen ini |
 | Ambang batas SKD kebutuhan **umum**: TWK 65, TIU 80, TKP 166, kumulatif 311 | ✅ | Pengumuman 01, halaman 5 |
-| Ambang batas Putra/Putri Papua dan Disabilitas: TIU 60, kumulatif 286 | ✅ | Sel TWK dan TKP pada tabel kosong (abu-abu). Tidak jelas apakah tanpa ambang atau sama dengan umum. Tidak relevan untuk kebutuhan umum |
+| Ambang batas Putra/Putri Papua dan Disabilitas: TIU 60, kumulatif 286 | ✅ | Sel TWK dan TKP kosong di tabel BPK. Kepmen 321/2024 (Diktum KEENAM BELAS) menegaskan hanya dua syarat: kumulatif 286 dan TIU 60, tanpa ambang TWK dan TKP. Tidak relevan untuk kebutuhan umum |
 | SKD memakai CAT, terdiri atas TKP, TIU, TWK | ✅ | Jumlah soal, durasi, dan skor per soal **tidak disebut** di dokumen ini |
 | SKB hanya diikuti maksimal 3× kebutuhan, urut peringkat SKD | ✅ | |
 | SKB tahap 1: CAT (Tes Kemampuan Umum dan Tes Kemampuan Khusus) | ✅ | |
 | SKB Tambahan: Psikologi Lanjutan (≥51, menggugurkan), Psikiatri (≥51, menggugurkan), Wawancara Pengguna (tidak menggugurkan) | ✅ | |
 | Bobot akhir: SKD 40%, SKB 60% (SKB CAT 50%; SKB Tambahan 50% dengan Psikologi 25%, Psikiatri 15%, Wawancara 10%) | ✅ | Persentase rincian dibaca sebagai bagian dari SKB (25+15+10 = 50). Itu tafsiran, belum dikonfirmasi |
 | Jadwal tentatif (Surat Kepala BKN 7758/B-KS.04.01/SD/K/2026): SKD 2–21 Februari 2027, hasil SKD 1–7 Maret, SKB CAT 30 Maret–6 April | ✅ | Tentatif, bisa berubah |
-| Pendaftaran s.d. 21 Desember 2026 menurut PDF, sedangkan portal menampilkan 27 Desember 2026 | ⚠️ berbeda | Cek di sscasn.bkn.go.id. Bila PDF yang benar, pendaftaran sudah ditutup per 22 Desember |
+| Pendaftaran semula s.d. 21 Desember 2026 (PDF), diperpanjang s.d. 27 Desember 2026 (portal) | ✅ | Dikonfirmasi pemilik dan BKN |
 | Usia pelamar 18–35 tahun pada saat mendaftar, satu pelamar hanya satu jabatan di satu instansi | ✅ | |
-| Jabatan "Ahli Utama" | ❓ | Formasi di PDF adalah **Ahli Pertama**. Perlu dikonfirmasi apakah salah sebut atau ada jabatan lain |
+| Jabatan target | ✅ | JF Pemeriksa **Ahli Pertama** (dikonfirmasi pemilik; sebutan awal "Ahli Utama" keliru) |
 
 **Acuan 2027:** dokumen ini berlaku untuk TA 2026 dan jadwalnya jatuh pada Februari 2027. Untuk seleksi tahun-tahun berikutnya, angka ini hanya patokan. Profil ujian tetap berupa konfigurasi sehingga mudah diganti.
+
+## 0b. Kepmen PANRB 321/2024 (dibaca langsung)
+
+PDF di situs BKN berupa hasil pindai tanpa lapisan teks, jadi halamannya dirender menjadi gambar lalu dibaca satu per satu (8 halaman). Kepmen 320/2024 (13 halaman) juga dibaca penuh.
+
+| Fakta (TA 2024) | Status | Lokasi |
+|---|---|---|
+| Kisi-kisi TWK: nasionalisme, integritas, bela negara, pilar negara, bahasa negara | ✅ | 321/2024, Diktum KEDUA a |
+| Kisi-kisi TIU: verbal (analogi, silogisme, analitis), numerik (berhitung, deret angka, perbandingan kuantitatif, soal cerita), figural (analogi, ketidaksamaan, serial) | ✅ | Diktum KEDUA b |
+| Kisi-kisi TKP: pelayanan publik, jejaring kerja, sosial budaya, TIK, profesionalisme, anti radikalisme | ✅ | Diktum KEDUA c |
+| Durasi 100 menit. 130 menit bagi disabilitas sensorik netra | ✅ | Diktum KETIGA sampai KELIMA |
+| 110 soal: TWK 30, TIU 35, TKP 45 | ✅ | Diktum KEENAM |
+| TWK dan TIU: benar 5, salah atau kosong 0. TKP: 1 sampai 5, kosong 0 | ✅ | Diktum KETUJUH |
+| Maksimum 150, 175, 225, total 550 | ✅ | Diktum KEDELAPAN |
+| Nilai SKD berlaku untuk satu periode berikutnya | ✅ | Diktum KESEMBILAN dan KESEPULUH |
+| Ambang batas umum 65, 80, 166 | ✅ | Diktum KEDUA BELAS |
+| Cumlaude dan Diaspora: kumulatif 311 dan TIU 85. Disabilitas, Papua, Daerah Tertinggal: kumulatif 286 dan TIU 60 | ✅ | Diktum KELIMA BELAS dan KEENAM BELAS |
+| Kepmen 320/2024 memuat mekanisme dan kebutuhan khusus, **bukan** jumlah soal atau durasi | ✅ | Dibaca penuh |
+
+Hal yang tetap tidak ada di kedua dokumen: aturan bobot TKP per soal, aturan peringkat saat nilai seri, dan perilaku antarmuka CAT.
+
+**Batasan:** semua ini berlaku untuk TA 2024. Kepmen 674/2026 (TA 2026) belum terbaca. Ambang batas BPK 2026 sama dengan 2024, sehingga format kemungkinan sama.
 
 ## 1. Dasar hukum
 
@@ -46,7 +68,7 @@ Dua PDF dari Portal Informasi Rekrutmen ASN disimpan di `docs/` dan dibaca langs
 
 ## 2. Format dan penilaian (CPNS)
 
-Semua baris di bagian ini ⚠️ **sekunder**. Angka konsisten antara dua situs bimbel, Wikipedia, dan beberapa repo open source, dan cocok dengan hitungan 30×5, 35×5, 45×5. Tetapi belum dibaca dari Kepmen.
+Baris di bagian ini awalnya ⚠️ sekunder, lalu **dikonfirmasi dari Kepmen PANRB 321/2024** (lihat bagian 0b). Berlaku untuk TA 2024. Kepmen 674/2026 belum terbaca.
 
 | Komponen | Soal | Skor | Maks |
 |---|---:|---|---:|
@@ -85,7 +107,7 @@ Angka 65/80/166 dikaitkan dengan Kepmen 321/2024 dan dipakai di repo komunitas s
 
 ## 5. Kisi-kisi
 
-⚠️ Sekunder (Wikipedia: [Seleksi Kompetensi Dasar](https://id.wikipedia.org/wiki/Seleksi_Kompetensi_Dasar)). Daftar sub-topik rinci dari dokumen resmi ❌ belum ditemukan.
+✅ Terverifikasi dari Kepmen PANRB 321/2024, Diktum KEDUA (bagian 0b). Daftar di bawah dari Wikipedia hanya ringkasan. Daftar topik lengkap yang dipakai proyek ada di `DECISIONS.md` bagian D.
 
 - **TWK:** nasionalisme, integritas, bela negara, pilar negara, bahasa negara.
 - **TIU:** verbal, numerik, figural.

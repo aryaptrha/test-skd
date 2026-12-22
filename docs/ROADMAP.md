@@ -3,20 +3,23 @@
 ## Fase
 
 ### Fase 0. Verifikasi dan fondasi
-- [x] Ambang batas kebutuhan umum terkunci dari pengumuman BPK TA 2026: 65 / 80 / 166 (kumulatif 311).
-- [ ] **(Manual, Anda)** Ambil Kepmen PANRB 674/2026 dari JDIH untuk jumlah soal, durasi, dan skor TKP.
-- [ ] **(Manual, Anda)** Konfirmasi jabatan: pengumuman memuat Pemeriksa **Ahli Pertama**, bukan Ahli Utama. Cek juga batas pendaftaran (PDF 21 Des, portal 27 Des).
-- [ ] **(Manual, Anda)** Daftar dan jalankan simulasi `cat.bkn.go.id/simulasi`, catat/screenshot perilaku antarmuka.
+- [x] Ambang batas kebutuhan umum terkunci: 65 / 80 / 166 (kumulatif 311), dari pengumuman BPK 2026 dan Kepmen 321/2024.
+- [x] Format SKD terkunci dari Kepmen 321/2024 (TA 2024): 110 soal, 100 menit, skor TWK/TIU 5 dan TKP 1 sampai 5.
+- [x] Jabatan terkonfirmasi: Pemeriksa Ahli Pertama. Pendaftaran diperpanjang sampai 27 Desember 2026.
 - [x] Profil awal: **BPK CPNS 2026 kebutuhan umum**. Profil kedinasan tidak dibuat.
-- [ ] Profil dibuat dengan `verified.format: false` sampai jumlah soal dan durasi terbaca dari Kepmen.
-- [ ] Hapus asumsi pembanding seri (TKP → TIU → TWK) dari kode; tidak terverifikasi.
+- [x] Semua keputusan dicatat di `DECISIONS.md`.
+- [ ] **(Manual, opsional)** Ambil Kepmen PANRB 674/2026 dari JDIH untuk memastikan format 2026 sama dengan 2024. Tanpa ini profil memakai `verified2026: false`.
+- [ ] **(Manual, opsional)** Jalankan simulasi `cat.bkn.go.id/simulasi` dan kirim tangkapan layarnya. Hasilnya hanya mengubah flag `ui` di profil.
+- [ ] Buat profil `content/profiles/bpk-cpns-2026-umum.json` dengan `verified2026: false`.
+- [ ] Petakan topik 20 soal TIU yang ada ke slug resmi dan perbarui verifier.
+- [ ] Jangan implementasikan pembanding seri; aturannya tidak ditemukan di sumber.
 - [ ] Inisialisasi proyek Vite + React + TypeScript dengan Hono di Workers, D1, dan Cloudflare Access.
 
 ### Fase 1. Domain dan data
 - [ ] Skema Zod untuk `Question` dan `ExamProfile`.
 - [ ] Scoring engine + unit test (kasus di `ARCHITECTURE.md`).
 - [ ] Logika pemilihan soal acak.
-- [ ] Schema Dexie dan repository.
+- [ ] Skema D1 (Drizzle), migrasi, dan repository.
 - [ ] Impor JSON + validasi + status review.
 - [ ] Set soal awal kecil (±20 per komponen) untuk uji.
 
@@ -41,7 +44,7 @@
 
 ### Fase 5. Penyempurnaan
 - [ ] Pintasan keyboard.
-- [ ] Mode gelap dan responsif tablet.
+- [ ] Mode gelap dan tampilan nyaman di HP untuk latihan dan review.
 - [ ] Perbesar bank soal ke target 330+.
 
 ## Risiko
@@ -59,13 +62,14 @@
 
 ## Pertanyaan terbuka
 
-Terjawab: jalur (CPNS BPK umum), tahun acuan (TA 2026), hosting dan data (Cloudflare), framework (Vite + Hono).
+Semua keputusan terjawab dan dicatat di `DECISIONS.md`. Yang masih terbuka:
 
-1. **Jabatan:** Pemeriksa Ahli Pertama atau Ahli Utama? Menentukan apakah dokumen ini berlaku untuk Anda.
-2. **Jumlah soal, durasi, skor TKP:** menunggu Kepmen 674/2026.
-3. **Soal TIU figural:** SVG buatan sendiri atau dilewati dulu?
-4. **Kisi-kisi sub-topik:** daftar final per komponen. Sementara memakai daftar sekunder di `RESEARCH.md`.
+1. **Kepmen PANRB 674/2026** belum terbaca. Format 2026 diasumsikan sama dengan 2024 (`verified2026: false`).
+2. **Perilaku CAT asli** (navigasi, acak, konfirmasi selesai). Dijadikan flag profil, perlu tangkapan layar simulasi resmi.
+3. **Aturan bobot TKP** (boleh sama atau tidak). Default unik 1 sampai 5.
+4. **Kapasitas review soal** (target 110 approved sebelum 5 Januari). Lihat `DECISIONS.md` butir 9.
+5. **Soal TIU figural:** dibuat paling akhir, SVG buatan sendiri.
 
 ## Langkah berikutnya
 
-Selesaikan Fase 0, terutama verifikasi angka resmi. Setelah itu Fase 1 bisa dimulai tanpa risiko mengubah konstanta di tengah jalan.
+Ikuti urutan Fase 0 dan Fase 1. Keputusan yang berubah harus dicatat di `DECISIONS.md` lebih dulu.

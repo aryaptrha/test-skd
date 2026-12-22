@@ -7,8 +7,8 @@ Sumber soal: **dibuat AI (Claude)** dari riset kisi-kisi, lalu diverifikasi dan 
 ```ts
 interface Question {
   id: string;                         // "twk-001"
-  component: "TWK" | "TIU" | "TKP";
-  topic: string;                      // sub-topik, lihat daftar di bawah
+  component: string;                  // id komponen dari profil: "twk", "tiu", "tkp"
+  topic: string;                      // slug resmi, lihat DECISIONS.md bagian D
   stem: string;                       // teks soal
   imageUrl?: string;                  // untuk TIU figural
   options: { key: "A"|"B"|"C"|"D"|"E"; text: string; weight?: number }[];
@@ -30,7 +30,15 @@ interface Question {
 | TKP | Wajib `weight` 1–5 di tiap opsi. Tidak ada `correct`. Bobot sebaiknya unik per soal (1,2,3,4,5) |
 | Semua | 5 opsi A–E, `explanation` tidak kosong, `topic` dari daftar yang diizinkan |
 
-Daftar `topic` berasal dari kisi-kisi di `RESEARCH.md` dan bisa disesuaikan setelah verifikasi.
+Daftar `topic` berasal dari kisi-kisi resmi Kepmen PANRB 321/2024 (`DECISIONS.md` bagian D).
+
+### Status review dan hash isi
+
+`status` dan `reviewedAt` pada contoh skema di atas adalah gambaran logis. Sesuai `DECISIONS.md` butir 6, isi soal ada di git, sedangkan **status review disimpan di D1** dan dikaitkan dengan `id` dan `contentHash` (hash dari stem, opsi, kunci, dan pembahasan). Bila isi soal diedit, hash berubah dan status otomatis kembali ke `draft`. Berkas soal di git yang berstatus `draft` tidak pernah masuk ujian.
+
+### Catatan untuk 20 soal TIU yang sudah ada
+
+Soal tiu-001 sampai tiu-020 memakai `topic: "numerik"`, yang bukan slug resmi. Perlu dipetakan ke `numerik-berhitung`, `numerik-deret-angka`, `numerik-perbandingan-kuantitatif`, atau `numerik-soal-cerita`, lalu verifier diperbarui agar mengecek daftar topik dari profil.
 
 ## Aturan khusus TKP
 
