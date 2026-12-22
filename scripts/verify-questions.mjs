@@ -111,8 +111,12 @@ for (const q of questions) {
   for (const o of opts) if (o.svg !== undefined) cekSvg(o.svg, `svg opsi ${o.key}`);
 
   // Duplikat stem
-  const hash = createHash("sha1").update((q.stem ?? "").toLowerCase().replace(/\s+/g, " ").trim()).digest("hex");
-  if (seenHash.has(hash)) err(id, `stem duplikat dengan ${seenHash.get(hash)}`);
+  // Pada soal figural isi soal ada di gambar, jadi kalimat pertanyaan yang sama bukan tanda duplikat.
+  // Hash mencakup stemSvg dan svg semua opsi.
+  const kunciDuplikat = (q.stem ?? "").toLowerCase().replace(/\s+/g, " ").trim()
+    + (String(q.topic).startsWith("figural-") ? "|" + (q.stemSvg ?? "") + "|" + opts.map((o) => o.svg ?? "").join("|") : "");
+  const hash = createHash("sha1").update(kunciDuplikat).digest("hex");
+  if (seenHash.has(hash)) err(id, `soal duplikat dengan ${seenHash.get(hash)}`);
   seenHash.set(hash, id);
 
   // Aturan per komponen
@@ -151,8 +155,10 @@ for (const q of questions) {
   hasil[id] = errors.length > before ? "GAGAL" : "OK";
 }
 
-// Penghitung yatim (soal tidak ada)
-for (const sid of Object.keys(solvers)) if (!seenIds.has(sid)) err(sid, "penghitung tanpa soal");
+// Penghitung yatim (soal tidak ada). Hanya dicek bila seluruh bank diperiksa, bukan satu berkas.
+if (process.argv.length <= 2) {
+  for (const sid of Object.keys(solvers)) if (!seenIds.has(sid)) err(sid, "penghitung tanpa soal");
+}
 
 // Ringkasan
 const per = (fn) => questions.reduce((a, q) => { const k = fn(q); a[k] = (a[k] ?? 0) + 1; return a; }, {});
@@ -172,6 +178,19 @@ if (tkp.length) {
 // Bias panjang TKP: bila opsi berbobot 5 hampir selalu yang terpanjang, jawaban bisa ditebak dari panjang kalimat.
 const tkpValid = tkp.filter((q) => q.options.length === 5 && q.options.every((o) => Number.isInteger(o.weight)));
 if (tkpValid.length >= 5) {
+
+  // Sebaran peringkat panjang opsi bobot 5 (1 = terpendek ... 5 = terpanjang). Acak murni: 20% per peringkat.
+  // Hanya peringatan: memangkas opsi terpanjang cenderung memindahkan bias ke peringkat 4 atau 1.
+  const peringkat = [0, 0, 0, 0, 0];
+  for (const q of tkpValid) {
+    const L = q.options.map((o) => o.text.length);
+    const l5 = q.options.find((o) => o.weight === 5).text.length;
+    const bawah = L.filter((x) => x < l5).length, sama = L.filter((x) => x === l5).length;
+    peringkat[Math.min(4, Math.round(bawah + (sama - 1) / 2))]++;
+  }
+  console.log(`TKP peringkat panjang bobot 5 (terpendek..terpanjang): ${peringkat.join("/")}  (acak murni sekitar 20% per peringkat)`);
+  const dominan = Math.max(...peringkat) / tkpValid.length;
+  if (dominan > 0.4) console.log(`PERINGATAN: satu peringkat panjang memuat ${Math.round(dominan * 100)}% opsi bobot 5. Peserta bisa menebak dari urutan panjang opsi.`);
   const terpanjang = tkpValid.filter((q) => {
     const L = q.options.map((o) => o.text.length);
     return q.options.find((o) => o.weight === 5).text.length === Math.max(...L);

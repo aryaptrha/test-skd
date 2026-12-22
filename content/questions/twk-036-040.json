@@ -1,0 +1,107 @@
+[
+  {
+    "id": "twk-036",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Peraturan Pemerintah Nomor 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil memisahkan kewajiban (Pasal 3 dan Pasal 4) dari larangan (Pasal 5).\nManakah perbuatan berikut yang termasuk larangan bagi PNS menurut Pasal 5?",
+    "options": [
+      {"key": "A", "text": "Melaporkan harta kekayaan kepada pejabat yang berwenang"},
+      {"key": "B", "text": "Memungut biaya tambahan dari pemohon layanan di luar ketentuan yang berlaku"},
+      {"key": "C", "text": "Memberi bawahan kesempatan mengikuti pelatihan untuk mengembangkan kompetensi"},
+      {"key": "D", "text": "Menolak pemberian dari pihak berkepentingan yang berkaitan dengan tugas dan fungsi"},
+      {"key": "E", "text": "Segera melaporkan kepada atasan adanya hal yang dapat merugikan keuangan negara"}
+    ],
+    "correct": "B",
+    "explanation": "Pasal 5 huruf g PP 94/2021 melarang PNS melakukan pungutan di luar ketentuan, sehingga memungut biaya tambahan dari pemohon layanan di luar aturan adalah larangan. Pilihan A adalah kewajiban menurut Pasal 4 huruf e. Pilihan C adalah kewajiban menurut Pasal 4 huruf h. Pilihan D adalah kewajiban menurut Pasal 4 huruf i, jadi yang dilarang justru menerimanya (Pasal 5 huruf k). Pilihan E adalah kewajiban menurut Pasal 4 huruf d. Kesalahan nalar para pengecoh: menganggap setiap perbuatan yang berkaitan dengan uang, laporan, atau pemberian otomatis dilarang, padahal yang dilarang adalah pungutan di luar ketentuan, sedangkan melapor dan menolak pemberian justru kewajiban.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "PP Nomor 94 Tahun 2021 tentang Disiplin Pegawai Negeri Sipil, Pasal 5 huruf g: \"melakukan pungutan di luar ketentuan\". Pengecoh: Pasal 4 huruf e \"melaporkan harta kekayaan kepada pejabat yang berwenang sesuai dengan ketentuan peraturan perundang-undangan\"; huruf h \"memberikan kesempatan kepada bawahan untuk mengembangkan kompetensi\"; huruf i \"menolak segala bentuk pemberian yang berkaitan dengan tugas dan fungsi kecuali penghasilan sesuai dengan ketentuan peraturan perundang-undangan\"; huruf d \"melaporkan dengan segera kepada atasannya apabila mengetahui ada hal yang dapat membahayakan keamanan negara atau merugikan keuangan negara\".",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-037",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Menjelang akhir tahun anggaran, Dimas, staf bagian keuangan, diminta atasan langsungnya membuat berkas pertanggungjawaban kegiatan dengan tanggal yang dimundurkan agar serapan anggaran unit tampak mencapai 100 persen. Atasannya berkata, \"Ini demi nama baik unit, tidak akan ada yang memeriksa.\"\nSikap Dimas yang paling mencerminkan integritas adalah ...",
+    "options": [
+      {"key": "A", "text": "Membuat berkas itu karena atasan yang akan menanggung akibatnya apabila ada pemeriksaan"},
+      {"key": "B", "text": "Membuat berkas itu setelah meminta atasan mengeluarkan perintah tertulis agar tanggung jawab beralih kepada atasan"},
+      {"key": "C", "text": "Membuat berkas itu, tetapi menyimpan catatan pribadi tentang kejadian sebenarnya sebagai bukti bila suatu saat diperlukan"},
+      {"key": "D", "text": "Menolak membuat berkas bertanggal mundur, menjelaskan dasar aturannya kepada atasan, mendokumentasikan permintaan itu, dan melaporkannya lewat saluran resmi bila permintaan tetap diulang"},
+      {"key": "E", "text": "Tidak membuat berkas itu, tetapi hanya menyampaikan keberatan kepada rekan sejawat agar tidak merusak hubungan kerja"}
+    ],
+    "correct": "D",
+    "explanation": "Integritas berarti jujur dan konsisten bertindak benar walau tidak ada yang mengawasi. Berkas bertanggal mundur adalah pemalsuan catatan, sehingga permintaan itu harus ditolak. Pilihan D memenuhi tiga kriteria yang dapat diperiksa: menolak perbuatan tidak jujur, menjelaskan dasar aturan dengan jelas kepada atasan, dan menempuh saluran resmi bila permintaan berlanjut. Pilihan A dan B tetap menghasilkan dokumen palsu dengan dalih pembagian tanggung jawab, padahal perintah atasan tidak menghapus kejujuran pribadi. Pilihan C ikut melakukan pemalsuan lalu menyiapkan perlindungan diri. Pilihan E menolak tetapi tidak menghentikan pelanggaran karena keberatan hanya disampaikan kepada rekan yang tidak berwenang. Soal ini berbasis nilai tanpa pasal.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Tidak mengutip pasal. Prinsip umum integritas (kejujuran, ketangguhan, komitmen, dan konsistensi) sesuai definisi topik pada Kepmen PANRB 321/2024. Teks Kepmen tidak saya baca sendiri untuk soal ini; penilaian situasi adalah pertimbangan penulis soal.",
+    "referenceChecked": false
+  },
+  {
+    "id": "twk-038",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Seorang pengusaha menjanjikan sejumlah uang kepada seorang pegawai negeri anggota panitia pengadaan agar pegawai itu memenangkan perusahaannya dengan cara yang bertentangan dengan kewajibannya. Pegawai itu menerima janji tersebut.\nMenurut Pasal 5 Undang-Undang Nomor 31 Tahun 1999 sebagaimana diubah dengan Undang-Undang Nomor 20 Tahun 2001, pernyataan yang benar adalah ...",
+    "options": [
+      {"key": "A", "text": "Pengusaha sebagai pemberi janji dan pegawai negeri sebagai penerima janji sama-sama dapat dipidana dengan pidana yang sama"},
+      {"key": "B", "text": "Hanya pengusaha yang dapat dipidana, sedangkan pegawai negeri baru dapat dipidana setelah ia benar-benar memenangkan perusahaan itu"},
+      {"key": "C", "text": "Perbuatan itu baru dapat dipidana apabila terbukti telah menimbulkan kerugian keuangan negara"},
+      {"key": "D", "text": "Janji belum dapat dipidana karena yang diatur hanyalah pemberian yang sudah diterima"},
+      {"key": "E", "text": "Pegawai negeri bebas dari pidana bila ia mengembalikan pemberian itu dalam jangka waktu tertentu"}
+    ],
+    "correct": "A",
+    "explanation": "Pasal 5 ayat (1) huruf a memidana setiap orang yang memberi atau menjanjikan sesuatu kepada pegawai negeri agar berbuat atau tidak berbuat dalam jabatannya yang bertentangan dengan kewajibannya. Pasal 5 ayat (2) memidana penerima pemberian atau janji itu dengan pidana yang sama. Pilihan B keliru karena penerima janji sudah dapat dipidana tanpa menunggu perbuatan yang diminta terlaksana. Pilihan C keliru karena unsur Pasal 5 adalah pemberian atau janji dan hubungannya dengan kewajiban jabatan, tanpa syarat kerugian negara. Pilihan D keliru karena rumusan pasal memuat kata menjanjikan. Pilihan E mencampuradukkan suap dengan ketentuan gratifikasi (batas waktu pelaporan pada Pasal 12C), yang tidak berlaku untuk Pasal 5.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001 tentang Pemberantasan Tindak Pidana Korupsi, Pasal 5 ayat (1) huruf a: \"memberi atau menjanjikan sesuatu kepada pegawai negeri atau penyelenggara negara dengan maksud supaya pegawai negeri atau penyelenggara negara tersebut berbuat atau tidak berbuat sesuatu dalam jabatannya, yang bertentangan dengan kewajibannya\"; ayat (2): \"Bagi pegawai negeri atau penyelenggara negara yang menerima pemberian atau janji sebagaimana dimaksud dalam ayat (1) huruf a atau huruf b, dipidana dengan pidana yang sama sebagaimana dimaksud dalam ayat (1).\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-039",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Dalam diskusi santai di ruang kerja, seorang rekan berkata, \"Urusan membela negara itu tugas tentara. Kita sebagai pegawai sipil cukup bekerja saja.\"\nPernyataan yang paling sesuai dengan Pasal 27 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 adalah ...",
+    "options": [
+      {"key": "A", "text": "Pembelaan negara adalah kewajiban Tentara Nasional Indonesia, dan warga sipil hanya membantu apabila diminta"},
+      {"key": "B", "text": "Ikut serta dalam pembelaan negara merupakan hak warga negara, sehingga boleh ditinggalkan oleh yang tidak berminat"},
+      {"key": "C", "text": "Setiap warga negara berhak sekaligus wajib ikut serta dalam upaya pembelaan negara"},
+      {"key": "D", "text": "Kewajiban ikut serta baru timbul setelah negara dinyatakan dalam keadaan perang"},
+      {"key": "E", "text": "Kewajiban ikut serta hanya dibebankan kepada warga negara yang telah menjadi pegawai pemerintah"}
+    ],
+    "correct": "C",
+    "explanation": "Pasal 27 ayat (3) UUD 1945 menyatakan bahwa setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara. Subjeknya setiap warga negara, bukan hanya prajurit, dan sifatnya hak sekaligus kewajiban. Pilihan A mempersempit subjek menjadi TNI. Pilihan B hanya mengambil unsur hak dan membuang unsur kewajiban. Pilihan D menambahkan syarat keadaan perang yang tidak ada dalam pasal. Pilihan E mempersempit subjek menjadi pegawai pemerintah. Kesalahan nalar pada keempat pengecoh adalah menambah atau mengurangi subjek atau sifat yang dirumuskan pasal.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 27 ayat (3): \"Setiap warga negara berhak dan wajib ikut serta dalam upaya pembelaan negara.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-040",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Seorang dokter berstatus ASN bertugas bertahun-tahun di puskesmas sebuah daerah terpencil dan perbatasan, melayani warga setiap hari. Menurut Pasal 6 ayat (2) Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, bentuk keikutsertaan dalam usaha Bela Negara yang paling tepat menggambarkan pengabdian dokter tersebut adalah ...",
+    "options": [
+      {"key": "A", "text": "Pendidikan kewarganegaraan"},
+      {"key": "B", "text": "Pelatihan dasar kemiliteran secara wajib"},
+      {"key": "C", "text": "Pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela"},
+      {"key": "D", "text": "Pengabdian sebagai prajurit Tentara Nasional Indonesia secara wajib"},
+      {"key": "E", "text": "Pengabdian sesuai dengan profesi"}
+    ],
+    "correct": "E",
+    "explanation": "Pasal 6 ayat (2) menyebut empat bentuk keikutsertaan Warga Negara dalam usaha Bela Negara: pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI secara sukarela atau wajib, dan pengabdian sesuai dengan profesi. Dokter yang melayani masyarakat memakai keahlian profesinya, sehingga bentuknya adalah pengabdian sesuai dengan profesi (huruf d). Pilihan A adalah proses pembinaan kesadaran, bukan pengabdian kerja. Pilihan B dan pilihan C dan D menyangkut jalur kemiliteran, sedangkan dokter dalam soal tidak menjadi prajurit maupun mengikuti pelatihan kemiliteran. Kesalahan nalar para pengecoh adalah mengira bela negara selalu bermakna kegiatan militer.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, Pasal 6 ayat (2): \"Keikutsertaan Warga Negara dalam usaha Bela Negara sebagaimana dimaksud pada ayat (1) diselenggarakan melalui: a. pendidikan kewarganegaraan; b. pelatihan dasar kemiliteran secara wajib; c. pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela atau secara wajib; dan d. pengabdian sesuai dengan profesi.\"",
+    "referenceChecked": true
+  }
+]

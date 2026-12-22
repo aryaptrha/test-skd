@@ -1,0 +1,172 @@
+[
+  {
+    "id": "tiu-036",
+    "component": "tiu",
+    "topic": "verbal-analogi",
+    "stem": "Kedelai : tempe = ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sawah : padi"
+      },
+      {
+        "key": "B",
+        "text": "Susu : keju"
+      },
+      {
+        "key": "C",
+        "text": "Petani : cangkul"
+      },
+      {
+        "key": "D",
+        "text": "Garam : asin"
+      },
+      {
+        "key": "E",
+        "text": "Kopi : cangkir"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Kedelai adalah bahan baku yang diolah (difermentasi) menjadi tempe, jadi relasinya bahan dan hasil olahan. Susu diolah menjadi keju, relasi yang sama. Sawah : padi adalah tempat dan tanaman yang tumbuh di sana, bukan bahan yang diolah. Petani : cangkul adalah pelaku dan alat. Garam : asin adalah zat dan sifat rasanya. Kopi : cangkir adalah isi dan wadah; pengecoh A dan E menarik karena sama-sama berkaitan dengan makanan atau minuman, tetapi tidak ada proses pengolahan bahan menjadi produk.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-037",
+    "component": "tiu",
+    "topic": "verbal-analogi",
+    "stem": "Kemarau : kekeringan = ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Banjir : hujan"
+      },
+      {
+        "key": "B",
+        "text": "Sawah : padi"
+      },
+      {
+        "key": "C",
+        "text": "Es : dingin"
+      },
+      {
+        "key": "D",
+        "text": "Dokter : pasien"
+      },
+      {
+        "key": "E",
+        "text": "Kelalaian : kecelakaan"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Kemarau panjang menyebabkan kekeringan, jadi relasinya sebab lalu akibat dengan urutan sebab di depan. Kelalaian dapat menyebabkan kecelakaan, dengan urutan yang sama. Banjir : hujan juga sebab-akibat, tetapi urutannya terbalik (akibat lalu sebab), sehingga tidak sejajar; ini pengecoh bagi yang hanya memeriksa jenis relasi tanpa memeriksa arahnya. Sawah : padi adalah tempat dan tanaman, Es : dingin adalah benda dan sifatnya, Dokter : pasien adalah pelaku dan sasaran layanan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-038",
+    "component": "tiu",
+    "topic": "verbal-silogisme",
+    "stem": "Premis 1: Tidak ada pegawai magang yang memiliki akses brankas.\nPremis 2: Sebagian petugas verifikasi memiliki akses brankas.\nKesimpulan yang PASTI benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua pegawai magang bukan petugas verifikasi"
+      },
+      {
+        "key": "B",
+        "text": "Sebagian pegawai magang adalah petugas verifikasi"
+      },
+      {
+        "key": "C",
+        "text": "Sebagian petugas verifikasi bukan pegawai magang"
+      },
+      {
+        "key": "D",
+        "text": "Semua petugas verifikasi memiliki akses brankas"
+      },
+      {
+        "key": "E",
+        "text": "Sebagian pegawai magang memiliki akses brankas"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Premis 2 menjamin ada sedikitnya satu petugas verifikasi yang memiliki akses brankas. Menurut premis 1, orang itu pasti bukan pegawai magang. Jadi sebagian petugas verifikasi bukan pegawai magang (C). Opsi A terlalu kuat: premis tidak melarang pegawai magang menjadi petugas verifikasi yang tidak memiliki akses brankas. Opsi B tidak dijamin karena bisa saja tidak ada pegawai magang yang menjadi petugas verifikasi. Opsi D mengubah 'sebagian' menjadi 'semua'. Opsi E bertentangan langsung dengan premis 1.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-039",
+    "component": "tiu",
+    "topic": "verbal-analitis",
+    "stem": "Lima auditor, yaitu Rina, Sari, Tono, Umar, dan Vera, masing-masing mempresentasikan hasil pemeriksaan pada satu hari berbeda dari Senin sampai Jumat dalam satu pekan. Diketahui:\n1. Rina presentasi lebih awal daripada Sari.\n2. Tono presentasi tepat sehari setelah Umar.\n3. Vera tidak presentasi pada hari Senin maupun Jumat.\n4. Sari presentasi lebih awal daripada Umar.\nSiapa yang pasti presentasi pada hari Kamis?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Umar"
+      },
+      {
+        "key": "B",
+        "text": "Tono"
+      },
+      {
+        "key": "C",
+        "text": "Sari"
+      },
+      {
+        "key": "D",
+        "text": "Vera"
+      },
+      {
+        "key": "E",
+        "text": "Rina"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Dari syarat 1 dan 4, urutannya Rina, lalu Sari, lalu Umar, dan dari syarat 2 Tono tepat sesudah Umar. Jadi Rina, Sari, Umar, Tono berurutan (tidak harus berdampingan kecuali Umar-Tono), dan Vera disisipkan di Selasa, Rabu, atau Kamis. Jika Vera di Kamis, Umar-Tono tidak punya dua hari berurutan sesudah Sari, jadi tidak mungkin. Tersisa dua susunan: Rina, Vera, Sari, Umar, Tono atau Rina, Sari, Vera, Umar, Tono. Pada keduanya Umar presentasi hari Kamis. Tono selalu Jumat, bukan Kamis. Sari dan Vera berganti antara Selasa dan Rabu, jadi tidak pasti. Rina selalu Senin.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-040",
+    "component": "tiu",
+    "topic": "verbal-analitis",
+    "stem": "Enam pegawai, yaitu Ani, Budi, Candra, Dina, Eka, dan Fajar, dibagi menjadi dua tim pemeriksa yang masing-masing beranggotakan tepat tiga orang. Diketahui:\n1. Ani dan Budi berada di tim yang berbeda.\n2. Candra dan Dina berada di tim yang sama.\n3. Eka tidak satu tim dengan Candra.\n4. Jika Ani satu tim dengan Candra, maka Budi satu tim dengan Eka.\nPernyataan yang PASTI benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ani dan Candra satu tim"
+      },
+      {
+        "key": "B",
+        "text": "Budi dan Dina satu tim"
+      },
+      {
+        "key": "C",
+        "text": "Ani dan Eka satu tim"
+      },
+      {
+        "key": "D",
+        "text": "Eka dan Fajar satu tim"
+      },
+      {
+        "key": "E",
+        "text": "Budi dan Fajar satu tim"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Candra dan Dina satu tim (syarat 2), Eka di tim lain (syarat 3). Ani dan Budi terpisah (syarat 1), sehingga tepat satu dari mereka melengkapi tim Candra-Dina, dan yang lain masuk tim Eka. Tim Candra-Dina sudah penuh tiga orang, jadi Fajar pasti masuk tim Eka. Syarat 4 terpenuhi pada kedua kemungkinan, sehingga ada dua pembagian: {Ani, Candra, Dina} dan {Budi, Eka, Fajar}, atau {Budi, Candra, Dina} dan {Ani, Eka, Fajar}. Eka dan Fajar satu tim pada keduanya (D). Opsi A, B, C, dan E masing-masing hanya benar pada salah satu pembagian; pengecoh E muncul jika syarat 4 dibaca sebagai 'Ani pasti satu tim dengan Candra'.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

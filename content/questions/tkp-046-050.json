@@ -1,0 +1,192 @@
+[
+  {
+    "id": "tkp-046",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda petugas layanan konsultasi perizinan usaha di sebuah kantor instansi. Seorang pengunjung penyandang tuli menghampiri loket dan menunjukkan tulisan di layar ponselnya: ia ingin mengetahui syarat perizinan usaha kecilnya. Anda belum menguasai bahasa isyarat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengarahkannya ke loket informasi agar dilayani petugas yang lebih berpengalaman, lalu Anda melayani pengunjung berikutnya.",
+        "weight": 1
+      },
+      {
+        "key": "B",
+        "text": "Membaca tulisan di ponselnya, menjawab lewat ketikan, lalu memastikan ia paham seluruh syarat sebelum pergi dari loket.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Meminta ia kembali besok bersama pendamping yang menguasai bahasa isyarat, karena Anda khawatir keliru menjelaskan.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Berbicara lebih keras dan pelan sambil menunjuk formulir, karena menurut Anda cara itu cukup agar ia mengerti persyaratannya.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Melayani lewat tulisan seperlunya, lalu memberinya brosur syarat perizinan untuk dipelajari sendiri.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (B): kebutuhan pengunjung dipenuhi saat itu juga lewat media yang ia pakai, dan kepahamannya dipastikan sehingga layanan tuntas. Bobot 4 (E): ia tetap dilayani lewat tulisan, tetapi kepahamannya tidak dipastikan dan sisanya dilimpahkan kepadanya; pembedanya kriteria tuntas (c). Bobot 3 (C): niatnya menjaga ketepatan informasi, tetapi layanan ditunda dan beban berpindah kepada pengunjung, sedangkan ia sudah menyampaikan keperluannya lewat tulisan; pembedanya kepentingan pihak terdampak (b). Bobot 2 (D): Anda berusaha, tetapi cara berbicara keras tidak sesuai dengan kondisi pengunjung sehingga tidak efektif. Bobot 1 (A): pengunjung dilempar ke loket lain tanpa jaminan terlayani, padahal Anda dapat melayaninya.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-047",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Instansi Anda membuka stan sosialisasi dalam sebuah pameran layanan publik di daerah. Seorang pelaku usaha bertanya tentang tata cara memperoleh izin edar produknya, urusan yang ditangani instansi lain. Anda hanya tahu sebagian jawabannya dan tidak yakin sepenuhnya benar.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyebutkan instansi yang berwenang beserta alamatnya, lalu mempersilakan pelaku usaha menanyakan hal teknisnya langsung di sana.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Menjawab sebisanya dari pengetahuan sendiri supaya pelaku usaha merasa terlayani, walaupun Anda belum yakin sesuai ketentuan.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa urusan itu bukan tugas unit Anda, sehingga tidak dibahas di stan ini dan sebaiknya ia mengurusnya sendiri.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Meminta ia menuliskan pertanyaannya dan menjanjikan jawaban lewat surel setelah pameran, sambil melayani pengunjung lain di stan.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan bagian yang pasti Anda ketahui, menyebut instansi berwenang, lalu membantu menghubungkannya ke petugasnya.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): hanya menyampaikan informasi yang pasti, menunjuk instansi berwenang, dan membantu menghubungkan sehingga kebutuhan pelaku usaha terpenuhi (proaktif dan tuntas, c; sesuai kewenangan, a). Bobot 4 (A): rujukan ke instansi berwenang sudah tepat dan sesuai kewenangan (a), tetapi pelaku usaha dibiarkan mencari sendiri tanpa bantuan penghubung, sehingga kurang tuntas (c). Bobot 3 (D): ada tindak lanjut, tetapi tidak menunjuk instansi yang berwenang dan jawaban tertunda; Anda pun belum tentu dapat menjawabnya karena bukan kewenangan unit Anda. Bobot 2 (B): menjawab di luar keyakinan berisiko menyesatkan pelaku usaha, meski niatnya melayani. Bobot 1 (C): menolak tanpa menunjukkan arah, tidak ada upaya memenuhi kebutuhan pelaku usaha.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-048",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda penghubung unit kerja sama dalam kunjungan studi banding delegasi dari lembaga pemeriksa negara mitra. Sehari sebelum acara, pihak delegasi mengubah jumlah peserta dari enam menjadi sepuluh orang. Unit protokol dan unit anggaran sudah menyusun ruang serta konsumsi berdasarkan daftar semula.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyiapkan sendiri tambahan kursi dan konsumsi dengan dana pribadi agar tidak merepotkan unit lain, lalu melapor setelah acara selesai.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Mengirim surel berisi perubahan daftar peserta kepada kedua unit dan atasan, lalu menunggu tanggapan mereka sebelum bertindak.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Segera menghubungi kedua unit, menyampaikan perubahan dan batas waktunya, lalu menanyakan apa yang masih dapat disesuaikan sebelum acara.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Meneruskan perubahan hanya kepada unit protokol karena unit itu yang mengurus ruangan, lalu meminta mereka mengabari unit lain.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Meminta delegasi memakai daftar semula karena persiapan telah selesai, lalu menyampaikan hal itu sebagai keputusan unit Anda tanpa perundingan.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Bobot 5 (C): informasi disampaikan langsung ke semua pihak terkait dengan batas waktu yang jelas dan dilanjutkan dialog mencari solusi bersama (komunikasi jelas, d; proaktif, c). Bobot 4 (B): semua pihak terkait diberi tahu secara tertulis dan atasan dilibatkan, tetapi untuk perubahan H-1 sekadar menunggu terlalu pasif sehingga kurang proaktif (c). Bobot 3 (D): hanya sebagian pihak diberi tahu dan unit anggaran bergantung pada perantara, sehingga jalur komunikasi tidak lengkap (d). Bobot 2 (A): Anda bekerja sendiri dengan dana pribadi, melewati prosedur anggaran, dan unit terkait baru tahu setelah acara (a, d). Bobot 1 (E): menolak kebutuhan mitra secara sepihak atas nama unit tanpa berkoordinasi dengan pihak mana pun, merusak kerja sama.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-049",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda anggota tim survei yang akan mewawancarai warga sebuah kampung. Setibanya di sana, kepala kampung meminta tim mengikuti musyawarah warga terlebih dahulu sebelum wawancara dimulai, karena adat setempat menghendaki hal semacam ini dibahas bersama. Ketua tim tampak cemas karena jadwal survei di kampung itu hanya tiga hari.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti musyawarah, menjelaskan tujuan dan jadwal survei kepada warga, lalu menyesuaikan rencana wawancara dengan kesepakatannya.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Mewawancarai warga yang bersedia secara perorangan, karena izin tertulis dari kecamatan sudah dipegang tim dan dianggap cukup.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti musyawarah dan hasilnya, lalu melapor kepada ketua tim bahwa jadwal survei di kampung itu perlu diundurkan.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Meminta pemandu dari kecamatan menyampaikan bahwa wawancara tidak dapat menunggu musyawarah karena jadwal tim sudah ditetapkan.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Hadir di musyawarah tetapi meminta pembahasannya dibatasi satu jam dan keputusannya diserahkan kepada kepala kampung agar jadwal tim tidak terganggu.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (A): menghormati tata cara setempat sekaligus menjelaskan tujuan secara langsung kepada warga dan menyesuaikan rencana, sehingga survei tetap dapat berjalan dengan dukungan warga (kepentingan pihak terdampak, b; proaktif, c). Bobot 4 (C): menghormati musyawarah dan melaporkan dampaknya kepada ketua tim sesuai jalur (d), tetapi tidak menjelaskan tujuan kepada warga dan belum menawarkan penyesuaian rencana (kurang proaktif, c). Bobot 3 (E): hadir, tetapi menekan proses musyawarah demi jadwal sehingga penghormatan hanya sebagian (b). Bobot 2 (B): izin administratif dipakai untuk melewati adat, sehingga warga merasa tidak dihargai dan wawancara berisiko tidak jujur. Bobot 1 (D): menolak musyawarah secara terbuka lewat perantara, paling bertentangan dengan sikap menghargai adat.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-050",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda ketua tim kecil yang anggotanya berasal dari beragam daerah. Dalam rapat, seorang anggota yang lama bertugas di daerah itu menanggapi usulan jadwal baru dengan kalimat \"nanti kita lihat dulu\". Anggota lain yang baru pindah langsung mencatatnya sebagai persetujuan dan mulai menyusun rencana kerja. Anda menangkap bahwa tanggapan tadi tampaknya berarti keberatan secara halus.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta anggota baru menahan rencananya, lalu menanyakan maksud tanggapan itu kepada rekan tersebut lewat pesan singkat hari itu juga.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Meminta semua anggota menyampaikan pendapat secara lugas dan tegas pada rapat berikutnya agar tidak ada lagi salah tafsir antaranggota.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Menegur anggota baru di depan tim karena salah menafsirkan, lalu memintanya mempelajari kebiasaan bicara setempat sendiri.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan dengan santun di luar rapat apakah ada yang mengganjal dari usulan itu, lalu membahasnya ulang bersama tim.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Membiarkan rencana berjalan sesuai catatan anggota baru, karena tanggapan yang tidak tegas tidak dapat dihitung sebagai penolakan.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (D): menyelesaikan salah tafsir langsung pada sumbernya dengan cara yang santun dan tidak mempermalukan, lalu membahas ulang bersama sehingga semua pihak terakomodasi (b, c, d). Bobot 4 (A): menahan rencana dan mengonfirmasi maksud tanggapan kepada orang yang tepat (d), tetapi lewat pesan singkat yang mudah disalahartikan lagi dan tanpa pembahasan ulang bersama (kurang tuntas, c). Bobot 3 (B): mencegah salah tafsir ke depan, tetapi menuntut semua orang menyeragamkan gaya bicara dan tidak menyelesaikan keberatan yang sedang terjadi (b, c). Bobot 2 (E): membiarkan padahal Anda tahu ada keberatan, sehingga keberatan itu terabaikan dan rencana berisiko dikerjakan sia-sia. Bobot 1 (C): mempermalukan anggota baru di depan tim dan membebankan adaptasi hanya pada satu pihak.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

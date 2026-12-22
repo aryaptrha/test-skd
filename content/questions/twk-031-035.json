@@ -1,0 +1,182 @@
+[
+  {
+    "id": "twk-031",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Pasal 1 ayat (3) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyatakan bahwa Indonesia adalah negara hukum. Seorang pegawai loket perizinan menerima berkas dari pemohon yang ternyata kenalan dekatnya. Berkas itu belum memenuhi satu persyaratan tertulis. Tindakan yang paling mencerminkan prinsip negara hukum adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "meloloskan berkas karena pemohon dikenal baik dan persyaratan itu dianggap hanya formalitas"
+      },
+      {
+        "key": "B",
+        "text": "menunda keputusan sampai ada arahan lisan dari rekan yang lebih senior di unitnya"
+      },
+      {
+        "key": "C",
+        "text": "meminta pemohon melengkapi persyaratan sesuai ketentuan yang berlaku, sama seperti pemohon lain"
+      },
+      {
+        "key": "D",
+        "text": "menolak berkas tanpa penjelasan agar proses cepat selesai dan antrean tidak menumpuk"
+      },
+      {
+        "key": "E",
+        "text": "menerima berkas dengan syarat pemohon menandatangani surat pernyataan akan melengkapinya kelak"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Prinsip negara hukum berarti tindakan pejabat didasarkan pada peraturan yang berlaku dan berlaku sama bagi semua orang. Opsi C menerapkan persyaratan tertulis secara setara dan memberi pemohon jalan melengkapinya. A mengutamakan kedekatan pribadi sehingga melanggar kesamaan perlakuan. B menggantungkan keputusan pada arahan lisan, bukan pada aturan tertulis. D menolak tanpa penjelasan sehingga pemohon tidak mengetahui dasar penolakan. E membuat persyaratan menjadi dapat dinegosiasikan lewat pernyataan yang tidak diatur dalam ketentuan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 1 ayat (3): \"Negara Indonesia adalah negara hukum.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-032",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Pasal 29 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya dan beribadat menurut agama dan kepercayaannya. Sebuah kantor pemerintah beranggotakan pegawai dengan agama berbeda dan hendak menyusun kebijakan yang mengamalkan sila pertama Pancasila. Kebijakan yang paling sesuai adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "menyediakan waktu dan tempat yang layak bagi tiap pegawai untuk beribadah menurut keyakinannya masing-masing"
+      },
+      {
+        "key": "B",
+        "text": "menyelenggarakan ibadah bersama setiap pagi dengan tata cara satu agama agar seluruh pegawai kompak"
+      },
+      {
+        "key": "C",
+        "text": "melarang semua kegiatan ibadah di lingkungan kantor agar tidak ada pegawai yang merasa dibedakan"
+      },
+      {
+        "key": "D",
+        "text": "memberi fasilitas ibadah hanya untuk agama yang dianut paling banyak pegawai karena jumlahnya terbesar"
+      },
+      {
+        "key": "E",
+        "text": "mewajibkan pegawai menyampaikan alasan tertulis kepada atasan setiap kali hendak beribadah"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Sila pertama dan Pasal 29 ayat (2) menempatkan kebebasan beribadah sebagai hak tiap penduduk yang dijamin negara, sehingga instansi memfasilitasinya secara adil. A memenuhi hal itu. B memaksakan tata cara satu agama kepada pegawai lain. C meniadakan ibadah padahal negara menjamin kebebasan itu. D membedakan perlakuan menurut jumlah pemeluk, padahal jaminan berlaku bagi tiap-tiap penduduk. E menambah beban birokrasi pada pelaksanaan hak yang sudah dijamin.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 29 ayat (2): \"Negara menjamin kemerdekaan tiap-tiap penduduk untuk memeluk agamanya masing-masing dan untuk beribadat menurut agamanya dan kepercayaannya itu.\" (ayat (1): \"Negara berdasar atas Ketuhanan Yang Maha Esa.\")",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-033",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Berdasarkan Pasal 20 Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 setelah perubahan, pernyataan yang benar mengenai pembentukan undang-undang adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Dewan Perwakilan Rakyat membahas dan menetapkan rancangan undang-undang sendiri tanpa pembahasan bersama Presiden"
+      },
+      {
+        "key": "B",
+        "text": "rancangan undang-undang yang tidak mendapat persetujuan bersama boleh diajukan lagi pada persidangan Dewan Perwakilan Rakyat masa itu"
+      },
+      {
+        "key": "C",
+        "text": "rancangan undang-undang yang tidak disahkan Presiden dalam tiga puluh hari menjadi batal dan harus diajukan dari awal"
+      },
+      {
+        "key": "D",
+        "text": "Presiden memegang kekuasaan membentuk undang-undang, sedangkan Dewan Perwakilan Rakyat hanya memberi pertimbangan"
+      },
+      {
+        "key": "E",
+        "text": "rancangan undang-undang yang telah disetujui bersama dan tidak disahkan Presiden dalam tiga puluh hari sah menjadi undang-undang"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 20 ayat (5) menyatakan rancangan undang-undang yang telah disetujui bersama tetapi tidak disahkan Presiden dalam tiga puluh hari sejak disetujui sah menjadi undang-undang dan wajib diundangkan, sehingga E benar. A keliru karena ayat (2) mengharuskan pembahasan oleh DPR dan Presiden untuk persetujuan bersama. B keliru karena ayat (3) melarang pengajuan kembali pada persidangan DPR masa itu. C membalik akibat ayat (5): hasilnya sah, bukan batal. D keliru karena ayat (1) menyebut DPR yang memegang kekuasaan membentuk undang-undang.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 20 ayat (5): \"Dalam hal rancangan undang-undang yang telah disetujui bersama tersebut tidak disahkan oleh Presiden dalam waktu tiga puluh hari semenjak rancangan undang-undang tersebut disetujui, rancangan undang-undang tersebut sah menjadi undang-undang dan wajib diundangkan.\" Juga ayat (1): \"Dewan Perwakilan Rakyat memegang kekuasaan membentuk undang-undang.\" ayat (2): \"Setiap rancangan undang-undang dibahas oleh Dewan Perwakilan Rakyat dan Presiden untuk mendapat persetujuan bersama.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-034",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Pasal 25A Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyebut Negara Kesatuan Republik Indonesia sebagai negara kepulauan yang berciri Nusantara. Menurut pasal tersebut, batas-batas dan hak-hak atas wilayah negara ditetapkan dengan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "peraturan menteri"
+      },
+      {
+        "key": "B",
+        "text": "undang-undang"
+      },
+      {
+        "key": "C",
+        "text": "keputusan presiden"
+      },
+      {
+        "key": "D",
+        "text": "ketetapan perjanjian antardaerah"
+      },
+      {
+        "key": "E",
+        "text": "peraturan daerah provinsi"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Pasal 25A menyatakan wilayah negara kepulauan yang berciri Nusantara itu memiliki batas-batas dan hak-hak yang ditetapkan dengan undang-undang, sehingga B benar. Wilayah yang meliputi seluruh kepulauan adalah kepentingan nasional bersama, sehingga bentuk pengaturannya bukan peraturan menteri (A), keputusan presiden (C), perjanjian antardaerah (D), atau peraturan daerah provinsi (E) yang jangkauannya lebih sempit atau tidak disebut dalam pasal.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 25A: \"Negara Kesatuan Republik Indonesia adalah sebuah negara kepulauan yang berciri Nusantara dengan wilayah yang batas-batas dan hak-haknya ditetapkan dengan undang-undang.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-035",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Panitia sebuah instansi akan menjamu delegasi dari luar negeri dan perlu memilih cendera mata. Anggota panitia berbeda pendapat. Pendapat yang paling mencerminkan kebanggaan terhadap karya bangsa secara dewasa adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "memilih barang impor bermerek terkenal karena dinilai lebih berkelas di mata tamu"
+      },
+      {
+        "key": "B",
+        "text": "memilih kerajinan lokal yang paling murah karena yang penting berasal dari dalam negeri"
+      },
+      {
+        "key": "C",
+        "text": "menolak membeli apa pun yang bermerek asing meskipun tidak ada hubungannya dengan cendera mata"
+      },
+      {
+        "key": "D",
+        "text": "memilih kerajinan khas daerah yang berkualitas dan memuat identitas budaya, dengan kemasan layak serta mutu diperiksa lebih dulu"
+      },
+      {
+        "key": "E",
+        "text": "menyerahkan pilihan sepenuhnya kepada penyedia tanpa kriteria apa pun asalkan harganya sesuai anggaran"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Kebanggaan terhadap karya bangsa berarti menampilkan karya yang membawa identitas budaya sekaligus layak dibanggakan mutunya, sehingga D benar. A merendahkan karya sendiri. B menjadikan harga murah sebagai satu-satunya ukuran sehingga justru dapat menurunkan citra karya bangsa. C berlebihan: nasionalisme tidak berarti menolak semua hal yang asing. E tidak menunjukkan sikap apa pun karena tidak ada kriteria identitas maupun mutu.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Soal berbasis nilai tanpa pasal. Prinsip nasionalisme sesuai definisi topik pada Kepmen PANRB 321/2024 (mewujudkan kepentingan nasional dengan tetap mempertahankan identitas nasional). Teks Kepmen tidak saya baca sendiri.",
+    "referenceChecked": false
+  }
+]

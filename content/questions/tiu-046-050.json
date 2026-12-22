@@ -1,0 +1,172 @@
+[
+  {
+    "id": "tiu-046",
+    "component": "tiu",
+    "topic": "numerik-berhitung",
+    "stem": "Tiga bilangan prima p, p + 2, dan p + 6 disebut serangkai jika ketiganya sama-sama prima. Contohnya p = 5 karena 5, 7, dan 11 semuanya prima.\nBanyak bilangan prima p kurang dari 100 yang membentuk rangkaian seperti itu adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "1"
+      },
+      {
+        "key": "B",
+        "text": "2"
+      },
+      {
+        "key": "C",
+        "text": "3"
+      },
+      {
+        "key": "D",
+        "text": "4"
+      },
+      {
+        "key": "E",
+        "text": "5"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Bilangan prima p > 3 tidak habis dibagi 3. Agar p + 2 tidak habis dibagi 3, p tidak boleh bersisa 1 jika dibagi 3, sehingga p bersisa 2 (p = 3 gagal karena 9 bukan prima). Kandidat ganjil yang bersisa 2 saat dibagi 3 dan p + 2 prima: 5, 11, 17, 29, 41, 59, 71. Periksa p + 6: 5 menjadi 11 (prima), 11 menjadi 17 (prima), 17 menjadi 23 (prima), 29 menjadi 35 (bukan), 41 menjadi 47 (prima), 59 menjadi 65 (bukan), 71 menjadi 77 (bukan). Jadi p = 5, 11, 17, 41, yaitu 4 bilangan. Pengecoh 3: lupa memeriksa 17. Pengecoh 5: menganggap 29 lolos karena 29 dan 31 prima tanpa memeriksa 35. Pengecoh 2 dan 1: berhenti terlalu awal setelah contoh pertama.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-047",
+    "component": "tiu",
+    "topic": "numerik-berhitung",
+    "stem": "Banyak faktor positif dari 360 yang habis dibagi 6 adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "18"
+      },
+      {
+        "key": "B",
+        "text": "12"
+      },
+      {
+        "key": "C",
+        "text": "24"
+      },
+      {
+        "key": "D",
+        "text": "6"
+      },
+      {
+        "key": "E",
+        "text": "8"
+      }
+    ],
+    "correct": "B",
+    "explanation": "360 = 2^3 x 3^2 x 5. Faktor yang kelipatan 6 harus memuat sedikitnya satu 2 dan satu 3: pangkat 2 punya 3 pilihan (1 sampai 3), pangkat 3 punya 2 pilihan (1 sampai 2), pangkat 5 punya 2 pilihan (0 atau 1), sehingga 3 x 2 x 2 = 12 (sama dengan banyak faktor dari 360/6 = 60). Pengecoh 18: banyak faktor genap. Pengecoh 24: banyak seluruh faktor 360. Pengecoh 6: melupakan pilihan faktor 5. Pengecoh 8: menganggap tiap bilangan prima hanya punya dua pilihan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-048",
+    "component": "tiu",
+    "topic": "numerik-deret-angka",
+    "stem": "Perhatikan deret berikut: 2, 3, 7, 16, 32, 57, ...\nAngka selanjutnya dalam deret tersebut adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "93"
+      },
+      {
+        "key": "B",
+        "text": "89"
+      },
+      {
+        "key": "C",
+        "text": "91"
+      },
+      {
+        "key": "D",
+        "text": "92"
+      },
+      {
+        "key": "E",
+        "text": "94"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Selisih antarsuku berurutan: 1, 4, 9, 16, 25, yaitu bilangan kuadrat berurutan. Selisih berikutnya 6^2 = 36, sehingga suku berikutnya 57 + 36 = 93. Pengecoh 91: selisih kedua dianggap tetap 9 (25 + 9 = 34). Pengecoh 92: selisih 35 (menambah 10 pada 25). Pengecoh 89: selisih 32 (menggandakan selisih 16). Pengecoh 94: selisih 37 (menambah 12 pada 25).",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-049",
+    "component": "tiu",
+    "topic": "numerik-perbandingan-kuantitatif",
+    "stem": "Kelas A terdiri atas 20 siswa dengan nilai rata-rata 72, sedangkan kelas B terdiri atas 30 siswa dengan nilai rata-rata 68.\nP = nilai rata-rata seluruh siswa kedua kelas.\nQ = rata-rata dari nilai rata-rata kedua kelas.\nBagaimana hubungan antara P dan Q?",
+    "options": [
+      {
+        "key": "A",
+        "text": "P lebih besar dari Q"
+      },
+      {
+        "key": "B",
+        "text": "P sama dengan Q"
+      },
+      {
+        "key": "C",
+        "text": "Hubungan P dan Q tidak dapat ditentukan"
+      },
+      {
+        "key": "D",
+        "text": "P dua kali Q"
+      },
+      {
+        "key": "E",
+        "text": "P lebih kecil dari Q"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Jumlah seluruh nilai = 20 x 72 + 30 x 68 = 1.440 + 2.040 = 3.480, sehingga P = 3.480 : 50 = 69,6. Q = (72 + 68) : 2 = 70. Jadi P lebih kecil dari Q karena kelas B yang rata-ratanya lebih rendah memiliki lebih banyak siswa. Pengecoh P sama dengan Q: mengabaikan perbedaan jumlah siswa. P lebih besar: salah memberi bobot pada kelas A. Tidak dapat ditentukan: data jumlah siswa sebenarnya cukup. P dua kali Q: tidak masuk akal karena rata-rata gabungan selalu di antara kedua rata-rata.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-050",
+    "component": "tiu",
+    "topic": "numerik-soal-cerita",
+    "stem": "Lima tahun lalu umur ayah tepat 6 kali umur anaknya. Empat tahun lagi umur ayah tepat 3 kali umur anaknya.\nUmur ayah akan tepat dua kali umur anaknya dalam ... tahun lagi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "9,5"
+      },
+      {
+        "key": "B",
+        "text": "11"
+      },
+      {
+        "key": "C",
+        "text": "19"
+      },
+      {
+        "key": "D",
+        "text": "22"
+      },
+      {
+        "key": "E",
+        "text": "30"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Misalkan umur sekarang ayah a dan anak c. Dari a - 5 = 6(c - 5) diperoleh a = 6c - 25. Dari a + 4 = 3(c + 4) diperoleh a = 3c + 8. Maka 6c - 25 = 3c + 8, c = 11 dan a = 41. Agar umur ayah dua kali umur anak: 41 + t = 2(11 + t), sehingga t = 19. Pengecoh 9,5: membagi selisih 19 dengan 2. Pengecoh 11: umur anak sekarang. Pengecoh 22: dua kali umur anak sekarang. Pengecoh 30: selisih umur ayah dan anak.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

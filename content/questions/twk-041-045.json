@@ -1,0 +1,107 @@
+[
+  {
+    "id": "twk-041",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Sebuah kantor pelayanan perizinan di instansi pemerintah daerah menyediakan seluruh formulir permohonan layanan publik hanya dalam bahasa Inggris, dengan alasan banyak pemohonnya investor asing. Tindakan yang sesuai dengan ketentuan UU Nomor 24 Tahun 2009 adalah ...",
+    "options": [
+      { "key": "A", "text": "Formulir dibiarkan berbahasa Inggris karena pemohon utamanya investor asing." },
+      { "key": "B", "text": "Formulir diganti bahasa daerah setempat agar mudah dipahami warga." },
+      { "key": "C", "text": "Kewajiban itu hanya berlaku untuk surat yang dikirim ke luar instansi, sehingga formulir boleh berbahasa Inggris." },
+      { "key": "D", "text": "Formulir disediakan dalam bahasa Indonesia, karena pelayanan administrasi publik di instansi pemerintahan wajib menggunakan bahasa Indonesia." },
+      { "key": "E", "text": "Formulir boleh berbahasa Inggris sampai ada permintaan tertulis dari pemohon yang meminta bahasa Indonesia." }
+    ],
+    "correct": "D",
+    "explanation": "Pasal 30 UU Nomor 24 Tahun 2009 mewajibkan bahasa Indonesia dalam pelayanan administrasi publik di instansi pemerintahan, tanpa pengecualian untuk pemohon asing. Pengecoh A keliru karena pasal itu tidak mengenal pengecualian berdasarkan asal pemohon. Pengecoh B menukar bahasa Indonesia dengan bahasa daerah, padahal yang diwajibkan adalah bahasa Indonesia. Pengecoh C mempersempit kewajiban pada surat keluar, sedangkan pasal ini mengatur pelayanan publik. Pengecoh E menganggap kewajiban baru berlaku setelah ada permintaan, padahal kewajiban itu berlaku tanpa syarat tersebut.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 30: \"Bahasa Indonesia wajib digunakan dalam pelayanan administrasi publik di instansi pemerintahan.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-042",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Sebuah kabupaten akan menandatangani nota kesepahaman dengan sebuah perusahaan swasta yang berbadan hukum Indonesia. Tidak ada pihak asing dalam kerja sama ini. Ketentuan UU Nomor 24 Tahun 2009 yang paling tepat diterapkan pada naskah nota kesepahaman tersebut adalah ...",
+    "options": [
+      { "key": "A", "text": "Naskah cukup ditulis dalam bahasa Inggris, karena pihak swasta bebas memilih bahasa kerja sama." },
+      { "key": "B", "text": "Naskah wajib ditulis dalam bahasa Indonesia dan juga dalam bahasa Inggris, sebagai syarat kerja sama dengan badan usaha." },
+      { "key": "C", "text": "Bahasa Indonesia hanya wajib jika kesepahaman ditandatangani pejabat pemerintah, bukan oleh badan usaha swasta." },
+      { "key": "D", "text": "Naskah wajib ditulis dalam bahasa daerah yang disepakati kedua pihak, karena bahasa Indonesia hanya wajib untuk instansi pemerintah." },
+      { "key": "E", "text": "Naskah wajib ditulis dalam bahasa Indonesia, dan karena tidak ada pihak asing, tidak ada keharusan naskah berbahasa asing." }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 31 ayat (1) mewajibkan bahasa Indonesia dalam nota kesepahaman yang melibatkan instansi pemerintah dan lembaga swasta Indonesia. Ayat (2) baru mewajibkan naskah tambahan dalam bahasa asing bila pihak asing terlibat. Pengecoh A keliru karena lembaga swasta Indonesia termasuk dalam ayat (1). Pengecoh B menerapkan ayat (2) pada kasus tanpa pihak asing. Pengecoh C mempersempit ayat (1) hanya pada pejabat pemerintah. Pengecoh D menyebut bahasa daerah sebagai naskah wajib, padahal pasal ini mewajibkan bahasa Indonesia.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 31 ayat (1): \"Bahasa Indonesia wajib digunakan dalam nota kesepahaman atau perjanjian yang melibatkan lembaga negara, instansi pemerintah Republik Indonesia, lembaga swasta Indonesia atau perseorangan warga negara Indonesia.\" dan ayat (2): nota kesepahaman yang melibatkan pihak asing ditulis juga dalam bahasa nasional pihak asing tersebut dan/atau bahasa Inggris.",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-043",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Rudi menyusun laporan evaluasi unit dan menulis empat kalimat berikut. Kalimat yang seluruh katanya sesuai ejaan dan bentuk baku menurut KBBI adalah ...",
+    "options": [
+      { "key": "A", "text": "Hasil analisis data menunjukkan praktik kerja belum optimal." },
+      { "key": "B", "text": "Hasil analisa data menunjukkan praktik kerja belum optimal." },
+      { "key": "C", "text": "Hasil analisis data menunjukan praktik kerja belum optimal." },
+      { "key": "D", "text": "Hasil anilisis data menunjukkan praktik kerja belum optimal." },
+      { "key": "E", "text": "Hasil analisis data menunjukkan praktek kerja belum optimal." }
+    ],
+    "correct": "A",
+    "explanation": "Bentuk baku yang dipakai: analisis (serapan dari analysis), praktik (dari practice), dan menunjukkan (dengan kk). Hanya kalimat A yang memakai ketiganya secara benar. Pengecoh B memakai analisa, bentuk yang tidak dibakukan KBBI. Pengecoh C menulis menunjukan tanpa kk. Pengecoh D salah eja menjadi anilisis. Pengecoh E menulis praktek, bentuk tidak baku dari praktik.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Tidak mengutip pasal. Kaidah ejaan bahasa Indonesia dan bentuk baku menurut KBBI (analisis, praktik, menunjukkan). Teks KBBI dan pedoman ejaan belum saya baca sendiri.",
+    "referenceChecked": false
+  },
+  {
+    "id": "twk-044",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Seorang pegawai menjelaskan struktur wilayah negara kepada peserta orientasi. Pernyataan yang paling tepat sesuai Pasal 18 ayat (1) UUD Negara Republik Indonesia Tahun 1945 adalah ...",
+    "options": [
+      { "key": "A", "text": "Negara Kesatuan Republik Indonesia dibagi atas negara-negara bagian yang masing-masing memiliki konstitusi sendiri." },
+      { "key": "B", "text": "Pemerintahan daerah provinsi, kabupaten, dan kota cukup diatur dengan peraturan daerah masing-masing." },
+      { "key": "C", "text": "Wilayah NKRI dibagi atas daerah provinsi, provinsi dibagi atas kabupaten dan kota, dan tiap daerah itu memiliki pemerintahan daerah yang diatur dengan undang-undang." },
+      { "key": "D", "text": "Kabupaten dan kota berada langsung di bawah presiden tanpa melalui provinsi." },
+      { "key": "E", "text": "Pembagian daerah ditetapkan setiap lima tahun oleh keputusan menteri dalam negeri." }
+    ],
+    "correct": "C",
+    "explanation": "Pasal 18 ayat (1) menyatakan NKRI dibagi atas daerah provinsi, provinsi dibagi atas kabupaten dan kota, dan tiap daerah memiliki pemerintahan daerah yang diatur dengan undang-undang. Pengecoh A keliru karena NKRI bersifat kesatuan, bukan negara bagian yang berkonstitusi sendiri. Pengecoh B keliru karena pasal menyebut undang-undang, bukan peraturan daerah. Pengecoh D menghapus peran provinsi yang disebut pasal. Pengecoh E menyebut keputusan menteri dan jangka waktu lima tahun, yang tidak ada dalam pasal.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah Sekretariat Jenderal MPR, Pasal 18 ayat (1)): \"Negara Kesatuan Republik Indonesia dibagi atas daerah-daerah provinsi dan daerah provinsi itu dibagi atas kabupaten dan kota, yang tiap-tiap provinsi, kabupaten, dan kota itu mempunyai pemerintahan daerah, yang diatur dengan undang-undang.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-045",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Sebuah unit ASN yang mengelola data kependudukan menerima tawaran konsultan asing: seluruh basis data disimpan di server luar negeri dan dikelola penyedia asing karena biayanya lebih murah. Sikap ASN yang paling sesuai dengan nasionalisme, yaitu mewujudkan kepentingan nasional dengan tetap menjaga identitas nasional, adalah ...",
+    "options": [
+      { "key": "A", "text": "Menerima tawaran karena penghematan anggaran negara juga termasuk kepentingan nasional." },
+      { "key": "B", "text": "Membahas alternatif yang tetap menjaga pengelolaan data oleh negara, lalu menyampaikan usulan itu kepada pimpinan melalui jalur resmi." },
+      { "key": "C", "text": "Menerima tawaran tanpa melapor, karena keputusan teknis berada di tangan penyedia." },
+      { "key": "D", "text": "Mengusulkan agar unit menolak semua kerja sama teknologi dengan pihak asing dalam bentuk apa pun." },
+      { "key": "E", "text": "Mengabaikan tawaran karena data kependudukan bukan urusan unit kerja." }
+    ],
+    "correct": "B",
+    "explanation": "Jawaban B mengusahakan kepentingan nasional, yaitu data kependudukan tetap dikelola negara, sambil memakai jalur resmi. Pengecoh A tampak masuk akal karena hemat anggaran memang bermanfaat, tetapi penghematan itu dibayar dengan lepasnya kendali negara atas data warganya, yang merupakan kepentingan nasional yang lebih besar. Pengecoh C menyerahkan keputusan tanpa koordinasi dan tanpa laporan. Pengecoh D keliru ke arah sebaliknya: nasionalisme tidak berarti menutup diri dari semua kerja sama asing (chauvinisme), melainkan menjaga kepentingan nasional dalam kerja sama itu. Pengecoh E melepaskan tanggung jawab unit kerja atas data yang dikelolanya.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Tidak mengutip pasal. Prinsip nasionalisme sesuai definisi topik pada Kepmen PANRB 321/2024 (mewujudkan kepentingan nasional melalui cita-cita dan tujuan yang sama dengan tetap mempertahankan identitas nasional). Teks Kepmen belum saya baca sendiri.",
+    "referenceChecked": false
+  }
+]

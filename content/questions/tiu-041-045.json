@@ -1,0 +1,201 @@
+[
+  {
+    "id": "tiu-041",
+    "component": "tiu",
+    "topic": "figural-analogi",
+    "stem": "Gambar pertama berhubungan dengan gambar kedua menurut suatu aturan. Gambar manakah yang tepat menggantikan tanda tanya?",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0,0)\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"none\"/><circle cx=\"50\" cy=\"50\" r=\"14\" fill=\"currentColor\"/></g><circle cx=\"115\" cy=\"38\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"115\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><g transform=\"translate(130,0)\"><circle cx=\"50\" cy=\"50\" r=\"40\" fill=\"none\"/><rect x=\"37\" y=\"37\" width=\"26\" height=\"26\" fill=\"currentColor\"/></g><line x1=\"246\" y1=\"40\" x2=\"264\" y2=\"40\"/><line x1=\"246\" y1=\"60\" x2=\"264\" y2=\"60\"/><g transform=\"translate(280,0)\"><polygon points=\"50,6 88.11,72 11.89,72\" fill=\"none\"/><polygon points=\"50,36 63.31,45.67 58.23,61.33 41.77,61.33 36.69,45.67\" fill=\"currentColor\"/></g><circle cx=\"395\" cy=\"38\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"395\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><g transform=\"translate(410,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" rx=\"8\" stroke-dasharray=\"6 5\"/><path d=\"M38,38 C38,22 62,22 62,38 C62,50 50,50 50,62\"/><circle cx=\"50\" cy=\"77\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/></g></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segi lima kosong di luar, segitiga penuh menghadap atas di dalam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,10 88.04,37.64 73.51,82.36 26.49,82.36 11.96,37.64\" fill=\"none\"/><polygon points=\"50,32 65.59,59 34.41,59\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Segitiga kosong di luar, segi lima penuh di dalam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,6 88.11,72 11.89,72\" fill=\"none\"/><polygon points=\"50,36 63.31,45.67 58.23,61.33 41.77,61.33 36.69,45.67\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Segi lima kosong di luar, segitiga kosong menghadap atas di dalam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,10 88.04,37.64 73.51,82.36 26.49,82.36 11.96,37.64\" fill=\"none\"/><polygon points=\"50,32 65.59,59 34.41,59\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Persegi kosong di luar, segitiga penuh menghadap atas di dalam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\" fill=\"none\"/><polygon points=\"50,32 65.59,59 34.41,59\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Segi lima kosong di luar, persegi penuh di dalam",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,10 88.04,37.64 73.51,82.36 26.49,82.36 11.96,37.64\" fill=\"none\"/><rect x=\"38\" y=\"38\" width=\"24\" height=\"24\" fill=\"currentColor\"/></svg>"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Dari gambar pertama ke kedua, bentuk luar dan bentuk dalam bertukar tempat: persegi luar dan lingkaran dalam menjadi lingkaran luar dan persegi dalam. Isi ikut posisi, bukan bentuk: bingkai luar tetap kosong dan bentuk dalam tetap penuh. Pada gambar ketiga (segitiga luar, segi lima dalam), hasilnya segi lima kosong di luar dan segitiga penuh di dalam, tetap menghadap atas (A). B hanya menyalin gambar ketiga tanpa menukar. C menukar bentuk tetapi isi segitiga hilang. D hanya mengganti bentuk dalam, sedangkan bentuk luar tetap persegi. E memakai persegi sebagai bentuk dalam, bukan segitiga.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-042",
+    "component": "tiu",
+    "topic": "figural-analogi",
+    "stem": "Gambar pertama berhubungan dengan gambar kedua dengan dua aturan sekaligus. Gambar manakah yang tepat menggantikan tanda tanya?",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 520 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0,0)\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/><circle cx=\"14\" cy=\"14\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></g><circle cx=\"115\" cy=\"38\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"115\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><g transform=\"translate(130,0)\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"38\" y1=\"14\" x2=\"38\" y2=\"86\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"86\"/><circle cx=\"86\" cy=\"14\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></g><line x1=\"246\" y1=\"40\" x2=\"264\" y2=\"40\"/><line x1=\"246\" y1=\"60\" x2=\"264\" y2=\"60\"/><g transform=\"translate(280,0)\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"38\" y1=\"14\" x2=\"38\" y2=\"86\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"86\"/><circle cx=\"86\" cy=\"86\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></g><circle cx=\"395\" cy=\"38\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><circle cx=\"395\" cy=\"62\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/><g transform=\"translate(410,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" rx=\"8\" stroke-dasharray=\"6 5\"/><path d=\"M38,38 C38,22 62,22 62,38 C62,50 50,50 50,62\"/><circle cx=\"50\" cy=\"77\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/></g></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Persegi dengan 3 garis tegak, titik di sudut kanan-atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"32\" y1=\"14\" x2=\"32\" y2=\"86\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"86\"/><circle cx=\"86\" cy=\"14\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Persegi dengan 2 garis tegak, titik di sudut kiri-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"38\" y1=\"14\" x2=\"38\" y2=\"86\"/><line x1=\"62\" y1=\"14\" x2=\"62\" y2=\"86\"/><circle cx=\"14\" cy=\"86\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Persegi dengan 3 garis tegak, titik di sudut kanan-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"32\" y1=\"14\" x2=\"32\" y2=\"86\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"86\"/><circle cx=\"86\" cy=\"86\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Persegi dengan 3 garis tegak, titik di sudut kiri-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"32\" y1=\"14\" x2=\"32\" y2=\"86\"/><line x1=\"50\" y1=\"14\" x2=\"50\" y2=\"86\"/><line x1=\"68\" y1=\"14\" x2=\"68\" y2=\"86\"/><circle cx=\"14\" cy=\"86\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Persegi dengan 4 garis tegak, titik di sudut kiri-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"14\" y=\"14\" width=\"72\" height=\"72\"/><line x1=\"28.4\" y1=\"14\" x2=\"28.4\" y2=\"86\"/><line x1=\"42.8\" y1=\"14\" x2=\"42.8\" y2=\"86\"/><line x1=\"57.2\" y1=\"14\" x2=\"57.2\" y2=\"86\"/><line x1=\"71.6\" y1=\"14\" x2=\"71.6\" y2=\"86\"/><circle cx=\"14\" cy=\"86\" r=\"6.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Aturan 1: jumlah garis tegak di dalam persegi bertambah satu (1 menjadi 2). Aturan 2: titik berpindah satu sudut searah jarum jam (kiri-atas ke kanan-atas). Gambar ketiga memiliki 2 garis dengan titik di kanan-bawah, sehingga hasilnya 3 garis dengan titik di kiri-bawah (D). A: jumlah garis benar tetapi titik bergeser berlawanan arah jarum jam. B: titik benar tetapi garis tidak bertambah. C: garis benar tetapi titik tidak berpindah. E: titik benar tetapi garis bertambah dua.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-043",
+    "component": "tiu",
+    "topic": "figural-ketidaksamaan",
+    "stem": "Perhatikan kelima gambar pada pilihan jawaban A sampai E. Empat gambar memiliki satu sifat yang sama, sedangkan satu gambar tidak.\nManakah gambar yang berbeda dari keempat gambar lainnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segitiga sama kaki menghadap atas, kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,12 80,82 20,82\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Layang-layang runcing ke kanan, berarsir tipis",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"90,50 62,75 10,50 62,25\" fill=\"currentColor\" fill-opacity=\"0.25\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Segi lima simetris runcing ke bawah, penuh",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"78,52 50,86 22,52 32,14 68,14\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Segi lima memanjang runcing ke kiri, kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"8,50 50,18 88,38 88,62 50,82\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Segi empat tidak beraturan tanpa simetri, berarsir tipis",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"17.71,27.61 70.51,17.03 75.11,80.42 25.04,83.48\" fill=\"currentColor\" fill-opacity=\"0.25\"/></svg>"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Sifat yang dimiliki empat gambar: tepat satu sumbu simetri (segitiga sama kaki, layang-layang, dan dua segi lima simetris). Gambar E, segi empat tidak beraturan, tidak memiliki sumbu simetri. Sifat lain tidak membedakan satu lawan empat: jumlah sisi (3, 4, 5, 5, 4), isi (kosong, berarsir tipis, atau penuh, tersebar), arah gambar yang berbeda-beda, kecembungan, adanya sisi sejajar, dan adanya sudut siku-siku.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-044",
+    "component": "tiu",
+    "topic": "figural-serial",
+    "stem": "Perhatikan deret gambar pada soal. Setiap gambar berubah dari gambar sebelumnya menurut pola tertentu.\nGambar manakah yang menggantikan tanda tanya?",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0,0)\"><line x1=\"50\" y1=\"20\" x2=\"81.18\" y2=\"38\"/><line x1=\"81.18\" y1=\"38\" x2=\"81.18\" y2=\"74\"/><line x1=\"81.18\" y1=\"74\" x2=\"50\" y2=\"92\"/><line x1=\"50\" y1=\"92\" x2=\"18.82\" y2=\"74\"/><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(110,0)\"><line x1=\"81.18\" y1=\"38\" x2=\"81.18\" y2=\"74\"/><line x1=\"81.18\" y1=\"74\" x2=\"50\" y2=\"92\"/><line x1=\"50\" y1=\"92\" x2=\"18.82\" y2=\"74\"/><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(220,0)\"><line x1=\"81.18\" y1=\"74\" x2=\"50\" y2=\"92\"/><line x1=\"50\" y1=\"92\" x2=\"18.82\" y2=\"74\"/><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(330,0)\"><line x1=\"50\" y1=\"92\" x2=\"18.82\" y2=\"74\"/><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(440,0)\"><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(550,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" rx=\"8\" stroke-dasharray=\"6 5\"/><path d=\"M38,38 C38,22 62,22 62,38 C62,50 50,50 50,62\"/><circle cx=\"50\" cy=\"77\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/></g></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segi enam terbuka dengan dua sisi tersisa di sisi kiri dan kiri-atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Segi enam terbuka dengan satu sisi tersisa di sisi kiri",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><line x1=\"18.82\" y1=\"74\" x2=\"18.82\" y2=\"38\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Segi enam terbuka dengan satu sisi tersisa di sisi kiri-atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><line x1=\"18.82\" y1=\"38\" x2=\"50\" y2=\"20\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Segi enam terbuka dengan satu sisi tersisa di sisi kanan-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><line x1=\"81.18\" y1=\"74\" x2=\"50\" y2=\"92\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Segi enam terbuka dengan satu sisi tersisa di sisi kanan-atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><line x1=\"50\" y1=\"20\" x2=\"81.18\" y2=\"38\"/><circle cx=\"50\" cy=\"8\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Titik kecil di atas menandai arah gambar yang tidak berubah. Pada tiap langkah, satu sisi segi enam dihilangkan, dimulai dari sisi kanan-atas lalu berputar searah jarum jam (kanan-atas, kanan, kanan-bawah, kiri-bawah). Sisa pada gambar kelima adalah sisi kiri dan kiri-atas; langkah berikutnya menghilangkan sisi kiri, sehingga tersisa satu sisi kiri-atas (C). A: tidak ada sisi yang dihilangkan lagi. B: sisi yang tersisa salah (sisi kiri-atas yang dihilangkan). D: sisa sisi di seberang. E: sisi yang tersisa justru sisi yang pertama kali dihilangkan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-045",
+    "component": "tiu",
+    "topic": "figural-serial",
+    "stem": "Perhatikan deret gambar pada soal. Setiap gambar berubah dari gambar sebelumnya menurut dua pola yang berjalan bersamaan.\nGambar manakah yang menggantikan tanda tanya?",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 660 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(0,0)\"><circle cx=\"50\" cy=\"38\" r=\"6\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"10\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(110,0)\"><circle cx=\"50\" cy=\"38\" r=\"10\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"26\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(220,0)\"><circle cx=\"50\" cy=\"38\" r=\"14\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"42\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(330,0)\"><circle cx=\"50\" cy=\"38\" r=\"18\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"58\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(440,0)\"><circle cx=\"50\" cy=\"38\" r=\"22\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"74\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></g><g transform=\"translate(550,0)\"><rect x=\"4\" y=\"4\" width=\"92\" height=\"92\" rx=\"8\" stroke-dasharray=\"6 5\"/><path d=\"M38,38 C38,22 62,22 62,38 C62,50 50,50 50,62\"/><circle cx=\"50\" cy=\"77\" r=\"3.2\" fill=\"currentColor\" stroke=\"none\"/></g></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lingkaran sedang (jari-jari 22), titik di tanda paling kanan",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"38\" r=\"22\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"90\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Lingkaran lebih besar (jari-jari 26), titik di tanda paling kanan",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"38\" r=\"26\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"90\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Lingkaran sangat besar (jari-jari 30), titik di tanda paling kanan",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"38\" r=\"30\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"90\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Lingkaran lebih besar (jari-jari 26), titik di tanda kelima",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"38\" r=\"26\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"74\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Lingkaran lebih besar (jari-jari 26), titik di tanda paling kiri",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"38\" r=\"26\"/><line x1=\"10\" y1=\"88\" x2=\"90\" y2=\"88\"/><line x1=\"10\" y1=\"83\" x2=\"10\" y2=\"93\"/><line x1=\"26\" y1=\"83\" x2=\"26\" y2=\"93\"/><line x1=\"42\" y1=\"83\" x2=\"42\" y2=\"93\"/><line x1=\"58\" y1=\"83\" x2=\"58\" y2=\"93\"/><line x1=\"74\" y1=\"83\" x2=\"74\" y2=\"93\"/><line x1=\"90\" y1=\"83\" x2=\"90\" y2=\"93\"/><circle cx=\"10\" cy=\"88\" r=\"5.5\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Pola 1: lingkaran membesar, jari-jarinya bertambah 4 tiap langkah (6, 10, 14, 18, 22) sehingga berikutnya 26. Pola 2: titik bergeser satu tanda ke kanan sepanjang garis (tanda ke-1 sampai ke-5), sehingga berikutnya di tanda ke-6, paling kanan. Jawabannya B. A: titik benar tetapi lingkaran tidak membesar. C: titik benar tetapi lingkaran membesar terlalu banyak. D: lingkaran benar tetapi titik tidak bergeser. E: lingkaran benar tetapi titik kembali ke awal.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

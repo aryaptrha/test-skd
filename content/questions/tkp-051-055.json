@@ -1,0 +1,92 @@
+[
+  {
+    "id": "tkp-051",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Anda menjadi penyelenggara rapat daring pembahasan data bersama dinas pemerintah daerah yang dijadwalkan pukul 10.00. Dua jam sebelumnya, tautan rapat tersebar di grup pesan terbuka yang beranggotakan puluhan orang dari luar instansi. Pengaturan ruang tunggu pada aplikasi rapat belum diaktifkan, dan peserta dari daerah sudah bersiap untuk bergabung.",
+    "options": [
+      { "key": "A", "text": "Mengirim tautan baru hanya kepada peserta yang sudah terdaftar, dan ruang tunggu baru diaktifkan bila ada peserta tak dikenal yang masuk saat rapat sudah berjalan.", "weight": 2 },
+      { "key": "B", "text": "Mengaktifkan ruang tunggu dan mengganti tautan, lalu menyampaikan tautan baru hanya kepada rekan internal yang akan hadir.", "weight": 4 },
+      { "key": "C", "text": "Membiarkan rapat berjalan seperti rencana karena grup itu berisi orang yang dikenal dan pembahasan hari itu tidak memuat data rahasia.", "weight": 1 },
+      { "key": "D", "text": "Mengaktifkan ruang tunggu dan memberi tahu pihak daerah bahwa tautan lama mungkin tersebar, tetapi tautan itu tetap dibiarkan berlaku agar peserta tidak kebingungan.", "weight": 3 },
+      { "key": "E", "text": "Mengaktifkan ruang tunggu, mengganti tautan rapat, dan memberi tahu pihak daerah tentang tautan baru yang berlaku untuk rapat hari itu.", "weight": 5 }
+    ],
+    "explanation": "Kriteria yang dipakai: (a) pengamanan rapat sesuai prosedur, (b) kepentingan peserta daerah, (c) tuntas, tidak menyisakan celah, (d) komunikasi tepat jalur. Bobot 5 (E): memenuhi a, b, c, dan d. Ruang tunggu mencegah peserta tak dikenal masuk, tautan lama diganti, dan pihak daerah diberi tahu sehingga tidak tertinggal. Bobot 4 (B): pengamanan teknis tuntas (ruang tunggu dan tautan baru), tetapi pihak daerah tidak diberi tahu tautan baru sehingga peserta terancam tidak bisa masuk. Bobot 3 (D): pihak daerah diberi tahu dan ruang tunggu aktif, tetapi tautan lama dibiarkan berlaku sehingga celah tetap terbuka. Pembeda bobot 4 dan 3 yang dapat diperiksa: apakah tautan lama dinonaktifkan (B ya, D tidak) dan apakah pihak daerah diberi tahu tautan baru atau kondisi rapat (D ya, B tidak). Bobot 2 (A): tautan baru hanya dikirim ke peserta terdaftar, tetapi tautan lama tidak dinonaktifkan dan ruang tunggu ditunda, sehingga risiko masuk tanpa izin tetap ada selama rapat. Bobot 1 (C): mengabaikan risiko dengan asumsi bahwa anggota grup dikenal; asumsi itu tidak diperiksa, dan data yang dibahas tetap bisa terpapar.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-052",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Instansi Anda memperbarui aplikasi pengolah data yang dipakai tim setiap hari. Pada versi baru, format lembar kerja berubah dan beberapa rumus lama tidak lagi menghasilkan angka yang benar. Laporan tim harus diserahkan dua hari lagi, sedangkan sebagian rekan belum mengetahui perubahan itu.",
+    "options": [
+      { "key": "A", "text": "Memeriksa rumus yang rusak, melaporkannya kepada pengelola aplikasi, dan menyelesaikan bagian terdampak secara manual agar laporan tepat waktu.", "weight": 4 },
+      { "key": "B", "text": "Menyerahkan laporan memakai angka dari versi lama tanpa diperiksa ulang, karena tenggat hari ini lebih penting daripada ketepatan angka pada tahap ini.", "weight": 1 },
+      { "key": "C", "text": "Memeriksa rumus yang rusak, melaporkannya kepada pengelola aplikasi, dan membagikan panduan singkat kepada seluruh anggota tim.", "weight": 5 },
+      { "key": "D", "text": "Menyelesaikan bagian terdampak sendiri secara manual, dan meminta satu rekan yang paham aplikasi membantu; rekan lain belajar sendiri.", "weight": 2 },
+      { "key": "E", "text": "Membagikan panduan singkat kepada tim dan menghitung ulang bagian terdampak agar tepat waktu, tetapi kerusakan rumus tidak dilaporkan karena dianggap membaik sendiri.", "weight": 3 }
+    ],
+    "explanation": "Kriteria yang dipakai: (a) perbaikan dilakukan lewat jalur resmi, yaitu pengelola aplikasi, (b) kepentingan rekan yang belum memahami perubahan, (c) akar masalah ditangani sampai tuntas, (d) laporan selesai tepat waktu tanpa mengorbankan ketepatan. Bobot 5 (C): memenuhi a, b, c, dan d. Rumus diperiksa, pengelola diberi tahu agar aplikasi diperbaiki, dan tim mendapat panduan sehingga kesalahan serupa tidak terulang. Bobot 4 (A): rumus diperiksa dan dilaporkan ke pengelola, laporan selesai dengan perhitungan manual, tetapi tim tidak mendapat panduan sehingga rekan lain tetap berpotensi keliru. Bobot 3 (E): panduan sampai ke tim dan laporan selesai, tetapi kerusakan tidak dilaporkan sehingga akar masalah tetap ada. Pembeda bobot 4 dan 3 yang dapat diperiksa: apakah kerusakan dilaporkan ke pengelola (A ya, E tidak) dan apakah panduan dibagikan ke tim (E ya, A tidak). Bobot 2 (D): laporan diselesaikan dan satu rekan dimintai bantuan, tetapi sebagian besar tim dibiarkan belajar sendiri, sehingga kepentingan mereka diabaikan. Bobot 1 (B): laporan memuat angka yang belum tentu benar hanya demi tenggat, sehingga tanggung jawab atas ketepatan data diabaikan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-053",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Dalam rapat tim, seorang rekan menyebut hasil kerja Anda \"ceroboh dan membebani orang lain\" di depan anggota lain. Nada komentarnya keras, tetapi sebagian kritiknya berkaitan dengan dua kali keterlambatan Anda menyerahkan data kepada rekan tersebut bulan ini.",
+    "options": [
+      { "key": "A", "text": "Mengakui keterlambatan yang memang terjadi, meminta maaf, lalu mengajak rekan itu membahas jadwal penyerahan data secara terpisah dan mencatatnya bersama.", "weight": 5 },
+      { "key": "B", "text": "Menjelaskan kepada rekan itu secara pribadi bahwa keterlambatan terjadi karena beban kerja, meminta maklum, dan berjanji lebih teliti.", "weight": 3 },
+      { "key": "C", "text": "Mendiamkan rekan itu dan menahan pekerjaan untuknya sampai ia meminta maaf, karena komentarnya di depan tim sudah melampaui batas kewajaran dan merendahkan.", "weight": 1 },
+      { "key": "D", "text": "Mengakui keterlambatan itu di depan rapat, meminta maaf, dan langsung menyerahkan data yang tertunda pada hari itu juga, tanpa menunggu diminta.", "weight": 4 },
+      { "key": "E", "text": "Membela diri di rapat dengan menyatakan keterlambatan itu bukan sepenuhnya salah Anda, lalu meminta rekan juga menjaga ketepatan waktu.", "weight": 2 }
+    ],
+    "explanation": "Kriteria yang dipakai: (a) menanggapi kritik dengan sikap yang sopan dan adil, (b) memperhatikan kepentingan rekan yang menunggu data, (c) tuntas, yaitu kekurangan benar-benar diperbaiki, (d) tanggapan disampaikan lewat jalur yang tepat. Bobot 5 (A): memenuhi a, b, c, dan d. Kritik yang benar diakui, permintaan maaf disampaikan, dan jadwal penyerahan dibahas secara pribadi agar rekan memperoleh kepastian. Bobot 4 (D): kekurangan diakui dan data langsung diserahkan (c terpenuhi), tetapi tanggapan disampaikan di forum terbuka sehingga tidak tepat jalur (d tidak terpenuhi). Bobot 3 (B): penjelasan disampaikan secara pribadi (d terpenuhi), tetapi data yang tertunda tidak diserahkan dan jadwal tidak disepakati, sehingga kepentingan rekan belum terlayani. Pembeda bobot 4 dan 3 yang dapat diperiksa: apakah tanggapan disampaikan di forum terbuka (D ya, B tidak) dan apakah data yang tertunda diserahkan saat itu (D ya, B tidak). Bobot 2 (E): sikap defensif, mengalihkan kesalahan kepada rekan, dan tidak ada perbaikan konkret atas keterlambatan. Bobot 1 (C): menahan pekerjaan rekan sebagai balasan sehingga kepentingan orang lain dirugikan dan masalah makin besar.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-054",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Saat merapikan arsip unit, Anda menemukan catatan rekomendasi dari pemeriksaan dua tahun lalu. Satu rekomendasi kecil, yaitu pembaruan daftar aset, tampaknya belum dijalankan dan tidak ada dokumen yang menyatakan penyelesaiannya. Selisihnya tidak material, sedangkan unit sedang sibuk menyusun laporan akhir tahun.",
+    "options": [
+      { "key": "A", "text": "Membiarkannya saja karena selisihnya tidak material, laporan akhir tahun lebih mendesak, dan rekomendasi lama biasanya sudah tidak relevan.", "weight": 1 },
+      { "key": "B", "text": "Menanyakan status rekomendasi itu kepada penanggung jawab aset, dan jika jawabannya memuaskan, tidak perlu dicatat karena bukan temuan material.", "weight": 4 },
+      { "key": "C", "text": "Menganggap temuan itu tidak penting dan membiarkannya, tetapi menyinggungnya sebentar dalam rapat unit supaya tidak dianggap menyembunyikan sesuatu, tanpa rincian status.", "weight": 2 },
+      { "key": "D", "text": "Mencatatnya, menanyakan status kepada penanggung jawab, dan memasukkannya ke daftar pantau sampai rekomendasi itu benar-benar tuntas.", "weight": 5 },
+      { "key": "E", "text": "Mencatatnya dalam daftar pantau dan menunggu pembahasan berikutnya, karena pengurusan aset sudah menjadi tanggung jawab penanggung jawab.", "weight": 3 }
+    ],
+    "explanation": "Kriteria yang dipakai: (a) rekomendasi pemeriksaan dipantau sesuai prosedur tindak lanjut, (b) kepentingan pihak yang menunggu penyelesaian, (c) proaktif dan tuntas, (d) komunikasi dan pencatatan dilakukan lewat jalur yang semestinya. Bobot 5 (D): memenuhi a, b, c, dan d. Temuan dicatat, status ditanyakan, dan dipantau sampai selesai sehingga tidak hilang dari perhatian. Bobot 4 (B): status ditanyakan secara aktif (c sebagian), tetapi temuan tidak dicatat sehingga bila jawabannya keliru tidak ada jejak yang bisa ditindaklanjuti. Bobot 3 (E): temuan dicatat dalam daftar pantau (a dan d terpenuhi), tetapi tidak ada upaya menanyakan status sehingga penyelesaian bergantung pada pembahasan yang belum pasti. Pembeda bobot 4 dan 3 yang dapat diperiksa: apakah status ditanyakan kepada penanggung jawab (B ya, E tidak) dan apakah temuan dicatat dalam daftar pantau (E ya, B tidak). Bobot 2 (C): temuan disebut sekilas di rapat tanpa ditindaklanjuti, sehingga hanya tampak transparan dan tidak menyelesaikan persoalan. Bobot 1 (A): temuan diabaikan dengan alasan selisih kecil dan waktu, padahal rekomendasi yang belum dijalankan tetap harus diselesaikan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-055",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Di grup alumni kampus Anda, seorang alumni membagikan rekaman ceramah yang menyatakan bahwa lembaga pemerintah tempat Anda bekerja tidak perlu dipatuhi. Ia lalu mengajak anggota grup \"bergerak sendiri-sendiri\" tanpa menunggu pimpinan, dan mengundang Anda ke pertemuan kecil tertutup yang tidak diumumkan kepada umum.",
+    "options": [
+      { "key": "A", "text": "Mengabaikan ajakan itu karena menganggapnya pendapat pribadi seorang alumni yang tidak berdampak pada pekerjaan, lalu tetap aktif di grup seperti biasa.", "weight": 2 },
+      { "key": "B", "text": "Tidak menghadiri pertemuan itu, menyampaikan ketidaksetujuan kepada alumni tersebut secara langsung, dan melaporkan ajakan itu kepada atasan.", "weight": 5 },
+      { "key": "C", "text": "Menghadiri pertemuan itu sekali untuk memahami isinya, karena menolak tanpa tahu isinya dianggap tidak adil kepada teman lama.", "weight": 1 },
+      { "key": "D", "text": "Melaporkan ajakan itu kepada atasan, tetapi tetap membalas pesan alumni tersebut untuk meminta penjelasan lebih lanjut tentang isi ceramah dan rencana pertemuannya.", "weight": 3 },
+      { "key": "E", "text": "Tidak hadir dan tidak membalas, tetapi meneruskan tangkapan layar ajakan itu ke grup kerja kantor agar rekan-rekan ikut waspada.", "weight": 4 }
+    ],
+    "explanation": "Kriteria yang dipakai: (a) sesuai aturan kedinasan dan jalur pelaporan, (b) tidak ikut serta dalam kegiatan tertutup yang mengajak menentang lembaga, (c) tidak terlibat dalam dialog dengan pihak pengajak, (d) penyampaian informasi dilakukan lewat jalur yang tepat. Bobot 5 (B): memenuhi a, b, c, dan d. Ajakan tidak diikuti, ketidaksetujuan disampaikan secara langsung, dan ajakan dilaporkan kepada atasan sebagai jalur resmi. Bobot 4 (E): tidak ikut dan tidak membalas (b dan c terpenuhi), tetapi tangkapan layar disebarkan ke grup kerja tanpa melalui atasan sehingga tidak tepat jalur (d tidak terpenuhi). Bobot 3 (D): ajakan dilaporkan kepada atasan (a dan d terpenuhi), tetapi pengirim tetap diajak berdialog sehingga terlibat dalam percakapan yang menjadi sumber risiko. Pembeda bobot 4 dan 3 yang dapat diperiksa: apakah ajakan dilaporkan ke atasan (D ya, E tidak) dan apakah terlibat balasan dengan pengajak (D ya, E tidak). Bobot 2 (A): ajakan dibiarkan tanpa laporan dan Anda tetap aktif di grup yang sama, sehingga risiko tidak diantisipasi. Bobot 1 (C): menghadiri pertemuan tertutup dengan alasan ingin memahami, padahal ajakan itu justru menjadi pintu masuk keterlibatan dalam kegiatan yang menentang aturan kedinasan.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

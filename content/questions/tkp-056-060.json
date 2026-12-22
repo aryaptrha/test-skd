@@ -1,0 +1,192 @@
+[
+  {
+    "id": "tkp-056",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda staf humas yang memantau ulasan publik tentang kantor Anda di peta daring. Akhir pekan ini seorang warga menulis bahwa pengurusan dokumennya sudah dua minggu tidak ada kabar dan petugas loket menjawab ketus, lengkap dengan nama petugas itu. Ulasan tersebut sudah dibaca banyak orang.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta pengelola peta daring menurunkan ulasan itu karena menyebut nama petugas dan dapat merusak citra kantor, lalu menganggap persoalannya selesai.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Membalas ulasan dengan permintaan maaf dan mengarahkan warga ke kanal pengaduan resmi, tanpa meneruskan keluhan itu ke unit terkait.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Membiarkan ulasan itu karena peta daring bukan kanal pengaduan resmi, dan mencatatnya untuk dilaporkan kepada atasan dalam rekap bulanan.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Membalas dengan sopan, meminta nomor berkas lewat pesan pribadi, meneruskannya ke unit terkait, lalu mengabari warga hasil penanganannya.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Membalas terbuka bahwa warga keliru dan layanan sudah sesuai standar, serta menegaskan bahwa petugas yang disebut selalu bekerja baik.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) keluhan direspons dengan santun dan tepat jalur, (b) kebutuhan warga yang berkepentingan benar-benar dipenuhi, (c) tindak lanjut dituntaskan dan tidak ditunda. Bobot 5 (D): memenuhi ketiganya, yaitu membalas sopan, mengambil data berkas secara pribadi, menggerakkan unit terkait, lalu mengabari hasilnya kepada warga. Bobot 4 (B): respons santun dan mengarahkan ke jalur resmi, tetapi keluhan tidak diteruskan ke unit terkait sehingga kriteria (b) dan (c) bergantung pada warga mengulang pengaduan. Bobot 3 (C): keluhan dicatat dan akan sampai kepada atasan, tetapi warga tidak dijawab dan tindak lanjut baru terjadi berminggu-minggu kemudian, jadi kriteria (a) dan (c) lemah. Bobot 2 (A): berusaha menutup ulasan alih-alih menyelesaikan masalah; kebutuhan warga tidak disentuh sama sekali. Bobot 1 (E): membantah warga secara terbuka tanpa memeriksa berkas dan membela petugas, yang tidak ramah, tidak berempati, dan memperburuk keadaan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-057",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda anggota tim penyusun bahan evaluasi program yang beranggotakan wakil dari tiga instansi. Instansi mitra mengutamakan bagian ringkasan untuk rapat triwulan mereka minggu depan, sedangkan unit Anda lebih membutuhkan bagian analisis, yang tenggatnya akhir bulan. Seorang wakil mitra meminta Anda mendahulukan ringkasan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak wakil ketiga instansi membahas jadwal bersama, mencatat kebutuhan tiap pihak, menyepakati urutan kerja yang memuat kedua tenggat, lalu melaporkannya kepada atasan.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Mengikuti permintaan wakil mitra seluruhnya dan mengubah urutan kerja saat itu juga karena kerja sama antarinstansi harus didahulukan, lalu mengabari atasan.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Meminta keputusan urutan kerja kepada koordinator tim dan menjalankan hasilnya, tanpa lebih dulu mendengar alasan masing-masing wakil instansi.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Tetap menyelesaikan bagian analisis sesuai tenggat unit sendiri tanpa menanggapi permintaan itu, karena kebutuhan instansi lain bukan urusan Anda.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Tetap mengerjakan bagian analisis sesuai prioritas unit Anda, dan memberi tahu tim lewat grup pesan bahwa ringkasan baru bisa dikerjakan setelah analisis selesai.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) kebutuhan semua pihak didengar langsung, (b) keputusan disepakati bersama dan bukan dipaksakan, (c) atasan atau jalur resmi diinformasikan. Bobot 5 (A): memenuhi ketiganya, yaitu pembahasan bersama, pencatatan kebutuhan tiap instansi, kesepakatan urutan kerja, dan laporan kepada atasan. Bobot 4 (C): lewat jalur koordinator sehingga tepat jalur dan hasilnya mengikat, tetapi alasan tiap pihak tidak didengar langsung sehingga kriteria (a) belum terpenuhi. Bobot 3 (E): ada komunikasi kepada tim, tetapi keputusannya sepihak berdasarkan prioritas unit sendiri dan hanya diberitahukan, sehingga kriteria (a) dan (b) tidak terpenuhi. Bobot 2 (B): mengalah penuh tanpa konfirmasi atasan sendiri sehingga kepentingan unit Anda terabaikan dan atasan tidak dilibatkan sebelum keputusan. Bobot 1 (D): menutup komunikasi sama sekali dan tidak membangun kerja sama, yang bertentangan dengan inti jejaring kerja.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-058",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Sore hari sebelum libur panjang, seorang pimpinan menelepon Anda dan meminta rekap data realisasi anggaran unit Anda dikirim malam ini lewat aplikasi pesan pribadinya. Menurut ketentuan di kantor Anda, permintaan data harus disertai disposisi atau nota tertulis, dan pengiriman dilakukan lewat surel dinas.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa permintaan harus lewat disposisi, lalu mengirim data hanya setelah disposisi terbit, dengan menyebut perkiraan waktunya kepada pimpinan.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Menolak tegas permintaan itu dengan alasan pimpinan tidak berhak meminta data tanpa surat, lalu mengakhiri pembicaraan tanpa menawarkan jalan lain.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Mengirim data lewat aplikasi pesan pribadi karena pimpinan sendiri yang meminta dan waktunya mendesak, lalu membuat catatan untuk atasan langsung setelah libur.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengirim seketika lewat aplikasi pesan pribadi tanpa memberi tahu siapa pun, karena segan menolak pimpinan dan tidak ingin dianggap lamban menjelang libur.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menyanggupi, mengirim malam itu juga lewat surel dinas, dan meminta pimpinan mengirim permintaan tertulis singkat sebagai dasar pencatatan.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) data dikirim melalui saluran resmi, (b) permintaan pimpinan dilayani tepat waktu, (c) ada jejak pencatatan yang bisa diperiksa. Bobot 5 (E): memenuhi ketiganya, yaitu dikirim malam itu juga lewat surel dinas dengan permintaan tertulis sebagai jejak. Bobot 4 (A): prosedur dan pencatatan terjaga, tetapi kebutuhan pimpinan malam itu tidak terpenuhi karena menunggu disposisi, sehingga kriteria (b) lemah. Bobot 3 (C): kebutuhan terpenuhi dan ada catatan, tetapi data dikirim lewat saluran tidak resmi dan atasan langsung baru tahu belakangan, sehingga kriteria (a) dilanggar. Bobot 2 (D): kriteria (a) dan (c) dilanggar sekaligus, tidak ada jejak, dan keputusan diambil karena segan, bukan karena pertimbangan tugas. Bobot 1 (B): menolak tanpa menawarkan jalur yang benar sehingga tidak ada kriteria yang terpenuhi, sikap kaku yang mengabaikan kepentingan organisasi.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-059",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda baru dua minggu bergabung di unit kerja yang kebiasaan komunikasinya halus dan tidak langsung. Setelah membaca draf Anda, seorang rekan berkata, \"Ini sudah bagus, mungkin ada beberapa bagian yang bisa dipertimbangkan lagi.\" Anda terbiasa dengan masukan yang lugas dan tidak yakin apakah rekan itu meminta revisi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta seorang rekan senior yang dekat menjelaskan kebiasaan komunikasi di unit ini, lalu memakainya sebagai pegangan menafsirkan masukan berikutnya.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Menganggap masukan itu tidak mengikat karena tidak disampaikan tegas, lalu tetap memakai draf semula sambil menunggu penegasan dari rekan tersebut.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Menanyakan dengan santun kepada rekan itu bagian mana yang sebaiknya diperbaiki, lalu menyesuaikan cara Anda berkomunikasi di unit ini.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyampaikan dalam rapat unit bahwa kebiasaan memberi masukan tidak langsung menghambat pekerjaan, dan meminta semua rekan berterus terang.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Merevisi seluruh draf berdasarkan dugaan Anda sendiri tentang maksud masukan itu, supaya tidak dianggap mengabaikan rekan, tanpa menanyakan bagian yang dimaksud.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) maksud masukan dipastikan langsung kepada pemberinya, (b) Anda menyesuaikan diri tanpa menyalahkan kebiasaan setempat, (c) hasilnya tepat sasaran dan tidak menimbulkan gesekan. Bobot 5 (C): memenuhi ketiganya, yaitu bertanya santun kepada pemberi masukan dan menyesuaikan gaya komunikasi. Bobot 4 (A): menyesuaikan diri dan menghormati kebiasaan unit lewat rekan senior, tetapi maksud masukan yang sekarang belum dipastikan kepada pemberinya, sehingga kriteria (a) belum terpenuhi. Bobot 3 (E): ada upaya menanggapi dan menjaga hubungan, tetapi bertindak berdasarkan dugaan sehingga hasilnya belum tentu tepat sasaran dan tenaga bisa terbuang, kriteria (a) dan (c) lemah. Bobot 2 (B): mengabaikan masukan dengan alasan gaya penyampaiannya, sehingga tidak menyesuaikan diri dan berisiko memicu kesalahpahaman. Bobot 1 (D): menyalahkan kebiasaan setempat di depan umum dan meminta orang lain berubah, kebalikan dari beradaptasi di lingkungan majemuk.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-060",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Tim Anda mengerjakan lembar rekap realisasi kegiatan di dokumen daring bersama yang dapat disunting semua anggota. Pagi ini Anda mendapati angka pada kolom yang Anda isi kemarin sudah berbeda, dan tidak ada pemberitahuan dari siapa pun. Siang nanti angka itu Anda perlukan untuk analisis.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan di grup tim siapa yang mengubah angka itu, lalu menunggu jawaban sebelum melanjutkan analisis yang memakai kolom tersebut.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Memeriksa riwayat versi dokumen untuk mengetahui siapa yang mengubah dan kapan, lalu menanyakan alasannya langsung kepada orang yang mengubahnya.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Memakai angka yang sudah berubah tanpa bertanya, dengan anggapan pasti ada alasannya dan tidak mau mempersoalkan pekerjaan rekan.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengembalikan angka ke versi semula lewat riwayat versi, lalu memberi tahu seluruh tim di grup bahwa angka itu sudah dipulihkan.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Mengetik ulang angka semula tanpa memeriksa riwayat dan tanpa memberi tahu siapa pun, agar dokumen kembali rapi sebelum rekan lain sempat menyadarinya.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) memakai fitur pelacak resmi di dokumen untuk memastikan fakta, (b) pihak yang mengubah dimintai penjelasan sebelum angka diputuskan, (c) tim diberi tahu dan jejak perubahan tetap terjaga. Bobot 5 (B): memenuhi ketiganya, yaitu memeriksa riwayat versi lalu menanyakan alasannya kepada pengubah, sehingga angka yang benar ditentukan berdasarkan fakta. Bobot 4 (D): memakai riwayat versi dan memberi tahu tim, tetapi mengembalikan angka tanpa menanyakan pengubahnya sehingga bisa menimpa perubahan yang sah, kriteria (b) belum terpenuhi. Bobot 3 (A): berkomunikasi dengan tim, tetapi tidak memeriksa riwayat yang tersedia sehingga pekerjaan tertunda tanpa dasar fakta, kriteria (a) terlewat. Bobot 2 (E): angka diubah tanpa memeriksa dan tanpa memberi tahu, sehingga kriteria (a), (b), dan (c) tidak terpenuhi serta menambah perubahan tanpa jejak. Bobot 1 (C): membiarkan data berubah dan memakainya begitu saja, sehingga analisis berisiko memakai angka yang salah tanpa ada yang tahu.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]
