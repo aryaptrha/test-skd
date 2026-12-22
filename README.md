@@ -2,7 +2,7 @@
 
 Website latihan **Seleksi Kompetensi Dasar (SKD)** untuk penggunaan pribadi. Meniru pengalaman CAT BKN: 110 soal, 100 menit, skor otomatis per kategori, dan perbandingan dengan nilai ambang batas.
 
-> Status: **tahap dokumentasi / brainstorming**. Belum ada kode.
+> Status: **tahap dokumentasi dan bank soal**. Belum ada kode aplikasi. Bank soal berisi 110 soal (TWK 30, TIU 35, TKP 45), semuanya `draft` dan menunggu review. Verifikasi: `node scripts/verify-questions.mjs`.
 
 ## Ringkasan
 

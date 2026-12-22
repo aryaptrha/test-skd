@@ -35,12 +35,17 @@ Terakhir diperbarui: 22 Desember 2026.
 | 6 | Isi soal tinggal di git (`content/questions/`). Status review disimpan di D1, dikaitkan dengan `id` dan `contentHash`. Soal yang diedit mendapat hash baru, sehingga review kembali ke `draft` | FINAL |
 | 7 | Setiap jawaban menyimpan `contentHash` soal saat dikerjakan. Review jawaban lama menampilkan versi soal waktu itu | FINAL |
 | 8 | Pemilihan soal: prioritaskan yang belum pernah keluar, lalu sebar topik secara proporsional. Bukan acak murni | FINAL |
-| 9 | Target bank: **110 soal `approved` sebelum 5 Januari**, 330 sebelum 25 Januari. Butuh review sekitar 10 soal per hari | TERBUKA (kapasitas Anda) |
-| 10 | Skema soal mendukung SVG di soal dan opsi sejak awal. Soal figural dibuat paling akhir | FINAL |
+| 9 | Target bank: **110 soal `approved` sebelum 5 Januari**, 330 sebelum 25 Januari. Per 22 Desember: 110 soal sudah ditulis (TWK 30, TIU 35, TKP 45) tetapi semuanya `draft`. Yang tersisa adalah review, sekitar 10 soal per hari | Kuantitas TERCAPAI. Review TERBUKA (kapasitas Anda) |
+| 10 | Skema soal mendukung SVG di soal dan opsi (`stemSvg`, `options[].svg`). Lima soal figural sudah ada. SVG ditanam lewat `<img>` dengan data URI atau disanitasi, **tidak lewat `innerHTML` mentah**. Verifier menolak SVG yang memuat skrip, `href`, atau elemen eksternal | FINAL |
 | 11 | Bobot TKP unik 1 sampai 5 per soal. Dikendalikan flag `tkpUniqueWeights` di profil | KONFIGURASI |
 | 12 | Simulasi penuh di laptop. Latihan dan review nyaman di HP. Tidak ada kebutuhan tablet khusus | FINAL |
 | 21 | Soal dibuat Claude di luar aplikasi, diverifikasi, lalu diimpor. Tidak ada pembuatan soal di dalam aplikasi | FINAL |
 | 22 | SKB tidak dibangun sekarang. Jangan dikerjakan sebelum hasil SKD keluar | FINAL |
+| 26 | Aturan TKP: opsi bobot 5 tidak boleh sistematis yang terpanjang. Verifier menolak bila lebih dari 35% soal TKP seperti itu. Alasan: batch pertama melanggar di 44 dari 45 soal, sehingga jawaban bisa ditebak dari panjang kalimat tanpa memahami situasinya. Beda bobot 4 dan 3 harus dapat dijelaskan dengan kriteria yang bisa diperiksa, bukan selera | FINAL |
+| 27 | Soal TWK wajib punya `reference` dan `referenceChecked`. `true` hanya bila bunyi sumber primer dibaca dan dicocokkan. Jangan mengarang nomor pasal. Soal ber-`false` ditinjau pemilik lebih dulu | FINAL |
+| 28 | Pintu masuk kualitas: `node scripts/verify-questions.mjs` (nanti `pnpm verify:questions`). Setiap soal TIU wajib punya penghitung independen di `scripts/solvers/` dengan metode berbeda dari pembahasan. Soal tidak masuk bank bila verifier gagal. Penghitung membuktikan kunci benar secara hitungan, **bukan** bahwa soalnya jelas atau tidak ambigu | FINAL |
+| 29 | Id komponen di data huruf kecil (`twk`, `tiu`, `tkp`) sesuai butir 5. Id soal berpola `<komponen>-NNN` | FINAL |
+| 30 | Field `status` di berkas JSON hanya nilai awal saat seed. Status review yang berlaku ada di D1 (butir 6) | FINAL (turunan butir 6) |
 
 ### Perilaku layar ujian (belum terverifikasi)
 
@@ -89,7 +94,17 @@ Topik disimpan di profil sebagai daftar slug per komponen.
 
 Pembagian jumlah soal per topik dalam satu ujian tidak ditemukan di sumber. Default: proporsional.
 
-**Perubahan wajib pada soal yang sudah ada:** 20 soal TIU memakai `topic: "numerik"`, yang bukan topik resmi. Harus dipetakan ke topik di atas dan verifier diperbarui. Pemetaan usulan: deret (tiu-001, 008, 020) ke `numerik-deret-angka`, tiu-019 ke `numerik-berhitung`, sisanya ke `numerik-soal-cerita`. Bank belum punya satu pun soal `numerik-perbandingan-kuantitatif` (definisi resmi: menarik kesimpulan dari dua data kuantitatif).
+**Sebaran bank soal per 22 Desember (110 soal, semua `draft`):**
+
+| Komponen | Topik dan jumlah |
+|---|---|
+| TWK (30) | `pilar-negara` 6, `nasionalisme` 6, `integritas` 6, `bahasa-negara` 6, `bela-negara` 6 |
+| TIU (35) | `verbal-analogi` 3, `verbal-silogisme` 2, `verbal-analitis` 2, `numerik-berhitung` 1, `numerik-deret-angka` 3, `numerik-perbandingan-kuantitatif` 3, `numerik-soal-cerita` 16, `figural-analogi` 2, `figural-ketidaksamaan` 2, `figural-serial` 1 |
+| TKP (45) | `pelayanan-publik` 7, `jejaring-kerja` 9, `sosial-budaya` 7, `tik` 7, `profesionalisme` 8, `anti-radikalisme` 7 |
+
+Pemetaan topik 20 soal TIU numerik awal sudah diterapkan, dan verifier menolak slug di luar daftar resmi. Dua catatan yang belum selesai:
+- `numerik-soal-cerita` (16 soal) adalah penampung. Sebagian isinya, misalnya peluang di tiu-014, mungkin lebih tepat di topik lain. Kepmen tidak memberi aturan yang lebih rinci, jadi ini ditinjau saat review.
+- Sebaran TIU condong ke numerik (23 dari 35), verbal 7, figural 5. Itu terjadi karena soal numerik paling mudah diverifikasi, bukan karena ada sumber yang menyebut proporsi itu. Kepmen tidak menetapkan pembagian per topik.
 
 ## E. Jadwal
 
@@ -110,6 +125,10 @@ Pembagian jumlah soal per topik dalam satu ujian tidak ditemukan di sumber. Defa
 | 3 | Aturan bobot TKP (apakah boleh sama dalam satu soal) | Ubah `tkpUniqueWeights` |
 | 4 | Aturan peringkat saat nilai seri | Tidak memengaruhi aplikasi |
 | 5 | Kapasitas review soal per hari (butir 9) | Turunkan target bank |
+| 6 | **Review 110 soal: 0 dari 110 `approved`.** Prioritas: 9 TWK ber-`referenceChecked: false` (twk-007, 008, 011, 012, 015, 017, 022, 023, 030), TKP yang pembeda bobotnya subjektif, dan tiu-021 sampai 025 yang hanya diverifikasi penghitung | Soal yang gagal review harus diganti |
+| 7 | **Tidak ada cadangan.** 110 soal sama dengan satu simulasi. Satu soal ditolak berarti simulasi tidak bisa dimulai (aturan mulai di `ARCHITECTURE.md`: tolak bila komposisi kurang), dan prioritas soal baru (butir 8) tidak bermakna karena semua soal terpakai | Tambah cadangan sebelum review selesai, mis. 10 sampai 15 soal per komponen |
+| 8 | Sebaran TIU condong ke numerik (bagian D) | Tambah soal verbal dan figural di batch berikutnya |
+| 9 | Pemetaan 16 soal `numerik-soal-cerita` (bagian D) | Ubah slug di berkas soal |
 
 ## Riwayat perubahan
 
@@ -117,3 +136,5 @@ Pembagian jumlah soal per topik dalam satu ujian tidak ditemukan di sumber. Defa
 |---|---|---|
 | 2026-12-22 | Dokumen dibuat. Stack diubah dari Next.js dan IndexedDB ke Vite, Hono, dan D1 | Hosting dan database di Cloudflare |
 | 2026-12-22 | Format SKD dinaikkan dari sekunder ke terverifikasi (TA 2024) | Kepmen 321/2024 dibaca dari gambar halaman |
+| 2026-12-22 | Topik 20 soal TIU numerik awal dipetakan ke slug resmi. Bagian D diganti dengan tabel sebaran | Pemetaan diterapkan (58b2cf0) |
+| 2026-12-22 | Bank mencapai 110 soal (30/35/45), semua `draft`. Butir 9 dan 10 diperbarui, butir 26 sampai 30 ditambahkan, butir terbuka 6 sampai 9 ditambahkan | Batch 2 dan 3 (28e57cb). Revisi bias panjang opsi TKP menghasilkan butir 26 |
