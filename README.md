@@ -2,7 +2,7 @@
 
 Website latihan **Seleksi Kompetensi Dasar (SKD)** untuk penggunaan pribadi. Meniru pengalaman CAT BKN: 110 soal, 100 menit, skor otomatis per kategori, dan perbandingan dengan nilai ambang batas.
 
-> Status: **tahap dokumentasi dan bank soal**. Belum ada kode aplikasi. Bank soal berisi 110 soal (TWK 30, TIU 35, TKP 45), semuanya `draft` dan menunggu review. Verifikasi: `node scripts/verify-questions.mjs`.
+> Status: **aplikasi berjalan secara lokal** (Fase 1 sampai 4 sebagian besar selesai). Bank soal 155 soal, semuanya `draft`, menunggu review. Belum ada deploy ke Cloudflare. Perintah: `pnpm dev`, `pnpm test`, `pnpm verify:questions`, `pnpm build`. Menjalankan lokal: lihat bagian Menjalankan.
 
 ## Ringkasan
 
@@ -35,3 +35,15 @@ Website latihan **Seleksi Kompetensi Dasar (SKD)** untuk penggunaan pribadi. Men
 - Semua keputusan proyek dicatat di `docs/DECISIONS.md`. Perubahan harus dicatat di sana lebih dulu.
 - Target: **JF Pemeriksa Ahli Pertama** BPK, kebutuhan umum (dikonfirmasi pemilik).
 - Ambang batas berubah per tahun dan per jenis formasi, jadi harus berupa **konfigurasi**, bukan angka yang ditanam di kode.
+
+## Menjalankan
+
+```
+pnpm install
+pnpm exec wrangler d1 migrations apply skd-lab --local
+node scripts/seed-questions.mjs --local --run --approve-all-for-dev   # hanya lokal, melewati review
+echo 'DEV_BYPASS_ACCESS="1"' > .dev.vars                              # hanya lokal
+pnpm dev
+```
+
+`--approve-all-for-dev` menandai semua soal `approved` di D1 lokal supaya aplikasi bisa dicoba. Ditolak bersama `--remote`. Di produksi soal harus direview lewat halaman `/bank`.

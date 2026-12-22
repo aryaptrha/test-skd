@@ -10,17 +10,17 @@
 - [x] Semua keputusan dicatat di `DECISIONS.md`.
 - [ ] **(Manual, opsional)** Ambil Kepmen PANRB 674/2026 dari JDIH untuk memastikan format 2026 sama dengan 2024. Tanpa ini profil memakai `verified2026: false`.
 - [ ] **(Manual, opsional)** Jalankan simulasi `cat.bkn.go.id/simulasi` dan kirim tangkapan layarnya. Hasilnya hanya mengubah flag `ui` di profil.
-- [ ] Buat profil `content/profiles/bpk-cpns-2026-umum.json` dengan `verified2026: false`. Pindahkan daftar slug topik dan flag `tkpUniqueWeights` dari `scripts/verify-questions.mjs` ke profil ini.
+- [x] Buat profil `content/profiles/bpk-cpns-2026-umum.json` dengan `verified2026: false`. Daftar slug topik dan flag `tkpUniqueWeights` sudah dipindah dari verifier ke profil.
 - [x] Petakan topik 20 soal TIU yang ada ke slug resmi (verifier sudah memakai daftar slug).
 - [x] Tambah soal `numerik-perbandingan-kuantitatif` (3 soal: tiu-028 sampai 030).
 - [ ] Tinjau ulang 16 soal yang masuk `numerik-soal-cerita`. Pemetaan itu catch-all dan bisa terlalu banyak.
 - [ ] Jangan implementasikan pembanding seri; aturannya tidak ditemukan di sumber.
-- [ ] Inisialisasi proyek Vite + React + TypeScript dengan Hono di Workers, D1, dan Cloudflare Access.
-- [ ] Buat `package.json` dengan skrip `verify:questions` dan `test` (build command di `DECISIONS.md` butir 19 memakainya).
+- [x] Inisialisasi proyek Vite + React + TypeScript dengan Hono di Workers dan D1 (lokal). **Belum:** buat D1 sungguhan (`database_id` masih placeholder), aplikasi Access, dan secret `ACCESS_TEAM_DOMAIN` dan `ACCESS_AUD`.
+- [x] Buat `package.json` dengan skrip `verify:questions` dan `test` (build command di `DECISIONS.md` butir 19 memakainya).
 
 ### Bank soal (berjalan paralel dengan fase aplikasi)
 
-Status per 22 Desember: **110 soal ditulis** (TWK 30, TIU 35, TKP 45), semuanya `draft`, 0 `approved`. Verifier lolos untuk semuanya.
+Status per 22 Desember: **155 soal ditulis** (TWK 45, TIU 50, TKP 60), semuanya `draft`, 0 `approved`. Verifier lolos untuk semuanya. Cadangan 10 sampai 15 soal per komponen sudah tercapai secara kuantitas, tetapi belum direview.
 
 - [x] Tulis 110 soal sesuai komposisi satu simulasi.
 - [x] Pastikan semua topik resmi Kepmen 321/2024 punya soal (termasuk tiga topik figural).
@@ -37,30 +37,30 @@ Status per 22 Desember: **110 soal ditulis** (TWK 30, TIU 35, TKP 45), semuanya 
 - [ ] Target 330 soal `approved` sebelum 25 Januari (tiga simulasi tanpa ulang).
 
 ### Fase 1. Domain dan data
-- [ ] Skema Zod untuk `Question` dan `ExamProfile`. Sertakan `reference`, `referenceChecked`, `stemSvg`, dan `options[].svg`.
-- [ ] Scoring engine + unit test (kasus di `ARCHITECTURE.md`).
-- [ ] Logika pemilihan soal (belum pernah keluar dulu, sebar topik proporsional).
-- [ ] Skema D1 (Drizzle), migrasi, dan repository. Uji hari pertama: `drizzle-kit generate` harus menghasilkan SQL yang bisa dijalankan `wrangler d1 migrations apply` (`DECISIONS.md` butir 17).
-- [ ] Skrip seed: berkas `content/questions/*.json` ke D1 dengan `contentHash`, hanya bila verifier lolos.
-- [ ] Penanaman SVG yang aman: `<img>` dengan data URI atau sanitasi. Bukan `innerHTML` mentah.
+- [x] Skema Zod untuk `Question` dan `ExamProfile`. Sertakan `reference`, `referenceChecked`, `stemSvg`, dan `options[].svg`.
+- [x] Scoring engine + unit test (kasus di `ARCHITECTURE.md`).
+- [x] Logika pemilihan soal (belum pernah keluar dulu, sebar topik proporsional).
+- [x] Skema D1 (Drizzle), migrasi, dan repository. Uji hari pertama: `drizzle-kit generate` harus menghasilkan SQL yang bisa dijalankan `wrangler d1 migrations apply` (`DECISIONS.md` butir 17).
+- [x] Skrip seed: berkas `content/questions/*.json` ke D1 dengan `contentHash`, hanya bila verifier lolos.
+- [x] Penanaman SVG yang aman: `<img>` dengan data URI atau sanitasi. Bukan `innerHTML` mentah.
 - [x] Set soal awal untuk uji. Sudah tersedia 110 soal (lihat Bank soal).
 
 ### Fase 2. Simulasi CAT (MVP inti)
-- [ ] Halaman mulai dan pemilihan profil.
-- [ ] Layar ujian: timer, soal, panel nomor, ragu-ragu.
-- [ ] Persist dan resume setelah refresh.
-- [ ] Auto-finish saat waktu habis.
-- [ ] Halaman hasil dengan status per ambang batas.
-- [ ] Tes Playwright untuk alur penuh.
+- [x] Halaman mulai dan pemilihan profil.
+- [x] Layar ujian: timer, soal, panel nomor, ragu-ragu.
+- [x] Persist dan resume setelah refresh. Diuji di browser terhadap Worker lokal: 6 jawaban bertahan setelah refresh dan cocok dengan yang tersimpan di D1.
+- [x] Auto-finish saat waktu habis (klien dan finalisasi server).
+- [x] Halaman hasil dengan status per ambang batas. Skor 10 dari 6 jawaban cocok dengan hitungan manual dari berkas soal.
+- [ ] Tes Playwright untuk alur penuh. Alur sudah diuji manual lewat skrip sekali pakai, tetapi belum ada tes yang disimpan di repo.
 
 ### Fase 3. Latihan dan review
-- [ ] Mode latihan per komponen dan sub-topik.
-- [ ] Umpan balik dan pembahasan.
-- [ ] Review jawaban setelah ujian.
+- [x] Mode latihan per komponen dan sub-topik.
+- [x] Umpan balik dan pembahasan (`POST /api/attempts/:id/reveal`, hanya mode latihan).
+- [x] Review jawaban setelah ujian.
 
 ### Fase 4. Riwayat dan analitik
-- [ ] Daftar percobaan.
-- [ ] Grafik tren terhadap ambang batas.
+- [x] Daftar percobaan.
+- [x] Grafik tren terhadap ambang batas.
 - [ ] Akurasi per sub-topik, waktu per soal.
 - [ ] Ekspor/impor cadangan data.
 
