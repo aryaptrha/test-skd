@@ -74,7 +74,7 @@ Cara menutup ketidakpastian ini: jalankan simulasi resmi dan kirim tangkapan lay
 | 18 | **pnpm** | FINAL |
 | 19 | Workers Builds dari GitHub. Build command: `pnpm test && pnpm verify:questions && pnpm build`. Menjalankan tes di build command tidak ada di dokumentasi, tetapi tidak dilarang. Uji saat setup | FINAL |
 | 20 | Dua lingkungan: produksi dan staging. Staging adalah Worker terpisah dengan D1 sendiri lewat `env` di wrangler. Cara resmi mengikat D1 terpisah untuk preview belum terbaca, jadi tidak dipakai | FINAL |
-| 23 | **Motion** (`motion/react`) dengan `LazyMotion` dan komponen `m`. `MotionConfig reducedMotion="user"` di root. Fade antar soal 150 sampai 200 ms. Dialog dengan `AnimatePresence`. Status nomor soal dan pilihan jawaban memakai CSS transition 100 sampai 150 ms. **Dilarang:** menganimasikan angka timer, animasi `layout` pada grid 110 nomor, spring atau bounce yang menunda klik | FINAL |
+| 23 | **Motion** (`motion/react`) dengan `LazyMotion` dan komponen `m`. `MotionConfig reducedMotion="user"` di root. Fade antar soal 150 sampai 200 ms. Dialog dengan `AnimatePresence`. Status nomor soal dan pilihan jawaban memakai CSS transition 100 sampai 150 ms. **Dilarang:** menganimasikan angka timer, animasi `layout` pada grid 110 nomor, spring atau bounce yang menunda klik. **Tambahan 22 Des:** preferensi gerak pemilik (ease-out, stagger, press, origin, shared element, spring, morph, layout) dirinci di `DESIGN.md` bagian Gerak, tetap di dalam larangan ini. `layoutId`/`layout` butuh `LazyMotion features={domMax}` | FINAL |
 | 24 | Timer: komponen kecil terpisah, sisa waktu dihitung dari `endsAt` yang dikoreksi selisih jam server. Halaman soal tidak ikut render ulang tiap detik | FINAL |
 | 25 | Verifikasi JWT Access di Worker (pustaka `jose`, cek `iss`, `aud`, `exp`) sebagai lapisan kedua. Batas CPU paket gratis 10 ms per permintaan, jadi cache JWKS dan ukur saat implementasi | FINAL |
 
@@ -137,4 +137,5 @@ Pemetaan topik 20 soal TIU numerik awal sudah diterapkan, dan verifier menolak s
 | 2026-12-22 | Dokumen dibuat. Stack diubah dari Next.js dan IndexedDB ke Vite, Hono, dan D1 | Hosting dan database di Cloudflare |
 | 2026-12-22 | Format SKD dinaikkan dari sekunder ke terverifikasi (TA 2024) | Kepmen 321/2024 dibaca dari gambar halaman |
 | 2026-12-22 | Topik 20 soal TIU numerik awal dipetakan ke slug resmi. Bagian D diganti dengan tabel sebaran | Pemetaan diterapkan (58b2cf0) |
+| 2026-12-22 | `DESIGN.md` (seed) dan `PRODUCT.md` ditambahkan. Dunia visual: dompet tiket maskapai era jet. Butir 23 diperluas dengan preferensi gerak | Sesi desain dengan pemilik |
 | 2026-12-22 | Bank mencapai 110 soal (30/35/45), semua `draft`. Butir 9 dan 10 diperbarui, butir 26 sampai 30 ditambahkan, butir terbuka 6 sampai 9 ditambahkan | Batch 2 dan 3 (28e57cb). Revisi bias panjang opsi TKP menghasilkan butir 26 |
