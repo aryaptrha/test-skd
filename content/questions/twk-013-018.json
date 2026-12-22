@@ -1,0 +1,128 @@
+[
+  {
+    "id": "twk-013",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Seorang warga negara Indonesia mendirikan perusahaan swasta berbadan hukum Indonesia dan hendak memberi nama kompleks perdagangan miliknya dengan nama asing. Nama itu tidak berkaitan dengan nilai sejarah, budaya, adat istiadat, maupun keagamaan. Menurut Pasal 36 Undang-Undang Nomor 24 Tahun 2009, ketentuan yang berlaku bagi penamaan tersebut adalah ...",
+    "options": [
+      { "key": "A", "text": "Nama harus berbahasa Indonesia karena kewajiban itu mencakup nama kompleks perdagangan milik warga negara Indonesia atau badan hukum Indonesia" },
+      { "key": "B", "text": "Nama boleh berbahasa asing karena kompleks perdagangan swasta tidak termasuk objek kewajiban penggunaan bahasa Indonesia" },
+      { "key": "C", "text": "Nama boleh berbahasa asing asalkan sudah didaftarkan sebagai merek dagang" },
+      { "key": "D", "text": "Nama boleh berbahasa asing asalkan di bawahnya dicantumkan terjemahan dalam bahasa Indonesia" },
+      { "key": "E", "text": "Kewajiban hanya berlaku bagi penamaan jalan dan gedung milik pemerintah" }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 36 ayat (3) mewajibkan bahasa Indonesia untuk nama bangunan atau gedung, jalan, apartemen atau permukiman, perkantoran, kompleks perdagangan, merek dagang, lembaga usaha, lembaga pendidikan, dan organisasi yang didirikan atau dimiliki warga negara Indonesia atau badan hukum Indonesia. Ayat (4) hanya membolehkan bahasa daerah atau asing bila nama itu bernilai sejarah, budaya, adat istiadat, dan/atau keagamaan, dan syarat itu tidak terpenuhi di sini. B keliru karena kepemilikan swasta justru termasuk dalam ayat (3). C keliru karena merek dagang pun termasuk yang wajib berbahasa Indonesia, jadi pendaftaran tidak menjadi pengecualian. D keliru karena terjemahan tidak disebut sebagai pengecualian dalam pasal. E keliru karena kewajiban tidak dibatasi pada milik pemerintah dan tidak hanya pada jalan atau gedung.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 36 ayat (3): \"Bahasa Indonesia wajib digunakan untuk nama bangunan atau gedung, jalan, apartemen atau permukiman, perkantoran, kompleks perdagangan, merek dagang, lembaga usaha, lembaga pendidikan, organisasi yang didirikan atau dimiliki oleh warga negara Indonesia atau badan hukum Indonesia.\" dan ayat (4) (pengecualian nilai sejarah, budaya, adat istiadat, dan/atau keagamaan).",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-014",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Sebuah lembaga swasta berbadan hukum Indonesia harus menyampaikan laporan kegiatan tahunan kepada sebuah kementerian. Pimpinan lembaga itu berencana menyusun laporan dalam bahasa Inggris agar mudah dipahami mitra luar negerinya. Menurut Pasal 34 Undang-Undang Nomor 24 Tahun 2009, sikap yang sesuai adalah ...",
+    "options": [
+      { "key": "A", "text": "Laporan boleh berbahasa Inggris karena kewajiban berbahasa Indonesia hanya mengikat lembaga milik negara" },
+      { "key": "B", "text": "Laporan boleh berbahasa Inggris asalkan dilengkapi ringkasan berbahasa Indonesia" },
+      { "key": "C", "text": "Laporan boleh berbahasa Inggris apabila kementerian penerima tidak berkeberatan" },
+      { "key": "D", "text": "Laporan wajib berbahasa Indonesia karena kewajiban itu berlaku bagi laporan setiap lembaga atau perseorangan kepada instansi pemerintahan" },
+      { "key": "E", "text": "Laporan wajib berbahasa Indonesia hanya jika memuat data keuangan" }
+    ],
+    "correct": "D",
+    "explanation": "Pasal 34 berbunyi bahwa bahasa Indonesia wajib digunakan dalam laporan setiap lembaga atau perseorangan kepada instansi pemerintahan. Kata setiap lembaga mencakup lembaga swasta, dan pasal ini tidak memuat pengecualian. A keliru karena kewajiban tidak dibatasi pada lembaga milik negara. B keliru karena ringkasan Indonesia tidak menggantikan kewajiban laporan itu sendiri berbahasa Indonesia. C keliru karena persetujuan penerima tidak disebut sebagai pengecualian. E keliru karena kewajiban tidak bergantung pada isi laporan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 34: \"Bahasa Indonesia wajib digunakan dalam laporan setiap lembaga atau perseorangan kepada instansi pemerintahan.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-015",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Dalam menyusun surat dinas, penulisan kalimat yang sesuai dengan ejaan bahasa Indonesia baku terdapat pada kalimat ...",
+    "options": [
+      { "key": "A", "text": "Rapat evaluasi akan dilaksanakan pada hari senin pagi." },
+      { "key": "B", "text": "Seluruh berkas disimpan diluar ruang arsip." },
+      { "key": "C", "text": "Laporan keuangan itu sudah di cetak sebanyak lima eksemplar." },
+      { "key": "D", "text": "Pegawai tersebut menyelesaikan tugasnya secara efesien." },
+      { "key": "E", "text": "Seluruh pegawai diminta hadir di aula sebelum pukul 08.00." }
+    ],
+    "correct": "E",
+    "explanation": "Kalimat E benar: diminta ditulis serangkai karena di- adalah awalan pada kata kerja, sedangkan di aula ditulis terpisah karena di adalah kata depan penunjuk tempat. A salah karena nama hari ditulis dengan huruf kapital awal (hari Senin). B salah karena di sebagai kata depan ditulis terpisah dari kata yang menunjukkan tempat (di luar). C salah karena di- sebagai awalan ditulis serangkai dengan kata kerjanya (dicetak). D salah karena bentuk baku menurut KBBI adalah efisien, bukan efesien.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Kaidah ejaan bahasa Indonesia baku (penulisan di- sebagai awalan dan di sebagai kata depan, huruf kapital pada nama hari, bentuk baku menurut KBBI). Tidak mengutip pasal; teks Permendikbudristek Nomor 0424/I/BS.00.01/2021 belum saya baca sendiri.",
+    "referenceChecked": false
+  },
+  {
+    "id": "twk-016",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Berdasarkan Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, pernyataan yang sesuai dengan ketentuan penggunaan bahasa Indonesia adalah ...",
+    "options": [
+      { "key": "A", "text": "Bahasa Indonesia wajib digunakan dalam setiap forum internasional, termasuk yang diselenggarakan di luar negeri" },
+      { "key": "B", "text": "Presiden, Wakil Presiden, dan pejabat negara yang lain wajib menggunakan bahasa Indonesia dalam pidato resmi, baik di dalam maupun di luar negeri" },
+      { "key": "C", "text": "Bahasa Indonesia wajib digunakan dalam forum nasional, tetapi tidak dalam forum internasional yang diselenggarakan di Indonesia" },
+      { "key": "D", "text": "Kewajiban menggunakan bahasa Indonesia dalam pidato resmi hanya berlaku bagi Presiden dan Wakil Presiden" },
+      { "key": "E", "text": "Kewajiban menggunakan bahasa Indonesia dalam komunikasi resmi hanya berlaku di lingkungan kerja pemerintah, tidak di lingkungan kerja swasta" }
+    ],
+    "correct": "B",
+    "explanation": "Pasal 28 mewajibkan bahasa Indonesia dalam pidato resmi Presiden, Wakil Presiden, dan pejabat negara yang lain yang disampaikan di dalam atau di luar negeri. A keliru: Pasal 32 ayat (2) hanya menyatakan bahasa Indonesia dapat digunakan (bukan wajib) dalam forum internasional di luar negeri. C keliru: Pasal 32 ayat (1) mewajibkannya dalam forum nasional dan forum internasional di Indonesia. D keliru karena Pasal 28 juga mencakup pejabat negara yang lain. E keliru: Pasal 33 ayat (1) mewajibkannya dalam komunikasi resmi di lingkungan kerja pemerintah dan swasta.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 28: \"Bahasa Indonesia wajib digunakan dalam pidato resmi Presiden, Wakil Presiden, dan pejabat negara yang lain yang disampaikan di dalam atau di luar negeri.\"; Pasal 32 ayat (1) dan (2); Pasal 33 ayat (1).",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-017",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Seorang ASN menyusun surat undangan rapat koordinasi. Kalimat yang paling sesuai dengan kaidah bahasa Indonesia baku dan efektif untuk dipakai dalam surat dinas tersebut adalah ...",
+    "options": [
+      { "key": "A", "text": "Pegawai yang mana namanya tercantum dalam lampiran diharapkan hadir." },
+      { "key": "B", "text": "Kehadiran Bapak/Ibu adalah merupakan hal yang sangat penting bagi kami." },
+      { "key": "C", "text": "Kami mengundang Saudara untuk menghadiri rapat koordinasi pada hari Rabu, 6 Mei 2026." },
+      { "key": "D", "text": "Demi untuk kelancaran rapat, peserta mohon hadir tepat waktu." },
+      { "key": "E", "text": "Peserta rapat agar supaya membawa bahan paparan masing-masing." }
+    ],
+    "correct": "C",
+    "explanation": "Kalimat C tidak mengandung kesalahan diksi atau pemborosan kata. A memakai yang mana sebagai kata penghubung, padahal bentuk bakunya yang (pegawai yang namanya tercantum ...). B memakai adalah merupakan, dua kata penghubung yang bermakna sama sehingga berlebihan (pleonasme); cukup salah satu. D memakai demi untuk, dua kata depan yang bermakna sama; cukup demi atau untuk. E memakai agar supaya, dua kata penghubung tujuan yang bermakna sama; cukup agar atau supaya.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Kaidah penggunaan bahasa Indonesia yang baik dan benar dalam surat dinas (diksi baku dan kehematan kata; pleonasme dan penggunaan yang mana). Tidak mengutip pasal; saya tidak membaca teks sumber primer khusus untuk kaidah ini.",
+    "referenceChecked": false
+  },
+  {
+    "id": "twk-018",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Pasal 30 ayat (2) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 mengatur bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta. Dalam sistem tersebut, rakyat berkedudukan sebagai ...",
+    "options": [
+      { "key": "A", "text": "kekuatan utama bersama Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia" },
+      { "key": "B", "text": "kekuatan cadangan yang baru berperan setelah kekuatan utama habis" },
+      { "key": "C", "text": "pelaksana tunggal usaha pertahanan dan keamanan negara" },
+      { "key": "D", "text": "kekuatan pendukung bagi Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama" },
+      { "key": "E", "text": "pengawas yang menilai kinerja Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia" }
+    ],
+    "correct": "D",
+    "explanation": "Pasal 30 ayat (2) UUD 1945 menyatakan usaha pertahanan dan keamanan dilaksanakan oleh Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. A keliru karena kekuatan utama hanya TNI dan Polri. B keliru karena UUD tidak menyebut rakyat sebagai kekuatan cadangan dan tidak menempatkannya hanya setelah kekuatan utama habis. C keliru karena pelaksananya TNI dan Polri sebagai kekuatan utama, rakyat mendukung. E keliru karena fungsi rakyat dalam pasal ini bukan pengawasan, melainkan dukungan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah Perubahan Kedua, peraturan.bpk.go.id), Pasal 30 ayat (2): \"Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisian Negara Indonesia Republik Indonesia, sebagai kekuatan utama, dan rakyat, sebagai kekuatan pendukung.\" (teks sumber memuat salah ketik \"Kepolisian Negara Indonesia Republik Indonesia\"; naskah MPR berbunyi Kepolisian Negara Republik Indonesia).",
+    "referenceChecked": true
+  }
+]

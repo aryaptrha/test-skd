@@ -1,0 +1,172 @@
+[
+  {
+    "id": "tiu-021",
+    "component": "tiu",
+    "topic": "verbal-analogi",
+    "stem": "Termometer : suhu = ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Kompas : peta"
+      },
+      {
+        "key": "B",
+        "text": "Gelas : air"
+      },
+      {
+        "key": "C",
+        "text": "Kalkulator : angka"
+      },
+      {
+        "key": "D",
+        "text": "Meteran : panjang"
+      },
+      {
+        "key": "E",
+        "text": "Pensil : tulisan"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Relasi: alat untuk mengukur besaran tertentu. Termometer mengukur suhu; meteran mengukur panjang. Kompas menunjukkan arah (bukan mengukur peta), gelas adalah wadah air, kalkulator menghitung (bukan mengukur angka), dan pensil adalah alat untuk menghasilkan tulisan. Pengecoh berasal dari relasi lain (wadah-isi, alat-hasil).",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-022",
+    "component": "tiu",
+    "topic": "verbal-analogi",
+    "stem": "Hangat : panas = ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sejuk : dingin"
+      },
+      {
+        "key": "B",
+        "text": "Dingin : sejuk"
+      },
+      {
+        "key": "C",
+        "text": "Terang : gelap"
+      },
+      {
+        "key": "D",
+        "text": "Lari : jalan"
+      },
+      {
+        "key": "E",
+        "text": "Haus : minum"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Relasi: dua kata pada satu skala yang sama, kata kedua bertingkat lebih kuat daripada kata pertama. Hangat lalu panas; sejuk lalu dingin. Dingin : sejuk membalik urutan (turun tingkat), terang : gelap adalah antonim, lari : jalan juga membalik urutan intensitas gerak, haus : minum adalah sebab-tindakan, bukan tingkatan.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-023",
+    "component": "tiu",
+    "topic": "verbal-analogi",
+    "stem": "Nakhoda : kapal = ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pilot : bandara"
+      },
+      {
+        "key": "B",
+        "text": "Masinis : kereta api"
+      },
+      {
+        "key": "C",
+        "text": "Nelayan : ikan"
+      },
+      {
+        "key": "D",
+        "text": "Dalang : penonton"
+      },
+      {
+        "key": "E",
+        "text": "Guru : kapur"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Relasi: orang yang mengemudikan atau mengendalikan sarana angkut. Nakhoda mengemudikan kapal; masinis mengemudikan kereta api. Pilot mengemudikan pesawat, bukan bandara; nelayan menangkap ikan (pelaku-sasaran); dalang menampilkan pertunjukan kepada penonton; kapur adalah perlengkapan guru, bukan sarana yang dikemudikan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-024",
+    "component": "tiu",
+    "topic": "verbal-silogisme",
+    "stem": "Premis 1: Semua pegawai arsip adalah pegawai teliti.\nPremis 2: Tidak ada pegawai teliti yang ceroboh.\nKesimpulan yang PASTI benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sebagian pegawai teliti bukan pegawai arsip"
+      },
+      {
+        "key": "B",
+        "text": "Semua pegawai teliti adalah pegawai arsip"
+      },
+      {
+        "key": "C",
+        "text": "Sebagian pegawai ceroboh adalah pegawai arsip"
+      },
+      {
+        "key": "D",
+        "text": "Sebagian pegawai ceroboh bukan pegawai arsip"
+      },
+      {
+        "key": "E",
+        "text": "Tidak ada pegawai arsip yang ceroboh"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pegawai arsip termasuk pegawai teliti, dan pegawai teliti sama sekali tidak ceroboh, sehingga tidak ada pegawai arsip yang ceroboh. A tidak pasti (bisa saja semua pegawai teliti adalah pegawai arsip). B membalik premis 1. C bertentangan dengan premis. D tidak pasti karena mungkin tidak ada pegawai ceroboh sama sekali.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-025",
+    "component": "tiu",
+    "topic": "verbal-silogisme",
+    "stem": "Premis 1: Sebagian auditor adalah pegawai kontrak.\nPremis 2: Semua pegawai kontrak adalah pemegang sertifikat.\nKesimpulan yang PASTI benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Semua auditor adalah pemegang sertifikat"
+      },
+      {
+        "key": "B",
+        "text": "Semua pemegang sertifikat adalah pegawai kontrak"
+      },
+      {
+        "key": "C",
+        "text": "Sebagian pemegang sertifikat adalah auditor"
+      },
+      {
+        "key": "D",
+        "text": "Tidak ada auditor yang bukan pemegang sertifikat"
+      },
+      {
+        "key": "E",
+        "text": "Sebagian auditor bukan pemegang sertifikat"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Ada auditor yang merupakan pegawai kontrak, dan mereka pasti pemegang sertifikat, jadi ada pemegang sertifikat yang auditor. A dan D menggeneralisasi dari 'sebagian' ke 'semua'. B membalik premis 2. E tidak pasti: bisa jadi seluruh auditor adalah pegawai kontrak.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "twk-007",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Seorang ASN menemukan metode kerja dari negara lain yang terbukti efektif untuk pelayanan publik. Rekan kerjanya berpendapat metode itu sebaiknya langsung diterapkan tanpa penyesuaian.\n\nSikap ASN yang paling sesuai dengan semangat nasionalisme adalah...",
+    "options": [
+      { "key": "A", "text": "Menolak seluruh metode asing tanpa dikaji karena dianggap mengancam identitas bangsa" },
+      { "key": "B", "text": "Mengkaji metode tersebut lalu mengadaptasinya agar sesuai dengan kepentingan dan identitas bangsa" },
+      { "key": "C", "text": "Menerapkan metode itu apa adanya tanpa memperhatikan konteks kerja di Indonesia" },
+      { "key": "D", "text": "Menyimpan informasi metode itu untuk keuntungan pribadi dalam kenaikan jabatan" },
+      { "key": "E", "text": "Membiarkan perkembangan itu karena urusan metode kerja negara lain bukan tanggung jawabnya" }
+    ],
+    "correct": "B",
+    "explanation": "Nasionalisme, menurut definisi topik, adalah mewujudkan kepentingan nasional melalui cita-cita dan tujuan bersama dengan tetap mempertahankan identitas nasional. Mengkaji lalu mengadaptasi metode asing memenuhi kedua unsur itu. Pengecoh A adalah kesalahan nalar berupa sikap menutup diri secara berlebihan terhadap hal baik dari luar. Pengecoh C mengabaikan identitas dan konteks lokal. Pengecoh D menempatkan kepentingan pribadi di atas kepentingan bersama. Pengecoh E adalah sikap apatis yang bertentangan dengan rasa memiliki terhadap kepentingan nasional.",
+    "difficulty": 1,
+    "reference": "Tidak mengutip pasal. Prinsip umum nasionalisme sesuai definisi topik pada Kepmen PANRB 321/2024. Teks Kepmen belum saya baca sendiri.",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-008",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Dalam menyusun laporan kinerja unit, Rani menemukan kesalahan data yang membuat capaian unitnya tampak lebih tinggi dari kenyataan. Kesalahan itu belum diketahui atasan dan tidak ada yang memeriksanya.\n\nTindakan Rani yang paling mencerminkan integritas adalah...",
+    "options": [
+      { "key": "A", "text": "Tetap menyerahkan laporan karena tidak ingin merepotkan atasan" },
+      { "key": "B", "text": "Mengubah data kecil-kecilan agar angka capaian terlihat sesuai target" },
+      { "key": "C", "text": "Diam dan menunggu orang lain yang menemukan kesalahan tersebut" },
+      { "key": "D", "text": "Memperbaiki data dan menyampaikan koreksi kepada atasan meskipun capaian unit menjadi lebih rendah" },
+      { "key": "E", "text": "Membiarkan kesalahan itu karena menguntungkan unit dan tidak merugikan pihak mana pun secara langsung" }
+    ],
+    "correct": "D",
+    "explanation": "Integritas, menurut definisi topik, adalah menjunjung tinggi kejujuran dan konsistensi sebagai satu kesatuan sikap. Memperbaiki dan mengoreksi data, walau merugikan citra unit, adalah wujud kejujuran itu. Pengecoh A berupa kelalaian yang didasari keengganan merepotkan orang lain. Pengecoh B adalah manipulasi data kecil yang tetap merupakan kecurangan. Pengecoh C adalah sikap apatis yang membiarkan kesalahan. Pengecoh E adalah rasionalisasi yang keliru, karena manfaat semu bagi unit tidak menghapus kesalahan data.",
+    "difficulty": 2,
+    "reference": "Tidak mengutip pasal. Prinsip umum integritas sesuai definisi topik pada Kepmen PANRB 321/2024. Teks Kepmen belum saya baca sendiri.",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-009",
+    "component": "twk",
+    "topic": "bahasa-negara",
+    "stem": "Berdasarkan Pasal 25 ayat (1) Undang-Undang Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Bahasa Indonesia yang dinyatakan sebagai bahasa resmi negara bersumber dari bahasa apa?",
+    "options": [
+      { "key": "A", "text": "Bahasa yang diikrarkan dalam Sumpah Pemuda tanggal 28 Oktober 1928 sebagai bahasa persatuan" },
+      { "key": "B", "text": "Bahasa Belanda yang digunakan dalam administrasi pemerintahan kolonial" },
+      { "key": "C", "text": "Bahasa daerah yang memiliki jumlah penutur terbanyak di Nusantara" },
+      { "key": "D", "text": "Bahasa Inggris yang dipakai dalam diplomasi internasional" },
+      { "key": "E", "text": "Bahasa asing yang paling sering diserap ke dalam dokumen resmi pemerintah" }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 25 ayat (1) menyebut bahasa Indonesia bersumber dari bahasa yang diikrarkan dalam Sumpah Pemuda 28 Oktober 1928 sebagai bahasa persatuan, yang kemudian dikembangkan sesuai dinamika peradaban bangsa. Pengecoh B, C, D, dan E tidak disebut sebagai sumber bahasa Indonesia dalam pasal tersebut. Pengecoh B dan D keliru karena mengambil bahasa asing sebagai dasar bahasa negara. Pengecoh C keliru karena jumlah penutur bukan dasar penetapan bahasa persatuan. Pengecoh E keliru karena penyerapan kosakata asing tidak sama dengan asal bahasa negara.",
+    "difficulty": 1,
+    "reference": "UU Nomor 24 Tahun 2009 tentang Bendera, Bahasa, dan Lambang Negara, serta Lagu Kebangsaan, Pasal 25 ayat (1).",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-010",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Menurut Pasal 9 ayat (2) Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara, keikutsertaan warga negara dalam upaya bela negara diselenggarakan melalui bentuk-bentuk tertentu.\n\nManakah yang BUKAN merupakan salah satu bentuk tersebut?",
+    "options": [
+      { "key": "A", "text": "Pendidikan kewarganegaraan" },
+      { "key": "B", "text": "Pelatihan dasar kemiliteran secara wajib" },
+      { "key": "C", "text": "Pengabdian sebagai prajurit Tentara Nasional Indonesia secara sukarela atau wajib" },
+      { "key": "D", "text": "Pengabdian sesuai dengan profesi" },
+      { "key": "E", "text": "Pelatihan kewirausahaan yang diselenggarakan lembaga swasta" }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 9 ayat (2) huruf a sampai d menyebut empat bentuk: pendidikan kewarganegaraan, pelatihan dasar kemiliteran secara wajib, pengabdian sebagai prajurit TNI secara sukarela atau wajib, dan pengabdian sesuai profesi. Pilihan E tidak termasuk dalam daftar tersebut, sehingga itulah jawaban yang BUKAN bentuk keikutsertaan menurut pasal ini. Pengecoh A sampai D masing-masing adalah salah satu bentuk yang disebut pasal, sehingga keliru jika dipilih sebagai jawaban.",
+    "difficulty": 2,
+    "reference": "UU Nomor 3 Tahun 2002 tentang Pertahanan Negara, Pasal 9 ayat (2) huruf a, b, c, dan d.",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-011",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Rekan A selalu mencatat jam kerjanya apa adanya, baik ketika atasan sedang memantau maupun tidak. Rekan B hanya mencatat dengan jujur ketika ada pemeriksaan, dan pada hari lain mencatat seenaknya.\n\nPerbedaan sikap keduanya paling tepat dinilai dari unsur integritas yang mana?",
+    "options": [
+      { "key": "A", "text": "Kreativitas dalam menyusun format pencatatan" },
+      { "key": "B", "text": "Kedisiplinan waktu saat menghadiri rapat" },
+      { "key": "C", "text": "Konsistensi, yakni kejujuran yang sama baik diawasi maupun tidak" },
+      { "key": "D", "text": "Kepatuhan pada hierarki, karena B mengikuti perintah atasan" },
+      { "key": "E", "text": "Kecepatan menyelesaikan tugas administratif" }
+    ],
+    "correct": "C",
+    "explanation": "Integritas mencakup kejujuran dan konsistensi sebagai satu kesatuan sikap. Perbedaan utama keduanya terletak pada konsistensi: A jujur tanpa bergantung pada pengawasan, sedangkan B jujur hanya saat diperiksa. Pengecoh A, B, dan E menyangkut kemampuan atau kebiasaan kerja yang tidak menjadi inti perbedaan kejujuran. Pengecoh D keliru karena kasus tidak menunjukkan B mencatat berdasarkan perintah atasan, melainkan berdasarkan ada atau tidaknya pemeriksaan.",
+    "difficulty": 3,
+    "reference": "Tidak mengutip pasal. Prinsip umum integritas sesuai definisi topik pada Kepmen PANRB 321/2024. Teks Kepmen belum saya baca sendiri.",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-012",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Indonesia menjalin kerja sama lintas negara yang mensyaratkan format laporan tertentu. Format itu berbeda dengan kebiasaan dalam negeri, tetapi substansi data yang dilaporkan tetap harus sesuai dengan kondisi nyata dan kepentingan nasional.\n\nSikap yang paling mencerminkan nasionalisme dalam situasi ini adalah...",
+    "options": [
+      { "key": "A", "text": "Membatalkan kerja sama itu karena mitra dianggap tidak boleh dipercaya sepenuhnya" },
+      { "key": "B", "text": "Menerima format standar yang disepakati sambil memastikan substansi data tetap menjaga kepentingan nasional" },
+      { "key": "C", "text": "Menerima seluruh tuntutan mitra tanpa mengkaji dampaknya bagi kepentingan dalam negeri" },
+      { "key": "D", "text": "Tetap memakai format lama tanpa berkomunikasi dengan mitra agar tidak perlu repot" },
+      { "key": "E", "text": "Menyerahkan seluruh urusan pelaporan kepada pihak asing karena dianggap lebih berpengalaman" }
+    ],
+    "correct": "B",
+    "explanation": "Nasionalisme menurut definisi topik adalah mewujudkan kepentingan nasional melalui tujuan bersama dengan tetap mempertahankan identitas nasional. Menerima format yang disepakati tanpa mengorbankan substansi kepentingan nasional memenuhi keduanya. Pengecoh A adalah penolakan berlebihan yang menghambat kerja sama. Pengecoh C adalah sikap pasif yang mengorbankan kepentingan dalam negeri. Pengecoh D mengabaikan kewajiban komunikasi dan kesepakatan. Pengecoh E menyerahkan kedaulatan pengelolaan kepada pihak asing.",
+    "difficulty": 2,
+    "reference": "Tidak mengutip pasal. Prinsip umum nasionalisme sesuai definisi topik pada Kepmen PANRB 321/2024. Teks Kepmen belum saya baca sendiri.",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

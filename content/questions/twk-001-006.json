@@ -1,0 +1,218 @@
+[
+  {
+    "id": "twk-001",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Menurut Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 setelah perubahan, kedaulatan berada di tangan siapa dan dilaksanakan menurut apa?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Rakyat, dilaksanakan menurut Undang-Undang Dasar"
+      },
+      {
+        "key": "B",
+        "text": "Majelis Permusyawaratan Rakyat, dilaksanakan sepenuhnya oleh Majelis"
+      },
+      {
+        "key": "C",
+        "text": "Presiden, dilaksanakan menurut undang-undang"
+      },
+      {
+        "key": "D",
+        "text": "Dewan Perwakilan Rakyat, dilaksanakan menurut ketetapan partai"
+      },
+      {
+        "key": "E",
+        "text": "Pemerintah pusat, dilaksanakan menurut peraturan pemerintah"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 1 ayat (2) menyatakan kedaulatan berada di tangan rakyat dan dilaksanakan menurut UUD. B adalah rumusan sebelum perubahan ketiga, ketika kedaulatan dipegang MPR sebagai lembaga tertinggi. C, D, dan E menempatkan kedaulatan pada lembaga atau pemerintah, padahal lembaga hanya menjalankan kewenangan menurut UUD, dan dasar pelaksanaannya adalah UUD, bukan undang-undang, ketetapan partai, atau peraturan pemerintah.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 1 ayat (2): \"Kedaulatan berada di tangan rakyat dan dilaksanakan menurut Undang-Undang Dasar.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-002",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Sebuah unit kerja instansi pemerintah hendak menentukan jadwal kerja bergilir untuk layanan akhir pekan. Pegawai memiliki pendapat berbeda-beda. Tindakan pimpinan unit yang paling mencerminkan nilai sila keempat Pancasila adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menetapkan jadwal sendiri karena jabatannya paling tinggi"
+      },
+      {
+        "key": "B",
+        "text": "Menerapkan pendapat kelompok terbanyak tanpa mendengar alasan pegawai lain"
+      },
+      {
+        "key": "C",
+        "text": "Mengajak semua pegawai bermusyawarah, menimbang setiap pendapat, lalu mencapai kesepakatan bersama"
+      },
+      {
+        "key": "D",
+        "text": "Menunda keputusan tanpa batas waktu sampai semua pegawai memiliki pendapat yang sama persis"
+      },
+      {
+        "key": "E",
+        "text": "Menyerahkan keputusan kepada satu pegawai senior tanpa pembahasan"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Sila keempat menekankan kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam permusyawaratan/perwakilan, yaitu keputusan diambil melalui musyawarah dengan menghargai pendapat semua pihak (C). A memaksakan kehendak berdasarkan jabatan. B mengabaikan pendapat minoritas sehingga bukan hikmat kebijaksanaan. D menuntut kesamaan mutlak sehingga keputusan tidak pernah diambil. E menyerahkan keputusan tanpa pembahasan bersama.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "Pembukaan UUD NRI 1945 alinea keempat: \"...Kerakyatan yang dipimpin oleh hikmat kebijaksanaan dalam Permusyawaratan/Perwakilan...\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-003",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Naskah UUD Negara Republik Indonesia Tahun 1945 mengatur bahwa ada satu hal yang tidak dapat dilakukan perubahan. Hal tersebut adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Sistem pemilihan Presiden dan Wakil Presiden"
+      },
+      {
+        "key": "B",
+        "text": "Jadwal sidang Majelis Permusyawaratan Rakyat"
+      },
+      {
+        "key": "C",
+        "text": "Jumlah anggota Dewan Perwakilan Daerah"
+      },
+      {
+        "key": "D",
+        "text": "Susunan dan pembagian kementerian negara"
+      },
+      {
+        "key": "E",
+        "text": "Bentuk Negara Kesatuan Republik Indonesia"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 37 ayat (5) menyatakan khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan (E). Sistem pemilihan Presiden, sidang MPR, keanggotaan DPD, dan kementerian adalah pasal atau ketentuan lain yang dapat diubah melalui prosedur Pasal 37 ayat (1) sampai (4) atau diatur dengan undang-undang.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 37 ayat (5): \"Khusus mengenai bentuk Negara Kesatuan Republik Indonesia tidak dapat dilakukan perubahan.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-004",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Semboyan Bhinneka Tunggal Ika dalam UUD Negara Republik Indonesia Tahun 1945 dicantumkan sebagai bagian dari ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bendera negara Sang Merah Putih"
+      },
+      {
+        "key": "B",
+        "text": "Lambang negara Garuda Pancasila"
+      },
+      {
+        "key": "C",
+        "text": "Lagu kebangsaan Indonesia Raya"
+      },
+      {
+        "key": "D",
+        "text": "Bahasa negara"
+      },
+      {
+        "key": "E",
+        "text": "Wilayah negara"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Pasal 36A menyatakan lambang negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika (B). Bendera (Pasal 35), bahasa negara (Pasal 36), lagu kebangsaan (Pasal 36B), dan wilayah negara (Pasal 25A) diatur tersendiri dan tidak memuat semboyan tersebut.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 36A: \"Lambang Negara ialah Garuda Pancasila dengan semboyan Bhinneka Tunggal Ika.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-005",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Anda bertugas di bagian kepegawaian dan menyaring berkas pendaftar program pelatihan yang terbuka bagi seluruh pegawai. Seorang kerabat atasan mendaftar dengan berkas yang belum lengkap, dan atasan meminta agar ia diloloskan. Tindakan yang paling sesuai dengan prinsip kesempatan yang sama dalam pemerintahan adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meloloskan kerabat atasan sebagai bentuk hormat kepada atasan"
+      },
+      {
+        "key": "B",
+        "text": "Menolak berkas kerabat atasan tanpa pemberitahuan agar terhindar dari masalah"
+      },
+      {
+        "key": "C",
+        "text": "Meloloskan kerabat atasan lalu memintanya melengkapi berkas setelah pelatihan dimulai"
+      },
+      {
+        "key": "D",
+        "text": "Menerapkan persyaratan yang sama kepada semua pendaftar dan memberi tahu kekurangan berkasnya seperti pendaftar lain"
+      },
+      {
+        "key": "E",
+        "text": "Menggugurkan semua pendaftar yang memiliki hubungan keluarga dengan pegawai"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Pasal 28D ayat (3) menjamin kesempatan yang sama dalam pemerintahan bagi setiap warga negara, sehingga ASN memperlakukan semua pendaftar dengan syarat dan prosedur yang sama (D). A dan C memberi keistimewaan karena kedekatan. B memperlakukan kerabat berbeda dan tidak transparan. E mendiskriminasi pendaftar semata-mata karena hubungan keluarga, padahal yang diukur adalah persyaratan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 28D ayat (3): \"Setiap warga negara berhak memperoleh kesempatan yang sama dalam pemerintahan.\"",
+    "referenceChecked": true
+  },
+  {
+    "id": "twk-006",
+    "component": "twk",
+    "topic": "pilar-negara",
+    "stem": "Menurut Pasal 31 UUD Negara Republik Indonesia Tahun 1945, ketentuan mengenai pendidikan dasar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "Pemerintah wajib membiayai pendidikan tinggi bagi semua warga negara"
+      },
+      {
+        "key": "B",
+        "text": "Orang tua sepenuhnya wajib membiayai pendidikan dasar anaknya"
+      },
+      {
+        "key": "C",
+        "text": "Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya"
+      },
+      {
+        "key": "D",
+        "text": "Hanya pendidikan menengah yang pembiayaannya menjadi kewajiban pemerintah"
+      },
+      {
+        "key": "E",
+        "text": "Mengikuti pendidikan dasar merupakan hak, bukan kewajiban warga negara"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Pasal 31 ayat (2) menyatakan setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya (C). A memperluas kewajiban pembiayaan ke pendidikan tinggi. B membebankan biaya kepada orang tua. D menggeser kewajiban ke pendidikan menengah. E keliru karena ayat (1) memang menyebut hak atas pendidikan, tetapi ayat (2) menegaskan pendidikan dasar sebagai kewajiban.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 31 ayat (2): \"Setiap warga negara wajib mengikuti pendidikan dasar dan pemerintah wajib membiayainya.\"",
+    "referenceChecked": true
+  }
+]

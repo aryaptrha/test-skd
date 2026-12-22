@@ -1,0 +1,120 @@
+[
+  {
+    "id": "tiu-033",
+    "component": "tiu",
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "topic": "figural-ketidaksamaan",
+    "stem": "Perhatikan kelima gambar pada pilihan jawaban A sampai E. Empat gambar memiliki satu sifat yang sama, sedangkan satu gambar tidak.\nManakah gambar yang berbeda dari keempat gambar lainnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segi enam beraturan kosong tanpa titik, puncak di atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,14 81.18,32 81.18,68 50,86 18.82,68 18.82,32\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Segi lima beraturan penuh tanpa titik, puncak di atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,14 84.24,38.88 71.16,79.12 28.84,79.12 15.76,38.88\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Segi lima beraturan berarsir tipis dengan titik di tengah, puncak di bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,86 15.76,61.12 28.84,20.88 71.16,20.88 84.24,61.12\" fill=\"currentColor\" fill-opacity=\"0.25\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Segi lima beraturan kosong dengan titik di tengah, puncak di atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,14 84.24,38.88 71.16,79.12 28.84,79.12 15.76,38.88\" fill=\"none\"/><circle cx=\"50\" cy=\"50\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Segi lima beraturan kosong tanpa titik, puncak di bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><polygon points=\"50,86 15.76,61.12 28.84,20.88 71.16,20.88 84.24,61.12\" fill=\"none\"/></svg>"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Sifat yang dimiliki empat gambar: bangun datar beraturan bersisi lima (segi lima). Gambar A bersisi enam (segi enam), sehingga A berbeda. B, C, D, dan E tetap segi lima meskipun isinya berbeda (penuh, arsir tipis, kosong), ada atau tidaknya titik, dan arah puncaknya (atas atau bawah) berbeda. Isi (kosong 3, penuh 1, arsir tipis 1), titik (ada pada 2 gambar), dan arah puncak (bawah pada 2 gambar) bukan sifat pembeda karena tidak membagi kelima gambar menjadi 4 lawan 1.",
+    "difficulty": 2
+  },
+  {
+    "id": "tiu-034",
+    "component": "tiu",
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "topic": "figural-ketidaksamaan",
+    "stem": "Setiap gambar pada pilihan jawaban memuat sebuah panah dan sebuah titik. Empat gambar memiliki hubungan yang sama antara arah panah dan letak titik, sedangkan satu gambar tidak.\nManakah gambar yang berbeda dari keempat gambar lainnya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Lingkaran berisi panah penuh ke kanan-atas dan titik di kanan-atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"44\"/><polygon transform=\"translate(50 50) rotate(315)\" points=\"-22,-5 4,-5 4,-12 22,0 4,12 4,5 -22,5\" fill=\"currentColor\"/><circle cx=\"72.63\" cy=\"27.37\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Persegi berisi panah kosong ke kanan-bawah dan titik di kanan-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"3\"/><polygon transform=\"translate(50 50) rotate(45)\" points=\"-22,-5 4,-5 4,-12 22,0 4,12 4,5 -22,5\" fill=\"none\"/><circle cx=\"71.21\" cy=\"71.21\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Persegi berisi panah penuh ke kiri-bawah dan titik di kiri-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"8\" y=\"8\" width=\"84\" height=\"84\" rx=\"3\"/><polygon transform=\"translate(50 50) rotate(135)\" points=\"-22,-5 4,-5 4,-12 22,0 4,12 4,5 -22,5\" fill=\"currentColor\"/><circle cx=\"28.79\" cy=\"71.21\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Lingkaran berisi panah penuh ke kiri-atas dan titik di kanan-bawah",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"44\"/><polygon transform=\"translate(50 50) rotate(225)\" points=\"-22,-5 4,-5 4,-12 22,0 4,12 4,5 -22,5\" fill=\"currentColor\"/><circle cx=\"72.63\" cy=\"72.63\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Lingkaran berisi panah kosong ke atas dan titik di atas",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><circle cx=\"50\" cy=\"50\" r=\"44\"/><polygon transform=\"translate(50 50) rotate(270)\" points=\"-22,-5 4,-5 4,-12 22,0 4,12 4,5 -22,5\" fill=\"none\"/><circle cx=\"50\" cy=\"18\" r=\"4\" fill=\"currentColor\" stroke=\"none\"/></svg>"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Sifat yang dimiliki empat gambar: titik berada di depan panah, yaitu di sisi yang ditunjuk ujung panah. Pada A titik di kanan-atas searah panah, pada B di kanan-bawah searah panah, pada C di kiri-bawah searah panah, dan pada E di atas searah panah. Pada D panah menghadap kiri-atas tetapi titik berada di kanan-bawah, yaitu di belakang panah, sehingga D berbeda. Bentuk bingkai (lingkaran 3, persegi 2), isi panah (penuh 3, kosong 2), dan arah panah (semua berbeda) bukan sifat pembeda karena tidak membagi 4 lawan 1.",
+    "difficulty": 3
+  },
+  {
+    "id": "tiu-035",
+    "component": "tiu",
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000,
+    "topic": "figural-serial",
+    "stem": "Perhatikan deret gambar pada soal. Setiap gambar berubah dari gambar sebelumnya menurut pola tertentu.\nGambar manakah yang menggantikan tanda tanya?",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 654 100\" width=\"654\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><g transform=\"translate(2 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(0)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"currentColor\"/></g><g transform=\"translate(112 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(90)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></g><g transform=\"translate(222 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(180)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"currentColor\"/></g><g transform=\"translate(332 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(270)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></g><g transform=\"translate(442 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(0)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"currentColor\"/></g><g transform=\"translate(552 0)\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\" stroke-dasharray=\"6 4\"/><path d=\"M38 38 C38 20 64 20 64 38 C64 50 50 52 50 64\"/><circle cx=\"50\" cy=\"80\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Huruf L diputar 180 derajat searah jarum jam, lingkaran kecil kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(180)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Huruf L diputar 90 derajat searah jarum jam, lingkaran kecil kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(90)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Huruf L diputar 90 derajat searah jarum jam, lingkaran kecil penuh",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(90)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"currentColor\"/></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Huruf L diputar 270 derajat searah jarum jam, lingkaran kecil kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(270)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Huruf L tegak seperti semula, lingkaran kecil kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" width=\"100\" height=\"100\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\" stroke-linecap=\"round\"><rect x=\"1\" y=\"1\" width=\"98\" height=\"98\" rx=\"4\"/><polygon transform=\"translate(50 54) rotate(0)\" points=\"-20,-20 -8,-20 -8,8 20,8 20,20 -20,20\" fill=\"currentColor\"/><circle cx=\"82\" cy=\"18\" r=\"7\" fill=\"none\"/></svg>"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Dua unsur berubah dengan pola berbeda. (1) Huruf L berputar 90 derajat searah jarum jam pada setiap langkah: 0, 90, 180, 270, lalu 0 derajat pada gambar kelima, sehingga gambar keenam berputar 90 derajat. (2) Lingkaran kecil di pojok bergantian penuh dan kosong: penuh, kosong, penuh, kosong, penuh, sehingga gambar keenam kosong. Jadi jawabannya L diputar 90 derajat dengan lingkaran kosong (B). A salah karena putaran 180 derajat (dua langkah sekaligus). C benar putarannya tetapi lingkarannya penuh, melanggar pola bergantian. D salah karena putaran 270 derajat (berlawanan arah jarum jam). E salah karena L tidak berputar.",
+    "difficulty": 3
+  }
+]

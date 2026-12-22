@@ -1,0 +1,344 @@
+[
+  {
+    "id": "tkp-019",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda petugas loket permohonan layanan di sebuah kantor instansi. Seorang pemohon yang baru menempuh perjalanan jauh menyerahkan berkas, tetapi tidak membawa fotokopi KTP yang diwajibkan dalam persyaratan. Loket akan tutup 30 menit lagi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menjelaskan bahwa fotokopi KTP wajib dan menunjuk kios fotokopi di seberang kantor, lalu mempersilakan pemohon kembali sendiri.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Menerima berkas tanpa fotokopi KTP karena kasihan melihat pemohon datang dari jauh, lalu memintanya melengkapi kapan-kapan lewat surel dan berjanji berkas tetap dicatat.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Menjelaskan bahwa fotokopi KTP wajib dan memandu pemohon ke mesin fotokopi di lobi agar berkas diproses sebelum loket tutup.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Menolak berkas dengan singkat dan menyuruh pemohon membaca papan pengumuman.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan persyaratan dengan ramah dan meminta pemohon datang kembali besok dengan dokumen lengkap, karena sisa waktu loket dinilai terlalu singkat.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) sesuai prosedur, (b) memperhatikan kepentingan pemohon, (c) proaktif dan tuntas. Bobot 5 (C): prosedur ditaati, pemohon dipandu memakai fasilitas kantor, dan ada kepastian berkas selesai hari itu, sehingga memenuhi (a), (b), dan (c). Bobot 4 (A): prosedur ditaati dan pemohon diberi arah untuk melengkapi hari itu juga, tetapi tuntasnya layanan bergantung pada pemohon sendiri dan tidak ada kepastian berkas sempat diproses, sehingga (c) belum penuh. Bobot 3 (E): ramah dan sesuai prosedur, tetapi sisa waktu loket tidak dimanfaatkan sehingga pemohon harus datang ulang; (a) terpenuhi, (b) dan (c) lemah. Bobot 2 (B): peduli pada pemohon, tetapi menerima berkas tidak lengkap melanggar prosedur dan membuat urusan pemohon terhenti kelak. Bobot 1 (D): tanpa penjelasan dan tanpa bantuan, sehingga pemohon yang lelah diperlakukan tidak ramah dan tidak ada satu pun kriteria terpenuhi.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-020",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda mengelola kanal pesan resmi layanan konsultasi daring. Pukul 21.00, seorang warga mengirim pesan bernada marah karena pendaftaran daringnya gagal tiga kali dan menuduh instansi mempersulit masyarakat. Kanal itu sebenarnya sudah di luar jam layanan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membalas dengan sopan, meminta maaf atas ketidaknyamanan, lalu memberikan nomor layanan bantuan teknis resmi untuk dihubungi besok.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Membalas tuduhan itu dengan tegas bahwa instansi tidak pernah mempersulit siapa pun.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Membalas dengan jawaban baku tentang jam layanan dan tautan panduan pendaftaran, lalu menutup percakapan tanpa menyinggung kegagalan yang dialami warga karena sudah di luar jam kerja.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Membalas dengan ramah, meminta tangkapan layar galatnya, mencatat keluhan untuk tim teknis, dan memberi kabar saat jam layanan.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Membalas bahwa kegagalan itu kemungkinan besar disebabkan perangkat atau jaringan milik warga sendiri, sehingga warga diminta mencoba lagi dengan perangkat lain.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Kriteria pembeda: (b) menjawab kebutuhan warga, (c) proaktif dan tuntas, (d) komunikasi jelas dan tepat jalur. Bobot 5 (D): respons ramah, kebutuhan informasi untuk menelusuri masalah dikumpulkan, keluhan dicatat dan diteruskan, serta warga diberi kabar saat jam layanan, sehingga (b), (c), (d) terpenuhi. Bobot 4 (A): sopan, meminta maaf, dan mengarahkan ke jalur teknis yang benar, tetapi keluhan tidak dicatat dan masalah tidak ditelusuri sendiri sehingga (c) kurang. Bobot 3 (C): ada balasan dan tautan, tetapi jawaban baku tidak menyentuh masalah warga sehingga (b) dan (d) lemah. Bobot 2 (E): menyimpulkan penyebab tanpa data dan secara tidak langsung menyalahkan warga, sehingga tidak menolong. Bobot 1 (B): membantah tuduhan dengan nada tegas memperkeruh suasana dan tidak membantu sama sekali.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-021",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Di ruang tunggu, seorang warga mengadu kepada Anda bahwa seorang petugas di unit lain meminta uang administrasi untuk mempercepat pengurusan dokumennya. Warga tidak memiliki bukti tertulis dan khawatir identitasnya diketahui.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Atas persetujuan warga, mencatat kronologi dan meneruskannya ke unit pengawasan sambil menjelaskan perlindungan identitas pelapor.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Menjelaskan kanal pengaduan resmi beserta jaminan kerahasiaannya, lalu mempersilakan warga mengajukannya sendiri bila sudah siap dan merasa aman.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan bahwa tanpa bukti pengaduan sulit diproses dan menyarankan warga mengumpulkan bukti terlebih dahulu, misalnya berupa foto atau rekaman.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Menenangkan warga, mencatat kronologinya, dan menyerahkannya langsung kepada atasan petugas yang diadukan.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Menegur petugas itu di depan warga agar tampak bahwa instansi bertindak cepat dan tidak membiarkan pungutan.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) sesuai prosedur dan jalur independen, (b) melindungi pihak terdampak (pelapor), (c) proaktif dan tuntas. Bobot 5 (A): pengaduan dicatat dengan persetujuan warga, diteruskan ke unit pengawasan yang independen, dan kerahasiaan pelapor dijelaskan, sehingga (a), (b), (c) terpenuhi. Bobot 4 (D): warga dibantu dan pengaduan diteruskan, tetapi atasan petugas bukan jalur pengawasan yang independen dan perlindungan pelapor tidak dijelaskan, sehingga (a) dan (b) kurang. Bobot 3 (B): jalur dan perlindungan dijelaskan dengan benar, tetapi warga yang cemas dibiarkan bertindak sendiri sehingga (c) lemah. Bobot 2 (C): ada nasihat, tetapi pengaduan ditahan dengan syarat bukti yang belum tentu dapat dipenuhi warga, padahal kronologi saja sudah dapat ditindaklanjuti. Bobot 1 (E): menegur di depan warga membuka identitas pelapor dan melewati prosedur, sehingga membahayakan pihak terdampak.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-022",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda staf sekretariat unit pemeriksaan. Pukul 09.00, pimpinan sebuah entitas yang akan diwawancarai tim tiba satu jam lebih awal. Ruang wawancara masih dipakai rapat internal sampai pukul 09.30, dan ketua tim belum dapat dihubungi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyela rapat internal dan meminta ruangan dikosongkan sekarang juga tanpa persetujuan siapa pun, dengan alasan tamu pimpinan entitas tidak boleh menunggu terlalu lama.",
+        "weight": 1
+      },
+      {
+        "key": "B",
+        "text": "Mempersilakan tamu menunggu di lobi sampai jadwal semula.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Menyambut dengan ramah, menjelaskan jadwal sebenarnya, menyiapkan ruang tunggu, dan terus mencoba menghubungi ketua tim.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Menyarankan tamu keluar dahulu dan kembali pukul 10.00 sesuai jadwal.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Mempersilakan tamu duduk di ruang tunggu dengan minuman, menjelaskan situasinya, lalu mengabari anggota tim lain agar wawancara dapat dimulai lebih awal.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Kriteria pembeda: (b) memperhatikan kepentingan tamu, (c) proaktif dan tuntas, (d) komunikasi jelas dan tepat jalur. Bobot 5 (E): tamu disambut dan diberi informasi, serta Anda mencari jalan lain lewat anggota tim sehingga tidak bergantung pada satu orang, sehingga (b), (c), (d) terpenuhi. Bobot 4 (C): sambutan dan informasinya baik, tetapi upaya hanya bertumpu pada ketua tim sehingga (c) kurang. Bobot 3 (B): tamu tidak diusir, tetapi dibiarkan menunggu tanpa informasi dan tanpa upaya mencari solusi, sehingga (b) dan (d) lemah. Bobot 2 (D): jadwal ditaati secara kaku dan tamu dibebani menunggu di luar, sehingga kepentingan tamu hampir tidak diperhatikan. Bobot 1 (A): menyela rapat tanpa persetujuan mengganggu pekerjaan unit sendiri dan melangkahi wewenang Anda.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-023",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Seorang rekan dari unit lain meminta bantuan Anda menyiapkan lampiran paparan untuk rapat pimpinan esok pagi. Tugas Anda sendiri harus diserahkan esok siang, sehingga Anda hanya sanggup mengerjakan sebagian lampiran.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menolak dengan sopan karena tugas Anda sendiri harus selesai esok siang, dan menyarankan rekan meminta bantuan pihak lain tanpa menyebut siapa.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Menyebutkan bagian yang sanggup Anda kerjakan beserta batas waktunya, lalu membantu rekan mencari pihak lain untuk sisanya.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Tidak menjawab permintaan itu karena menganggapnya bukan tugas unit Anda dan Anda sedang sibuk.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Menyanggupi seluruh lampiran meski Anda tahu tidak akan terkejar, agar rekan merasa senang dan tidak mencari bantuan.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Mengerjakan bagian yang sanggup Anda kerjakan, lalu memberi tahu rekan bahwa sisanya tidak terkejar.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Kriteria pembeda: (b) memperhatikan kepentingan rekan sebagai pihak terdampak, (c) proaktif dan tuntas, (d) komunikasi jelas. Bobot 5 (B): kemampuan dinyatakan jujur, bantuan nyata diberikan, dan Anda ikut mencarikan jalan keluar bagi bagian sisa sehingga rapat pimpinan tetap terlayani, sehingga (b), (c), (d) terpenuhi. Bobot 4 (E): bantuan nyata dan informasi jujur, tetapi kebutuhan akan sisa lampiran dibiarkan kepada rekan, sehingga (c) kurang. Bobot 3 (A): jujur dan tepat jalur, tetapi tidak ada bantuan sama sekali sehingga kepentingan rekan tidak diperhatikan. Bobot 2 (D): niatnya menyenangkan rekan, tetapi janji yang diketahui tidak terpenuhi menyesatkan perencanaan rekan dan dapat merugikan rapat pimpinan. Bobot 1 (C): permintaan diabaikan tanpa jawaban sehingga hubungan antarunit tidak dibina.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-024",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda mewakili unit Anda mengoordinasikan permintaan data kepada sebuah dinas pemerintah daerah. Dinas itu mengirim data dalam format yang berbeda dari yang diminta, dan stafnya mengatakan tidak sempat mengubahnya. Tenggat Anda tinggal empat hari.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengonversi data sesuai dugaan Anda tentang arti kolomnya tanpa memberi tahu pihak dinas, agar tenggat empat hari tetap terkejar dan staf dinas tidak terbebani.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Menolak data yang dikirim dan menyatakan dinas tidak kooperatif.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menanyakan kendala dinas, menawarkan diri mengonversi format, dan memastikan arti setiap kolom bersama staf dinas.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Meminta atasan Anda mengirim surat resmi kepada pimpinan dinas agar formatnya disesuaikan sebelum data dipakai.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengonversi data sendiri ke format yang diperlukan, lalu mengirim hasilnya kepada dinas untuk diperiksa kebenarannya.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) data tetap akurat dan sesuai prosedur, (c) proaktif dan tuntas, (d) komunikasi jelas dan tepat jalur. Bobot 5 (C): kendala mitra dipahami, beban mitra diringankan, dan arti kolom dipastikan sebelum konversi, serta konfirmasi hasil dilakukan bersama, sehingga (a), (c), (d) terpenuhi. Bobot 4 (E): proaktif dan mitra diberi kesempatan memeriksa, tetapi makna kolom baru dikonfirmasi setelah konversi sehingga risiko salah tafsir lebih besar daripada pilihan C; (a) kurang. Bobot 3 (D): jalur resmi sah, tetapi waktu empat hari dapat terlewat dan eskalasi dini dapat merenggangkan hubungan antarinstansi sehingga (c) lemah. Bobot 2 (A): mengerjakan sendiri menjaga tenggat, tetapi tafsir tanpa komunikasi mengancam keakuratan data dan menutup hubungan dengan pemilik data. Bobot 1 (B): menolak data dan menyalahkan mitra merusak kerja sama dan tidak menyelesaikan masalah.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-025",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda notulis rapat gabungan dua tim yang membahas pembagian tugas penyusunan laporan. Ketua kedua tim berbeda pendapat dan suasana memanas, rapat sudah melewati waktu, dan belum ada keputusan. Anda bukan pimpinan rapat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap diam dan mencatat sesuai tugas, lalu menyerahkan notulen kepada ketua rapat tanpa membagikannya kepada peserta lain.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Mencatat pendapat kedua pihak secara netral dan mengirim notulen kepada semua peserta keesokan harinya.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Mengubah notulen agar tampak bahwa salah satu pihak menyetujui hal yang belum disepakati, demi menghindari debat ulang.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Meminta izin ketua rapat membacakan poin yang disepakati dan perbedaan tersisa, lalu mengusulkan opsi tertulis dari tiap tim.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Menyampaikan pendapat pribadi yang mendukung salah satu tim agar rapat cepat selesai dan keputusan segera diambil, walaupun Anda bukan pimpinan rapat.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) sesuai peran dan prosedur, (c) proaktif dan tuntas, (d) komunikasi jelas dan tepat jalur. Bobot 5 (D): Anda meminta izin lebih dulu, merangkum yang sudah disepakati agar perbedaan menjadi jelas, dan menawarkan langkah konkret bagi kedua tim, sehingga (a), (c), (d) terpenuhi. Bobot 4 (B): notulen netral dan disebarkan ke semua peserta sebagai dasar tindak lanjut, tetapi tidak membantu menjernihkan perbedaan saat rapat berlangsung, sehingga (c) hanya sebagian. Bobot 3 (A): tugas pencatatan terpenuhi dan tidak ada pelanggaran peran, tetapi notulen hanya sampai kepada ketua rapat sehingga manfaatnya bagi kedua tim kecil. Bobot 2 (E): melampaui peran notulis dan memihak, sehingga merusak netralitas dan hubungan dengan tim yang lain. Bobot 1 (C): memalsukan notulen merupakan ketidakjujuran yang paling merusak kepercayaan antartim.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-026",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda penanggung jawab lokakarya bersama sebuah perguruan tinggi mitra. Tiga hari sebelum acara, koordinator kampus mengabarkan bahwa narasumber utama berhalangan dan meminta acara diundur, padahal undangan sudah disebar dan ruang sudah dipesan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menanyakan alasan dan ketersediaan narasumber pengganti, menyiapkan opsi, lalu membahasnya bersama atasan dan mitra.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Menyalahkan koordinator di depan staf lain dan menyatakan kerja sama dengan kampus itu tidak akan dilanjutkan lagi.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Meminta kampus mencarikan pengganti dalam dua hari, dan memberi tahu atasan bila belum ada hasil.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Menyatakan acara tetap berjalan tanpa narasumber itu dan menyerahkan kepada mitra jika ada yang kurang.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menyetujui pengunduran acara demi menjaga hubungan baik dan langsung memberi tahu seluruh peserta lewat surel tanpa membahasnya dengan atasan lebih dulu.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Kriteria pembeda: (a) sesuai wewenang dan prosedur, (b) memperhatikan peserta dan mitra, (c) proaktif dan tuntas, (d) komunikasi tepat jalur. Bobot 5 (A): masalah dipahami, opsi disiapkan, dan keputusan dibahas dengan atasan serta mitra, sehingga (a), (b), (c), (d) terpenuhi. Bobot 4 (C): jalur ke atasan dijaga dan ada tenggat jelas bagi mitra, tetapi solusi diserahkan ke mitra tanpa opsi cadangan dari Anda sehingga (c) kurang. Bobot 3 (E): responsif terhadap mitra dan peserta, tetapi memutuskan penundaan tanpa persetujuan atasan melampaui wewenang, sehingga (a) dilanggar. Bobot 2 (D): keputusan sepihak tanpa mempertimbangkan mutu acara dan peserta, serta mitra dilepas dari tanggung jawabnya. Bobot 1 (B): menyalahkan di depan orang lain dan memutus kerja sama merusak jejaring dan tidak menyelesaikan masalah.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-027",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda baru dimutasi ke unit lain. Sebagian pekerjaan Anda bergantung pada rekan di beberapa unit yang belum Anda kenal, dan atasan hanya memberi daftar nama tanpa penjelasan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memperkenalkan diri lebih dulu kepada rekan yang paling sering berurusan dengan tugas Anda, lalu menyusul yang lain bila diperlukan.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Menunggu sampai rekan dari unit lain menghubungi Anda.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan satu unit mengantar dan memperkenalkan Anda setiap kali bertemu dengan unit lain.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengerjakan semua tugas sendiri, termasuk bagian yang memerlukan data unit lain, karena merasa belum pantas merepotkan rekan yang belum dikenal.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Menghubungi setiap rekan dalam daftar, memperkenalkan diri dan tugas Anda, lalu menanyakan cara kerja sama yang mereka harapkan.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Kriteria pembeda: (b) memperhatikan kebutuhan mitra kerja, (c) proaktif dan tuntas, (d) komunikasi langsung dan jelas. Bobot 5 (E): Anda menghubungi semua pihak yang relevan, menjelaskan peran, dan menggali harapan mereka sehingga hubungan kerja terbentuk sejak awal, sehingga (b), (c), (d) terpenuhi. Bobot 4 (A): proaktif dan menetapkan prioritas yang masuk akal, tetapi rekan lain yang juga terkait tidak dijangkau secara pasti sehingga (c) belum tuntas. Bobot 3 (C): ada upaya mengenal rekan, tetapi komunikasi tidak langsung dan bergantung pada orang lain, sehingga (c) dan (d) lemah. Bobot 2 (B): pasif sehingga masalah koordinasi baru terlihat setelah muncul kebutuhan mendesak. Bobot 1 (D): tidak ada komunikasi sama sekali dan data yang diperlukan mungkin tidak terpenuhi, sehingga bertentangan dengan inti jejaring kerja.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

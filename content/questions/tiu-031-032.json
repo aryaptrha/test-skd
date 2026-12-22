@@ -1,0 +1,82 @@
+[
+  {
+    "id": "tiu-031",
+    "component": "tiu",
+    "topic": "figural-analogi",
+    "stem": "Gambar pertama berhubungan dengan gambar kedua dengan suatu aturan. Tentukan gambar yang tepat untuk menggantikan tanda tanya.",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-20,-26 -5,-26 -5,8 22,8 22,26 -20,26\" fill=\"none\"/></g><rect x=\"126\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(166 50) scale(1 1) rotate(90)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-20,-26 -5,-26 -5,8 22,8 22,26 -20,26\" fill=\"none\"/></g><rect x=\"254\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(294 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g><rect x=\"370\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(410 50)\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M-13,-14 A13,13 0 1 1 6,-2 Q0,3 0,12\"/></g><circle cx=\"410\" cy=\"72\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"56\" r=\"3\" fill=\"currentColor\"/><circle cx=\"352\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"352\" cy=\"56\" r=\"3\" fill=\"currentColor\"/><line x1=\"222\" y1=\"44\" x2=\"242\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"222\" y1=\"56\" x2=\"242\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"3\"/></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Segitiga siku-siku bersudut siku di kanan-bawah, sisi tegak panjang di kanan, titik dekat sudut siku",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(270)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Segitiga siku-siku bersudut siku di kanan-atas, sisi datar panjang di atas, titik dekat sudut siku",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(180)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Segitiga siku-siku bersudut siku di kiri-atas, sisi tegak panjang di kiri, titik dekat sudut siku",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(90)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Segitiga siku-siku bersudut siku di kiri-bawah, sisi datar panjang di bawah, titik dekat sudut siku",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Segitiga siku-siku bersudut siku di kanan-atas, sisi tegak panjang di kanan, titik dekat sudut siku",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(-1 1) rotate(90)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-26,24 26,24 -26,-8\" fill=\"none\"/><circle cx=\"-16\" cy=\"14\" r=\"3.5\" fill=\"currentColor\" stroke=\"none\"/></g></svg>"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Hubungan gambar pertama ke kedua: bentuk huruf L diputar 90 derajat searah jarum jam (sudut kiri-bawah L berpindah ke kiri-atas). Aturan yang sama dipakai pada gambar ketiga, yaitu segitiga siku-siku yang sudut sikunya di kiri-bawah dan titiknya dekat sudut siku. Setelah diputar 90 derajat searah jarum jam, sudut siku berada di kiri-atas, sisi panjang tegak di kiri, dan titik tetap dekat sudut siku. Itu opsi C.\nPengecoh: A diputar 90 derajat berlawanan arah jarum jam (arah terbalik); B diputar 180 derajat (sudut keliru); D tidak diputar sama sekali; E adalah pencerminan dari jawaban benar (sudut siku di kanan-atas dengan sisi tegak panjang di kanan), jadi bukan rotasi.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tiu-032",
+    "component": "tiu",
+    "topic": "figural-analogi",
+    "stem": "Gambar pertama berhubungan dengan gambar kedua dengan dua aturan sekaligus. Tentukan gambar yang tepat untuk menggantikan tanda tanya.",
+    "stemSvg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 460 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-18,-28 24,-14 -10,0 -10,28 -18,28\" fill=\"none\"/></g><rect x=\"126\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(166 50) scale(-1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-18,-28 24,-14 -10,0 -10,28 -18,28\" fill=\"currentColor\"/></g><rect x=\"254\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(294 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"none\"/></g><rect x=\"370\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(410 50)\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"><path d=\"M-13,-14 A13,13 0 1 1 6,-2 Q0,3 0,12\"/></g><circle cx=\"410\" cy=\"72\" r=\"3.5\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"108\" cy=\"56\" r=\"3\" fill=\"currentColor\"/><circle cx=\"352\" cy=\"44\" r=\"3\" fill=\"currentColor\"/><circle cx=\"352\" cy=\"56\" r=\"3\" fill=\"currentColor\"/><line x1=\"222\" y1=\"44\" x2=\"242\" y2=\"44\" stroke=\"currentColor\" stroke-width=\"3\"/><line x1=\"222\" y1=\"56\" x2=\"242\" y2=\"56\" stroke=\"currentColor\" stroke-width=\"3\"/></svg>",
+    "options": [
+      {
+        "key": "A",
+        "text": "Bangun bertangga bersisi tinggi di kanan, terisi penuh",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"currentColor\"/></g></svg>"
+      },
+      {
+        "key": "B",
+        "text": "Bangun bertangga bersisi tinggi di kiri, kosong",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(-1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"none\"/></g></svg>"
+      },
+      {
+        "key": "C",
+        "text": "Bangun bertangga terbalik atas-bawah (sisi datar lebar di atas, tinggi di kanan), terisi penuh",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(-1 1) rotate(180)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"currentColor\"/></g></svg>"
+      },
+      {
+        "key": "D",
+        "text": "Bangun bertangga bersisi tinggi di kiri, terisi samar (abu-abu muda)",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(-1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"currentColor\" fill-opacity=\"0.3\"/></g></svg>"
+      },
+      {
+        "key": "E",
+        "text": "Bangun bertangga bersisi tinggi di kiri, terisi penuh",
+        "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 100 100\" role=\"img\"><rect x=\"10\" y=\"10\" width=\"80\" height=\"80\" rx=\"4\" fill=\"none\" stroke=\"currentColor\" stroke-opacity=\"0.45\" stroke-width=\"1.5\"/><g transform=\"translate(50 50) scale(-1 1) rotate(0)\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linejoin=\"round\"><polygon points=\"-24,26 -24,8 -6,8 -6,-10 12,-10 12,-26 26,-26 26,26\" fill=\"currentColor\"/></g></svg>"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Dua aturan dari gambar pertama ke kedua: (1) bentuk dicerminkan kiri-kanan (tiang bendera pindah dari kiri ke kanan, ujung bendera tetap di atas, jadi bukan rotasi 180 derajat); (2) isi berubah dari kosong menjadi terisi penuh. Terapkan keduanya pada bangun bertangga: sisi tingginya pindah dari kanan ke kiri dan isinya penuh. Itu opsi E.\nPengecoh: A hanya mengubah isi tetapi tidak mencerminkan; B hanya mencerminkan tetapi isi tetap kosong; C dicerminkan atas-bawah (alas datar di atas), bukan kiri-kanan; D dicerminkan benar tetapi isinya hanya samar, bukan penuh.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

@@ -1,0 +1,344 @@
+[
+  {
+    "id": "tkp-001",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Anda petugas layanan informasi di sebuah kantor perwakilan instansi pemeriksa keuangan. Seorang warga datang menanyakan cara memperoleh laporan hasil pemeriksaan yang telah dipublikasikan. Saat itu menjelang jam istirahat dan pekerjaan Anda belum selesai.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta warga kembali setelah jam istirahat agar bisa dilayani dengan tenang, sambil memberikan nomor kontak kantor.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Menyatakan bahwa laporan itu tidak boleh diberikan kepada umum.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menjeda pekerjaan, menjelaskan laporan yang dipublikasikan, dan membantu warga menemukannya di laman resmi.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyuruh warga bertanya kepada rekan lain yang tampak lebih senggang, tanpa memastikan terlebih dulu bahwa rekan itu dapat membantu.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menjelaskan singkat bahwa laporan tersedia di laman resmi dan menyarankan warga menelusurinya sendiri.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (C): Anda mengutamakan kebutuhan warga dalam batas tugas, menjeda pekerjaan sebentar, dan membantu sampai informasi ditemukan. Ini mencerminkan nilai Berorientasi Pelayanan. Bobot 4 (E): informasi yang diberikan benar dan warga mendapat arah yang jelas, tetapi bantuan berhenti pada saran sehingga warga yang kurang paham teknologi bisa tetap kesulitan. Bobot 3 (A): sikapnya sopan dan ada tindak lanjut berupa nomor kontak, tetapi kebutuhan warga ditunda padahal dapat dipenuhi saat itu juga. Bobot 2 (D): warga dioper tanpa kepastian, sehingga tanggung jawab layanan tidak dipegang. Bobot 1 (B): informasi yang disampaikan keliru karena laporan yang sudah dipublikasikan memang terbuka, dan larangan itu mengada-ada, semata-mata untuk menghindari kerja. Ini bertentangan dengan Akuntabel dan Berorientasi Pelayanan.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-002",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Melalui kanal pengaduan daring, seorang warga mengeluh bahwa surat permohonannya kepada instansi Anda belum dibalas selama sebulan. Anda menerima keluhan itu, tetapi urusan surat menyurat bukan bagian dari tugas Anda.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat keluhan, meneruskannya ke unit yang menangani surat, lalu memberi tahu warga perkiraan waktu tanggapan.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Menjanjikan kepada warga bahwa surat akan dibalas besok, meski status surat belum Anda ketahui.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Meneruskan keluhan kepada unit yang menangani surat, lalu menunggu unit itu menghubungi warga sendiri.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Menghapus keluhan itu dari kanal karena bukan wewenang Anda, dengan dalih agar kanal tidak penuh oleh aduan di luar tugas unit Anda.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Memberi warga nomor telepon unit yang menangani surat dan menyarankan menghubungi unit itu langsung.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (A): keluhan dicatat, diteruskan ke pihak berwenang, dan warga diberi kabar, sehingga pelayanan tuntas tanpa melampaui wewenang. Ini sesuai Berorientasi Pelayanan dan Akuntabel. Bobot 4 (C): keluhan sampai ke unit yang tepat, tetapi warga tidak diberi kepastian bahwa keluhannya sedang diproses. Bobot 3 (E): warga mendapat jalan keluar yang benar, tetapi beban menindaklanjuti dipindahkan ke warga dan keluhan tidak tercatat. Bobot 2 (B): sikap ingin menenangkan warga baik, tetapi janji tanpa dasar bisa tidak terpenuhi dan merusak kepercayaan, serta melampaui wewenang Anda. Bobot 1 (D): dalih menjaga kanal tetap utuh tidak membenarkan tindakan itu, sebab menghapus keluhan berarti mengabaikan masyarakat dan menghilangkan jejak, yang bertentangan dengan Akuntabel dan Berorientasi Pelayanan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-003",
+    "component": "tkp",
+    "topic": "pelayanan-publik",
+    "stem": "Seorang lansia datang ke meja layanan konsultasi dan kesulitan mengisi formulir pendaftaran secara daring. Di belakangnya telah mengantre beberapa pengunjung lain yang tampak mulai gelisah.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta lansia itu datang lagi pada kunjungan berikutnya bersama anggota keluarga yang mahir teknologi dan dapat membantu mengisi formulir.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Mendampingi lansia itu sampai formulir selesai dan membiarkan antrean menunggu tanpa pengaturan apa pun.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Meminta lansia itu menepi agar pengunjung lain dilayani lebih dulu, tanpa menawarkan bantuan lain.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Memberikan formulir kertas, mengarahkan lansia mengisinya di meja samping, dan menyuruhnya kembali jika sudah selesai.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Mendampingi lansia mengisi formulir sambil meminta rekan mengatur antrean pengunjung.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): kebutuhan lansia terpenuhi dan pengunjung lain tetap diperhatikan lewat bantuan rekan, sehingga pelayanan adil dan kolaboratif. Bobot 4 (B): lansia terbantu penuh, tetapi pengunjung lain terabaikan sehingga pelayanan tidak merata. Bobot 3 (D): ada solusi alternatif yang praktis, tetapi lansia tetap harus berusaha sendiri tanpa pendampingan padahal ia jelas kesulitan. Bobot 2 (A): alasannya tampak masuk akal dan sopan, tetapi kebutuhan hari itu tidak dipenuhi dan lansia dibebani datang kembali. Bobot 1 (C): kebutuhan lansia dikesampingkan tanpa solusi sama sekali, yang bertentangan dengan Berorientasi Pelayanan.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-004",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda menyusun bahan analisis yang memerlukan data dari unit lain. Dua permintaan melalui surel belum dibalas oleh staf unit tersebut, sedangkan tenggat bahan analisis tinggal tiga hari.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Melaporkan kendala itu kepada atasan dan meminta atasan menegur unit tersebut karena dua surel Anda tidak dibalas tanpa alasan.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Menghubungi staf itu lewat telepon, menanyakan kendalanya, dan menyepakati waktu penyerahan data.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Mencari data serupa dari sumber lain tanpa memberi tahu unit tersebut, lalu melanjutkan analisis.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan yang akrab dengan unit tersebut membantu menghubungkan, dan tetap memantau sampai data diterima.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Menghentikan penyusunan bahan sampai data tiba tanpa memberi tahu siapa pun.",
+        "weight": 1
+      }
+    ],
+    "explanation": "Bobot 5 (B): pendekatan langsung lewat telepon menanyakan hambatan mitra dan menghasilkan kesepakatan waktu yang jelas. Ini inti jejaring kerja dan Kolaboratif. Bobot 4 (D): memanfaatkan relasi rekan efektif dan Anda tetap bertanggung jawab memantau, tetapi tidak membangun komunikasi langsung dengan pihak yang bersangkutan. Bobot 3 (A): eskalasi ke atasan sah, tetapi dilakukan terlalu dini dan bernada menyalahkan sebelum Anda mencoba pendekatan langsung dan berpotensi merenggangkan hubungan antarunit. Bobot 2 (C): ada inisiatif menjaga tenggat, tetapi menutup komunikasi dengan unit pemilik data bisa menghasilkan analisis yang tidak selaras dan merusak koordinasi. Bobot 1 (E): pasif dan tidak transparan, sehingga tenggat terancam tanpa ada yang tahu.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-005",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda baru mengikuti sosialisasi dan mengetahui tata cara baru penyusunan dokumen yang akan mempermudah pekerjaan. Beberapa tim lain mengerjakan dokumen serupa, tetapi belum ada yang mengetahuinya.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menunggu sampai ada rekan dari tim lain yang bertanya, baru kemudian menjelaskannya.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikannya kepada atasan agar diteruskan kepada tim lain melalui jalur yang berlaku.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Menyimpannya untuk tim sendiri agar kinerja tim Anda tampak lebih baik, karena tim lain juga tidak pernah membagikan informasi kepada Anda.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Menyusun ringkasan tata cara baru dan membagikannya melalui kanal resmi ke tim terkait.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Membagikannya hanya kepada rekan dekat di tim lain yang pernah membantu Anda sebelumnya.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (D): berbagi informasi secara proaktif, tertata, dan menjangkau semua pihak yang membutuhkan, sehingga mendukung kolaborasi dan manfaat meluas. Bobot 4 (B): berbagi lewat jalur formal itu tepat, tetapi bergantung pada atasan sehingga lebih lambat dan kurang proaktif. Bobot 3 (E): informasi dibagikan, tetapi terbatas pada lingkaran pribadi sehingga tidak adil bagi tim lain. Bobot 2 (A): bersikap pasif, padahal manfaat informasi ini baru dirasakan bila pihak lain tahu lebih dulu. Bobot 1 (C): menahan informasi demi keunggulan sempit, meski dibalas sikap tertutup tim lain, bertentangan dengan Kolaboratif dan Harmonis.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-006",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Dalam tim gabungan dengan perwakilan instansi lain, seorang anggota hampir selalu menyanggah usulan Anda saat rapat sehingga pembahasan sering tersendat. Pekerjaan tim harus selesai bulan depan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengajak anggota tersebut berbicara terpisah untuk memahami keberatannya, lalu mencari titik temu.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Membicarakan sikap anggota tersebut kepada rekan-rekan lain agar mereka mendukung usulan Anda.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menjawab setiap sanggahan di rapat dengan data pendukung agar usulan Anda tetap diterima.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Berhenti mengemukakan usulan di rapat karena tidak ingin memperkeruh suasana, lalu menyerahkan keputusan kepada anggota lain.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Meminta ketua tim memfasilitasi pembahasan perbedaan tersebut pada rapat berikutnya.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (A): dialog langsung dan empatik mengurai akar perbedaan dan membangun hubungan kerja, sesuai Harmonis dan Kolaboratif. Bobot 4 (E): melibatkan fasilitator menjaga suasana tetap objektif, tetapi Anda belum mencoba memahami keberatannya lebih dulu. Bobot 3 (C): argumen berbasis data itu profesional, tetapi pendekatannya berfokus memenangkan usulan dan tidak menyentuh akar ketegangan. Bobot 2 (D): alasan menjaga suasana tampak baik, tetapi menghindari konflik dengan menarik diri mengurangi kontribusi Anda dan tidak menyelesaikan masalah. Bobot 1 (B): membicarakan di belakang dan menggalang dukungan memperburuk hubungan dan merusak keharmonisan tim.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-007",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Tiga jam sebelum tenggat pengiriman laporan rekapitulasi, Anda menemukan bahwa angka pada satu tabel tidak cocok dengan dokumen sumber. Memperbaikinya memerlukan sekitar dua jam.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memberi tahu atasan tentang ketidakcocokan itu, meminta tambahan waktu, lalu memperbaiki tabel dengan teliti sebelum laporan dikirim.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Mengirim laporan tanpa perubahan karena selisihnya kecil dan ketepatan waktu dianggap lebih penting.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Menelusuri dokumen sumber, memperbaiki tabel, memberi tahu atasan, dan mengirim laporan tepat waktu.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyesuaikan angka pada tabel agar totalnya cocok tanpa memeriksa dokumen sumber terlebih dulu.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Mengirim laporan tepat waktu dengan catatan bahwa tabel masih diverifikasi, lalu memperbaikinya.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (C): kualitas data dijaga, tenggat dipenuhi, dan atasan mendapat informasi yang transparan, sehingga Kompeten dan Akuntabel terpenuhi. Bobot 4 (A): jujur dan teliti, tetapi tenggat belum tentu terpenuhi padahal waktu masih cukup untuk memperbaiki. Bobot 3 (E): ada keterbukaan dan ketepatan waktu, tetapi laporan yang dikirim sudah diketahui memuat kesalahan. Bobot 2 (B): sengaja mengirim data yang diketahui tidak akurat, dengan alasan keliru bahwa selisih kecil dapat diabaikan. Bobot 1 (D): memanipulasi angka tanpa verifikasi merupakan pemalsuan data dan paling merusak integritas laporan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-008",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Atasan menugaskan Anda menyusun analisis dengan perangkat statistik yang belum Anda kuasai. Tenggat tugas itu dua minggu dan hasilnya akan dipakai dalam pembahasan internal.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta atasan mengalihkan tugas kepada rekan yang lebih ahli dan menawarkan diri membantu bagian lain yang Anda kuasai.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Mengiyakan penugasan, lalu membiarkannya sampai mendekati tenggat dan meminta rekan menyelesaikannya.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menerima tugas, belajar mandiri dari sumber daring, dan melaporkan hasil kepada atasan pada akhir tenggat.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Menerima tugas tetapi memakai metode lama yang dikuasai tanpa mengonfirmasi kecocokannya kepada atasan.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menerima tugas, belajar lewat panduan internal, berkonsultasi dengan rekan berpengalaman, dan melapor progres berkala.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): menunjukkan kemauan meningkatkan kompetensi lewat sumber yang andal, berkonsultasi, dan melapor berkala, sesuai Kompeten, Adaptif, dan Akuntabel. Bobot 4 (C): inisiatif belajar baik, tetapi tidak ada komunikasi progres sehingga risiko kegagalan baru diketahui di akhir. Bobot 3 (A): jujur tentang keterbatasan dan menawarkan kontribusi lain, tetapi menghindari kesempatan mengembangkan diri. Bobot 2 (D): tugas dikerjakan, tetapi metode yang dipilih sepihak bisa tidak memenuhi kebutuhan atasan. Bobot 1 (B): tidak bertanggung jawab dan tidak transparan, serta mengalihkan beban kepada rekan di saat terakhir.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-009",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Seorang teman lama yang bekerja di sebuah entitas bertanya santai kepada Anda tentang temuan sementara tim pemeriksa. Temuan itu belum dilaporkan secara resmi, dan Anda mengetahuinya karena tugas Anda.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyebutkan angka dan rinciannya agar temannya sempat berjaga-jaga sebelum laporan resmi keluar.",
+        "weight": 1
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan sopan bahwa informasi itu rahasia jabatan dan belum dapat dibagikan, lalu menunjuk kanal resmi.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyampaikan garis besar temuannya saja karena Anda yakin temannya dapat dipercaya.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Mengalihkan pembicaraan dengan halus, tidak menjawab, dan melapor kepada atasan bila temannya terus mendesak.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Menjawab hanya bahwa pemeriksaan masih berjalan tanpa menyebut rincian, karena menurut Anda hal itu sudah umum diketahui, lalu mengakhiri percakapan.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (B): menjaga kerahasiaan secara tegas namun santun, menjelaskan alasannya, dan memberi jalan resmi, sesuai Akuntabel dan Kompeten. Bobot 4 (D): rahasia terjaga dan ada langkah pelaporan bila ada tekanan, tetapi mengalihkan topik tidak menjelaskan batas profesional sehingga permintaan serupa bisa berulang. Bobot 3 (E): rincian tidak dibocorkan, tetapi status pemeriksaan tetap disampaikan dengan anggapan keliru bahwa hal itu sudah umum diketahui. Bobot 2 (C): membocorkan garis besar tetap melanggar kerahasiaan, dan rasa percaya pada teman bukan dasar yang sah. Bobot 1 (A): membocorkan rincian bahkan agar pihak diperiksa dapat berjaga-jaga, yang merusak independensi dan integritas pemeriksaan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

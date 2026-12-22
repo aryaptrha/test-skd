@@ -1,0 +1,164 @@
+[
+  {
+    "id": "tkp-037",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Seminggu lalu Anda mengirim nota dinas berisi perhitungan alokasi anggaran kegiatan kepada unit lain. Hari ini, saat menyiapkan dokumen berikutnya, Anda menyadari ada satu rumus yang keliru sehingga angka pada nota itu lebih besar dari seharusnya. Belum ada yang mempermasalahkannya.",
+    "options": [
+      { "key": "A", "text": "Melapor kepada atasan, mengirim nota koreksi ke unit penerima, dan memeriksa dokumen lain yang memakai rumus itu.", "weight": 5 },
+      { "key": "B", "text": "Melapor kepada atasan dan menunggu arahan sebelum menyiapkan koreksi apa pun.", "weight": 3 },
+      { "key": "C", "text": "Membiarkannya karena belum ada yang menyadari, selisihnya kecil dibanding total anggaran, dan kegiatan sudah berjalan sehingga koreksi dianggap hanya menambah kerepotan.", "weight": 1 },
+      { "key": "D", "text": "Melapor kepada atasan dan mengoreksi nota itu saja, tanpa memeriksa dokumen lain yang memakai rumus serupa.", "weight": 4 },
+      { "key": "E", "text": "Memakai angka yang benar pada dokumen berikutnya tanpa menyinggung kesalahan nota sebelumnya.", "weight": 2 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) kesalahan diakui kepada atasan, (b) koreksi sampai kepada pihak yang terdampak, (c) akar masalah ditelusuri sampai tuntas. Bobot 5 (A): memenuhi ketiganya, yaitu melapor, mengoreksi nota yang sudah terkirim, dan memeriksa dokumen lain yang berpotensi salah. Bobot 4 (D): melapor dan mengoreksi nota yang bermasalah, tetapi tidak menelusuri kemungkinan kesalahan yang sama di dokumen lain, sehingga kriteria (c) belum terpenuhi. Bobot 3 (B): melapor sudah jujur dan tepat jalur, tetapi Anda tidak menyiapkan koreksi sendiri sehingga kriteria (b) dan (c) bergantung pada orang lain. Bobot 2 (E): kesalahan hanya diperbaiki ke depan sementara unit penerima tetap memegang angka yang keliru dan atasan tidak tahu, sehingga kriteria (a) dan (b) tidak terpenuhi. Bobot 1 (C): kesalahan yang diketahui sengaja dibiarkan dengan harapan tidak ketahuan, yang bertentangan dengan akuntabilitas dan tanggung jawab atas hasil kerja.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-038",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Sore hari, atasan Anda berkata singkat sambil bergegas ke rapat, \"Tolong buatkan rekap yang lengkap untuk pembahasan besok pagi.\" Beliau tidak menyebut rekap apa, periode mana, maupun bentuk dokumennya. Anda mengelola beberapa jenis data yang bisa saja dimaksud.",
+    "options": [
+      { "key": "A", "text": "Menunda pekerjaan sampai atasan sendiri datang menjelaskan maksudnya.", "weight": 1 },
+      { "key": "B", "text": "Menanyakan kepada atasan seusai rapat jenis data, periode, dan bentuk dokumennya, lalu mengonfirmasinya secara tertulis.", "weight": 5 },
+      { "key": "C", "text": "Bertanya kepada rekan senior tentang rekap yang biasa dibahas pada rapat semacam itu, lalu mengikuti kebiasaan tersebut tanpa mengonfirmasi kepada atasan karena tidak ingin mengganggu.", "weight": 3 },
+      { "key": "D", "text": "Mengerjakan rekap sesuai tafsiran sendiri dan menyerahkannya apa adanya saat rapat dimulai.", "weight": 2 },
+      { "key": "E", "text": "Menyusun draf berdasarkan perkiraan terbaik malam itu dan mengirimkannya kepada atasan sebelum rapat agar dikoreksi.", "weight": 4 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) maksud tugas dikonfirmasi langsung kepada pemberi tugas, (b) waktu kerja terpakai efisien, (c) komunikasi tertulis dan tepat jalur. Bobot 5 (B): memenuhi semuanya, yaitu bertanya kepada pemberi tugas, merinci unsur yang belum jelas, dan menguatkannya secara tertulis sebelum bekerja. Bobot 4 (E): draf dikirim lebih dulu agar atasan dapat mengoreksi sehingga ada komunikasi dengan pemberi tugas dan waktu terpakai, tetapi klarifikasi dilakukan sesudah pekerjaan dimulai sehingga ada risiko kerja ulang. Bobot 3 (C):bertanya kepada rekan senior memang masuk akal, tetapi sumbernya bukan pemberi tugas sehingga kriteria (a) dan (c) tidak terpenuhi dan tafsir bisa meleset. Bobot 2 (D): tafsir sepihak tanpa bertanya dan tanpa kesempatan koreksi sehingga hasil kerja bisa tidak terpakai pada rapat. Bobot 1 (A): menunda sambil menunggu atasan membuang waktu dan memindahkan seluruh beban klarifikasi kepada atasan, sehingga tugas terancam tidak selesai.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-039",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Pagi ini dua atasan dari bagian berbeda masing-masing meminta Anda menyelesaikan tugas yang berbeda, dan keduanya diminta rampung sebelum pukul 16.00 hari ini. Anda memperkirakan hanya bisa menyelesaikan satu tugas dengan baik dalam waktu itu.",
+    "options": [
+      { "key": "A", "text": "Memilih sendiri tugas yang dinilai lebih penting, mengerjakannya lebih dulu, lalu memberi tahu atasan lain bahwa tugasnya akan terlambat.", "weight": 4 },
+      { "key": "B", "text": "Mengerjakan tugas yang diminta lebih dulu secara berurutan karena dianggap paling adil, lalu menyelesaikan tugas lainnya sesudahnya tanpa mengatakan apa pun kepada atasan yang menunggu.", "weight": 2 },
+      { "key": "C", "text": "Melapor kepada atasan langsung, meminta penetapan prioritas, lalu mengerjakannya dan memberi kabar kepada kedua pemberi tugas.", "weight": 5 },
+      { "key": "D", "text": "Menyerahkan salah satu tugas kepada rekan tanpa izin dan tanpa memberi tahu siapa pun.", "weight": 1 },
+      { "key": "E", "text": "Mengerjakan keduanya sekaligus sampai larut malam tanpa melapor, dengan risiko hasilnya kurang teliti.", "weight": 3 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) prioritas ditetapkan lewat jalur yang berwenang, (b) pemberi tugas yang terdampak diberi kabar, (c) mutu hasil dijaga. Bobot 5 (C): prioritas ditentukan oleh atasan langsung, kedua pemberi tugas diberi kabar, dan mutu satu tugas terjaga. Bobot 4 (A): pemberi tugas yang terlambat diberi kabar dan mutu terjaga, tetapi prioritas ditetapkan sepihak tanpa melibatkan atasan, sehingga hanya kriteria (a) yang kurang. Bobot 3 (E): kedua tugas tetap diupayakan, tetapi tidak ada pelaporan dan Anda sendiri sudah memperkirakan mutunya menurun, sehingga kriteria (a) dan (c) terabaikan. Bobot 2 (B): urutan pengerjaan hanya berdasar siapa yang meminta lebih dulu, bukan kepentingan, dan atasan lain tidak diberi kabar. Bobot 1 (D): tanggung jawab dilimpahkan diam-diam tanpa izin sehingga tidak akuntabel dan merugikan rekan serta pemberi tugas.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-040",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Anda menjadi anggota panitia penilai penawaran pengadaan perangkat kantor. Saat membuka berkas, Anda mendapati bahwa salah satu peserta adalah perusahaan milik kakak ipar Anda. Penilaian dijadwalkan dimulai lusa.",
+    "options": [
+      { "key": "A", "text": "Meminta diganti dari tim penilai tanpa menjelaskan alasannya kepada ketua panitia.", "weight": 4 },
+      { "key": "B", "text": "Menyampaikan hubungan keluarga itu secara lisan kepada ketua panitia, tetapi tetap menilai dengan berusaha seobjektif mungkin.", "weight": 3 },
+      { "key": "C", "text": "Tetap menilai dan tidak menyebutnya kepada siapa pun karena yakin penilaian Anda tidak akan memihak dan tidak ingin menimbulkan prasangka di antara anggota panitia.", "weight": 2 },
+      { "key": "D", "text": "Melaporkan hubungan itu secara tertulis kepada ketua panitia dan atasan, lalu menarik diri dari penilaian perusahaan tersebut.", "weight": 5 },
+      { "key": "E", "text": "Menyarankan kakak ipar agar menyesuaikan penawarannya dengan kriteria penilaian supaya peluangnya lebih besar.", "weight": 1 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) benturan kepentingan benar-benar dihindari, bukan sekadar diklaim terkendali, (b) hubungan itu diungkapkan secara terbuka dan tepat jalur. Bobot 5 (D): memenuhi keduanya, yaitu diungkapkan tertulis kepada pihak berwenang dan Anda menarik diri dari penilaian yang terkait. Bobot 4 (A): benturan terhindar karena Anda tidak ikut menilai, tetapi tidak ada pengungkapan sehingga panitia tidak mengetahui alasannya dan kriteria (b) tidak terpenuhi. Bobot 3 (B): ada pengungkapan, tetapi benturan tetap berlangsung karena Anda masih menilai, dan objektivitas hanya bergantung pada niat pribadi, sehingga hanya kriteria (b) yang terpenuhi, itu pun hanya lisan. Bobot 2 (C): benturan berlanjut dan disembunyikan, serta keyakinan pribadi tidak dapat diperiksa oleh pihak lain. Bobot 1 (E): membocorkan kriteria penilaian kepada peserta merupakan penyalahgunaan jabatan dan merusak keadilan pengadaan.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-041",
+    "component": "tkp",
+    "topic": "profesionalisme",
+    "stem": "Atasan meminta Anda menyimpulkan hasil analisis survei kepuasan dengan menghapus sejumlah jawaban yang nilainya jauh dari rata-rata, tanpa alasan yang tercatat. Menurut Anda, penghapusan itu membuat kesimpulan kurang mewakili keadaan sebenarnya. Laporan akan dipakai dalam pembahasan internal.",
+    "options": [
+      { "key": "A", "text": "Mengutarakan keberatan Anda di depan seluruh peserta rapat agar semua orang menilai langsung, karena menurut Anda keterbukaan di forum adalah cara paling jujur untuk menjaga mutu laporan.", "weight": 2 },
+      { "key": "B", "text": "Menemui atasan secara pribadi, memaparkan data dampak penghapusan itu, lalu mengikuti keputusannya.", "weight": 4 },
+      { "key": "C", "text": "Mengiyakan di depan atasan, lalu diam-diam menyusun kesimpulan dengan semua jawaban.", "weight": 1 },
+      { "key": "D", "text": "Mengikuti arahan tanpa membicarakannya dengan atasan, tetapi mencantumkan catatan tentang jawaban yang dikeluarkan pada lampiran laporan.", "weight": 3 },
+      { "key": "E", "text": "Menemui atasan secara pribadi, memaparkan data dan usulan penyajian alternatif, lalu mengikuti keputusannya dan mencatat metode pada lampiran.", "weight": 5 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) keberatan disampaikan kepada pemberi tugas melalui jalur yang tepat, (b) disertai data dan solusi alternatif, (c) hasil akhir tetap transparan bagi pembaca laporan. Bobot 5 (E): memenuhi ketiganya dan tetap menghormati kewenangan atasan. Bobot 4 (B): keberatan berbasis data disampaikan secara pribadi, tetapi tanpa alternatif dan tanpa catatan transparansi sehingga kriteria (b) dan (c) kurang. Bobot 3 (D): pembaca laporan tetap mendapat informasi lewat lampiran, tetapi atasan tidak pernah diberi kesempatan mempertimbangkan keberatan Anda, sehingga kriteria (a) tidak terpenuhi. Bobot 2 (A): isu substansial memang diangkat, tetapi di forum terbuka yang mempermalukan atasan dan melewati jalur yang tepat. Bobot 1 (C): tidak jujur kepada atasan dan menyimpang dari instruksi secara diam-diam sehingga mengikis kepercayaan dan akuntabilitas, meskipun niatnya menjaga mutu.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-042",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Pagi hari Anda menemukan selebaran tertempel di papan pengumuman lantai kantor. Isinya mengajak pegawai menolak Pancasila sebagai dasar negara dan membenarkan kekerasan terhadap pihak yang berbeda pandangan. Tidak ada nama pembuatnya.",
+    "options": [
+      { "key": "A", "text": "Mencopot selebaran itu dan membuangnya tanpa memberi tahu siapa pun.", "weight": 3 },
+      { "key": "B", "text": "Memotret selebaran tanpa menyebarkan fotonya, lalu melapor kepada atasan atau unit kepegawaian dan keamanan.", "weight": 5 },
+      { "key": "C", "text": "Memotret selebaran itu dan mengunggahnya di media sosial untuk mencari tahu siapa pelakunya.", "weight": 2 },
+      { "key": "D", "text": "Menyimpan selebaran itu dan membagikannya kepada rekan yang dirasa sepaham agar mereka ikut membaca dan memikirkan isinya.", "weight": 1 },
+      { "key": "E", "text": "Menyampaikan lisan kepada petugas keamanan gedung bahwa ada selebaran mencurigakan, tanpa melapor kepada atasan.", "weight": 4 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) hal itu dilaporkan kepada pihak berwenang, (b) bukti terjaga untuk tindak lanjut, (c) konten tidak ikut disebarkan. Bobot 5 (B): ketiganya terpenuhi, yaitu bukti terdokumentasi, dilaporkan lewat jalur resmi, dan tidak disebarluaskan. Bobot 4 (E): ada pelaporan kepada petugas yang berwenang atas keamanan gedung, tetapi lisan, tanpa bukti, dan tidak sampai kepada atasan, sehingga kriteria (b) dan jalur pelaporan kurang. Bobot 3 (A): konten tidak tersebar lebih jauh, tetapi tidak ada pelaporan dan bukti hilang sehingga pelaku dan kemungkinan penyebaran lanjutan tidak bisa ditindaklanjuti. Bobot 2 (C): ada niat menemukan pelaku, tetapi mengunggah konten ajakan kekerasan di media sosial memperluas paparan dan melangkahi prosedur. Bobot 1 (D): menyimpan dan membagikan konten kepada orang lain berarti ikut menyebarkan ajakan yang bertentangan dengan Pancasila.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-043",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Seorang rekan yang cukup akrab mengajak Anda bergabung dengan kelompok diskusi tertutup di luar jam kerja. Ia mengatakan kelompok itu menganggap Pancasila perlu diganti dan memandang kekerasan terhadap pihak yang berbeda pandangan sebagai hal yang wajar.",
+    "options": [
+      { "key": "A", "text": "Menolak dengan santun sambil menyampaikan bahwa Anda berpegang pada Pancasila, tetapi tidak membicarakannya dengan siapa pun lagi.", "weight": 4 },
+      { "key": "B", "text": "Menghadiri satu pertemuan untuk mengetahui isinya, lalu memutuskan sendiri apakah akan bergabung.", "weight": 2 },
+      { "key": "C", "text": "Menolak dengan santun disertai alasan Anda, lalu melaporkan ajakan itu kepada atasan atau unit kepegawaian.", "weight": 5 },
+      { "key": "D", "text": "Menerima ajakan itu karena penasaran, lalu membantu mengajak rekan lain bergabung agar diskusi semakin ramai.", "weight": 1 },
+      { "key": "E", "text": "Menolak dengan alasan sedang sibuk tanpa menyebut keberatan yang sebenarnya, lalu menjauhi rekan itu agar tidak ada percakapan canggung di kemudian hari.", "weight": 3 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) sikap menolak disampaikan jelas dan jujur, (b) ajakan yang memuat pembenaran kekerasan dilaporkan kepada pihak berwenang, (c) tidak menghadirkan diri pada paparan paham itu. Bobot 5 (C): ketiganya terpenuhi, menolak dengan alasan jelas dan melapor demi pembinaan. Bobot 4 (A): sikap penolakan jelas dan jujur, tetapi ajakan yang memuat pembenaran kekerasan tidak dilaporkan sehingga kriteria (b) kurang. Bobot 3 (E): tidak ikut bergabung, tetapi penolakan tidak jelas, tidak dilaporkan, dan hubungan hanya dijauhi sehingga rekan tidak mendapat koreksi. Bobot 2 (B): menghadiri pertemuan membuka diri pada paparan paham itu dan menyerahkan keputusan kepada penilaian pribadi tanpa pelaporan. Bobot 1 (D): bergabung dan merekrut orang lain berarti mendukung dan menyebarkan paham yang bertentangan dengan Pancasila.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-044",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Di grup pesan warga di lingkungan tempat tinggal Anda, beredar pesan yang menuduh warga pendatang dari suatu daerah akan menyerang kampung malam ini dan mengajak warga \"bersiap\". Tidak ada bukti, dan sejumlah warga mulai membalas dengan nada marah. Anda anggota grup itu.",
+    "options": [
+      { "key": "A", "text": "Melaporkan pesan itu kepada ketua RT dan aparat setempat, tanpa mengatakan apa pun di grup.", "weight": 4 },
+      { "key": "B", "text": "Meneruskan pesan itu ke grup lain dengan tambahan \"mohon waspada\" karena lebih baik berjaga-jaga daripada menyesal, agar lebih banyak warga siap.", "weight": 1 },
+      { "key": "C", "text": "Keluar dari grup agar tidak terseret keributan.", "weight": 3 },
+      { "key": "D", "text": "Menyampaikan di grup bahwa kabar itu belum terbukti dan mengajak tidak menyebarkannya, lalu melapor kepada ketua RT dan aparat.", "weight": 5 },
+      { "key": "E", "text": "Membalas dengan kalimat keras yang menghujat pengirim pesan di depan seluruh anggota grup.", "weight": 2 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) kabar provokatif dilaporkan kepada pihak berwenang, (b) warga lain yang terpapar diberi informasi yang menenangkan dan tidak ikut menyebarkan, (c) cara menanggapi tidak memperkeruh suasana. Bobot 5 (D): ketiganya terpenuhi. Bobot 4 (A): pelaporan tepat jalur, tetapi warga di grup tetap termakan kabar tanpa koreksi sehingga ketegangan bisa berlanjut sebelum aparat bertindak, jadi hanya kriteria (b) yang kurang. Bobot 3 (C): tidak ikut menyebarkan, tetapi menghindar sehingga tidak ada pelaporan atau koreksi sama sekali. Bobot 2 (E): niatnya menolak pesan provokatif, tetapi menghujat di depan umum memperkeruh suasana dan tidak mengoreksi isi kabar. Bobot 1 (B): meneruskan kabar tanpa bukti yang mengajak bersiap menyerang kelompok tertentu memperluas penyebaran ujaran kebencian dan menyulut kekerasan.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-045",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Dalam percakapan santai di ruang kerja, seorang rekan beberapa kali melontarkan candaan yang merendahkan asal daerah dan keyakinan salah satu rekan lain. Rekan yang dijadikan sasaran terlihat diam dan tidak nyaman, sementara sebagian orang ikut tertawa.",
+    "options": [
+      { "key": "A", "text": "Menegur rekan itu di luar forum dengan santun bahwa candaannya melukai, dan melapor kepada atasan bila terus berulang.", "weight": 5 },
+      { "key": "B", "text": "Ikut tertawa sedikit agar suasana tidak menjadi canggung dan rekan pelaku tidak merasa dipermalukan di depan orang banyak.", "weight": 2 },
+      { "key": "C", "text": "Menghampiri rekan yang menjadi sasaran, menanyakan keadaannya, dan menawarkan mendampingi bila ia ingin menyampaikan keberatan.", "weight": 4 },
+      { "key": "D", "text": "Membalas dengan candaan yang merendahkan asal daerah rekan pelaku agar ia merasakan akibatnya.", "weight": 1 },
+      { "key": "E", "text": "Tidak ikut tertawa dan berwajah serius agar rekan lain tahu Anda tidak setuju, tetapi tidak melakukan hal lain sesudahnya.", "weight": 3 }
+    ],
+    "explanation": "Kriteria pembeda yang dipakai: (a) perilaku intoleran ditegur dengan santun dan jelas, (b) pihak yang terdampak diperhatikan, (c) ada tindak lanjut bila perilaku berulang. Bobot 5 (A): perilaku langsung ditegur dengan cara yang membina dan ada jalur eskalasi, sehingga ketiganya terpenuhi. Bobot 4 (C): rekan yang terdampak diperhatikan dan didukung untuk bersuara, tetapi perilaku pelaku tidak ditegur sehingga kriteria (a) dan (c) belum terpenuhi. Bobot 3 (E): tidak mendukung perilaku itu secara tersirat, tetapi tidak ada tindakan apa pun terhadap pelaku maupun rekan yang terdampak. Bobot 2 (B): ikut tertawa menormalkan candaan yang merendahkan dan menambah beban perasaan rekan yang jadi sasaran. Bobot 1 (D): membalas dengan merendahkan kelompok lain adalah intoleransi yang sama dan memperburuk suasana kerja.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

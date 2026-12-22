@@ -1,0 +1,344 @@
+[
+  {
+    "id": "tkp-028",
+    "component": "tkp",
+    "topic": "jejaring-kerja",
+    "stem": "Anda baru ditunjuk sebagai narahubung antara unit Anda dan bagian perencanaan sebuah pemerintah daerah untuk pertukaran data tahunan. Anda belum pernah bertemu pihak daerah, dan format permintaan data unit Anda berbeda dari kebiasaan mereka.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengirim surat permintaan data resmi sesuai format unit Anda beserta tembusan kepada atasan, lalu menunggu balasan sampai batas waktu yang tertulis di dalam surat itu.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Berkenalan langsung dengan mitra, menanyakan format dan jadwal data mereka, lalu menyepakati satu kontak tetap.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Meminta mitra menyesuaikan diri dengan format Anda karena unit Andalah yang memerlukan data.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Meminta rekan yang punya kenalan di pemerintah daerah itu mengambilkan data, karena dianggap lebih cepat dan tidak merepotkan mitra yang belum Anda kenal.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menelepon mitra untuk memperkenalkan diri dan menyebutkan data yang dibutuhkan, tetap memakai format unit Anda.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (B): komunikasi langsung, memahami cara kerja mitra, menyesuaikan permintaan, dan menyepakati kontak tetap membangun hubungan yang berkelanjutan. Bobot 4 (E): komunikasi langsung dan jelas sudah terjalin, tetapi kebutuhan mitra belum diakomodasi dan tidak ada kesepakatan kontak. Bobot 3 (A): prosedur formal terpenuhi, tetapi tidak ada komunikasi langsung sehingga hubungan belum dibangun. Kriteria pembeda bobot 4 dan 3: ada tidaknya komunikasi langsung dan jelas dengan mitra (kriteria d). Bobot 2 (D): data dicari lewat orang lain sehingga Anda tidak membangun hubungan sendiri dan jalur menjadi tidak resmi. Bobot 1 (C): memaksakan kehendak kepada mitra bertentangan dengan Kolaboratif dan Harmonis.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-029",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda dan seorang rekan mengunjungi sebuah dusun untuk menyampaikan keperluan dinas. Tokoh adat setempat menyambut dengan rangkaian salam dan perkenalan yang cukup panjang sebelum membahas urusan inti, padahal jadwal kunjungan berikutnya hari itu cukup padat.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti rangkaian sambutan sampai selesai dengan hormat, lalu menyampaikan keperluan dinas sesudahnya.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Tetap hadir, tetapi meminta tuan rumah memperpendek sambutan karena jadwal Anda padat.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti sambutan dengan hormat untuk berkenalan, lalu menyampaikan keperluan dan mengabari pihak jadwal berikutnya.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Menyela sambutan dan meminta agar langsung membahas pokok urusan karena waktu terbatas.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan menghadiri sambutan dan menemani tuan rumah, sementara Anda menyiapkan berkas urusan inti dan bahan paparan di tempat terpisah agar pekerjaan lebih cepat selesai.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (C): adat dihormati, perkenalan dimanfaatkan membangun hubungan, tugas tetap tuntas, dan pihak jadwal berikutnya diberi kabar. Bobot 4 (A): tuan rumah dihormati penuh dan tugas selesai, tetapi pihak jadwal berikutnya tidak diberi tahu. Bobot 3 (E): pekerjaan terjaga, tetapi tuan rumah yang menyambut tidak dihormati langsung oleh Anda. Kriteria pembeda bobot 4 dan 3: memperhatikan kepentingan pihak terdampak, yaitu kehadiran langsung menghormati tuan rumah (kriteria b). Bobot 2 (B): hadir, tetapi meminta tata cara adat diubah demi jadwal sendiri. Bobot 1 (D): menyela sambutan adalah sikap tidak menghargai kebiasaan setempat.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-030",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda memimpin rombongan dinas lima orang yang menempuh perjalanan darat enam jam. Seorang rekan, yang keyakinannya berbeda dari Anda, memberi tahu bahwa ia perlu jeda singkat untuk beribadah di tengah perjalanan. Rombongan sudah ingin segera tiba.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Menyetujui jeda itu dan mencari tempat singgah terdekat saat itu juga, lalu menunggu dengan sabar.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan permintaan itu karena jadwal perjalanan sudah ditetapkan dan seluruh rombongan sudah menunggu sejak pagi untuk segera tiba di tujuan.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menyetujui jeda itu, tetapi menyampaikan kekesalan di depan rombongan karena perjalanan jadi lebih lama.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Menanyakan waktu dan tempat yang dibutuhkan, memasukkan jeda ibadah ke rencana perjalanan, lalu memberi tahu rombongan.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Meminta rekan itu beribadah setibanya di tujuan agar rombongan tidak terlambat.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (D): kebutuhan ibadah dihormati, jeda dimasukkan ke rencana sejak awal, dan seluruh rombongan diberi tahu sehingga perjalanan tetap tertib. Bobot 4 (A): kebutuhan dipenuhi dengan sikap menghormati, tetapi dilakukan serampangan tanpa merencanakannya dan tanpa memberi tahu rombongan. Bobot 3 (C): kebutuhan dipenuhi, tetapi keluhan di depan rombongan membuat rekan tidak nyaman. Kriteria pembeda bobot 4 dan 3: memperhatikan perasaan pihak terdampak saat memenuhi permintaan (kriteria b). Bobot 2 (E): kebutuhan ibadah dikesampingkan demi ketepatan waktu, walau ada alasan yang disampaikan. Bobot 1 (B): permintaan ditolak tanpa pertimbangan, tidak menghargai kebebasan beribadah.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-031",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda ditugaskan menyampaikan sosialisasi program kepada warga sebuah kampung. Sebagian peserta adalah lansia yang terbiasa memakai bahasa daerah dan kurang fasih berbahasa Indonesia. Waktu sosialisasi terbatas satu jam.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta perangkat kampung membantu menerjemahkan, memakai kalimat sederhana, dan menanyakan balik agar pesan dipahami.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Menyampaikan materi dalam bahasa Indonesia baku seperti biasa dan membagikan brosur untuk dibaca di rumah.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Menganggap pemahaman warga sebagai tanggung jawab mereka dan melanjutkan acara sesuai target waktu.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Memakai bahasa Indonesia sederhana dengan tempo pelan, memperbanyak contoh dari kehidupan sehari-hari warga, lalu memberi waktu tanya jawab di akhir acara.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Memakai beberapa kalimat bahasa daerah yang baru Anda pelajari tanpa penerjemah.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (A): penerjemah setempat menjembatani bahasa, kalimat sederhana memudahkan, dan pertanyaan balik memastikan pesan diterima. Bobot 4 (D): penyampaian disesuaikan dan ada tanya jawab, tetapi hambatan bahasa lansia belum dijembatani. Bobot 3 (E): ada upaya menghargai bahasa setempat, tetapi kalimat yang baru dipelajari berisiko keliru dan tidak ada pemeriksaan pemahaman. Kriteria pembeda bobot 4 dan 3: kepastian pesan sampai kepada pihak terdampak lewat sarana yang andal dan dapat diperiksa (kriteria b dan d). Pembeda ini tipis dan sebagian bersifat penilaian. Bobot 2 (B): materi tidak disesuaikan dan brosur tidak membantu peserta yang kesulitan bahasa. Bobot 1 (C): mengabaikan tujuan sosialisasi dan kebutuhan warga.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-032",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Di sela istirahat, beberapa rekan membuat candaan yang merendahkan asal daerah salah seorang anggota tim. Anggota tersebut ikut tersenyum, tetapi tampak kurang nyaman. Anda berada di ruangan yang sama.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menimpali dengan candaan serupa agar suasana tetap cair, karena anggota itu sendiri tampak tersenyum dan seolah tidak keberatan.",
+        "weight": 1
+      },
+      {
+        "key": "B",
+        "text": "Menegur pembuat candaan secara pribadi setelah istirahat bahwa candaan itu tidak pantas.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Ikut tertawa sebentar agar suasana tidak menjadi canggung di depan rekan lain.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Diam dan tidak ikut tertawa, tanpa menanggapi lebih lanjut karena khawatir memperkeruh suasana.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Mengalihkan pembicaraan saat itu juga, lalu menemui rekan yang terdampak dan mengajak tim menjaga candaan yang pantas.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): candaan dihentikan saat itu juga, rekan yang terdampak diperhatikan, dan tim diajak menyepakati batas yang pantas. Bobot 4 (B): bertindak dengan menegur secara santun, tetapi terlambat dan tidak menanyakan keadaan rekan yang terdampak. Bobot 3 (D): tidak ikut mendukung, tetapi tidak berbuat apa pun. Kriteria pembeda bobot 4 dan 3: proaktif dan tuntas (kriteria c), yaitu ada tindakan nyata menghentikan perilaku. Bobot 2 (C): tertawa ikut menormalkan candaan yang merendahkan. Bobot 1 (A): ikut menimpali berarti turut merendahkan rekan dan memperkuat prasangka.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-033",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Instansi Anda memberi akun sistem informasi kepegawaian yang baru. Semua pegawai menerima kata sandi awal yang seragam dan dianjurkan menggantinya. Anda mengkhawatirkan lupa kata sandi baru.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengganti kata sandi dengan tanggal lahir Anda agar mudah diingat dan tidak perlu dicatat di mana pun, sehingga tidak ada yang bisa melihatnya.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Segera mengganti dengan kata sandi panjang yang unik untuk sistem ini dan tidak menuliskannya di tempat terbuka.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Tetap memakai kata sandi awal karena sistem hanya dapat diakses dari jaringan kantor.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengganti dengan kata sandi kuat dan unik, lalu mencatatnya di buku catatan pribadi yang disimpan di laci terkunci.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Mengganti dengan kata sandi kuat yang sama dengan salah satu akun lain Anda agar tidak lupa.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (B): kata sandi panjang, unik, dan tidak ditulis di tempat terbuka menjaga keamanan akun dan data kepegawaian. Bobot 4 (D): kata sandi kuat dan unik, tetapi dicatat dalam bentuk fisik sehingga ada risiko kecil jika catatan hilang. Bobot 3 (E): kata sandi kuat, tetapi dipakai ulang sehingga satu akun yang bocor membuka akun lain. Kriteria pembeda bobot 4 dan 3: kata sandi unik atau dipakai ulang antar akun, yang dapat diperiksa (kriteria a, sesuai prinsip keamanan informasi). Bobot 2 (A): tanggal lahir mudah ditebak. Bobot 1 (C): kata sandi awal diketahui banyak orang sehingga akun rentan disalahgunakan.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-034",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Anda menerima surel yang mengaku dari tim teknologi informasi instansi. Isinya meminta Anda mengeklik tautan dan memasukkan nama pengguna serta kata sandi dalam satu jam agar akun tidak diblokir. Alamat pengirimnya sekilas mirip alamat instansi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengeklik tautan hanya untuk melihat tampilannya, tanpa memasukkan data apa pun.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Menghapus surel itu karena sudah mengenali tanda penipuan dan merasa urusannya selesai, tanpa memberi tahu siapa pun di kantor.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Tidak mengeklik tautan, memeriksa alamat pengirim, mengonfirmasi lewat kanal resmi, lalu melaporkan surel itu.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Memasukkan data akun karena surel memakai nama unit Anda dan batas waktunya mendesak.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Tidak mengeklik tautan dan melaporkan surel itu kepada tim teknologi informasi lewat kanal resmi.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (C): tidak mengeklik, memeriksa alamat pengirim, mengonfirmasi lewat kanal resmi, dan melapor sehingga ancaman ditangani dan pegawai lain terlindungi. Bobot 4 (E): menghindari tautan dan melapor lewat jalur resmi, tetapi tidak memeriksa tanda-tanda penipuan sehingga belajar dan kewaspadaan kurang. Bobot 3 (B): aman bagi Anda, tetapi tanpa laporan pegawai lain tetap berisiko. Kriteria pembeda bobot 4 dan 3: ada tidaknya pelaporan lewat jalur resmi (kriteria a dan c). Bobot 2 (A): mengeklik tautan saja sudah dapat memicu pemasangan program berbahaya. Bobot 1 (D): menyerahkan kredensial kepada pihak yang belum diverifikasi sehingga akun dan data instansi terancam.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-035",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Anda harus mengirim berkas rekapitulasi berisi data pribadi responden kepada rekan di unit lain. Ukuran berkas terlalu besar untuk dilampirkan pada surel, sedangkan rekan itu memerlukannya hari ini.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunggah berkas ke penyimpanan resmi instansi dan mengirim tautannya lewat surel resmi, dengan akses terbuka bagi seluruh pegawai instansi.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Mengunggah berkas ke layanan penyimpanan publik dan membagikan tautan terbuka yang dapat dibuka siapa saja.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Menyalin berkas ke penyimpan data portabel dan menitipkannya kepada petugas pengantar surat tanpa pengamanan.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Mengunggah ke penyimpanan resmi instansi, membatasi akses hanya untuk penerima dan masa berlaku, lalu mengabari penerima.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Memecah berkas menjadi beberapa bagian kecil lalu mengirimkannya lewat surel pribadi Anda agar tiap lampiran lolos batas ukuran dan terkirim hari ini.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (D): penyimpanan resmi, akses dibatasi hanya pada penerima dengan masa berlaku, dan penerima dikabari sehingga data pribadi terlindungi dan kebutuhan terpenuhi. Bobot 4 (A): jalur resmi tepat, tetapi akses terbuka untuk seluruh pegawai melebihi kebutuhan. Bobot 3 (C): penerima tetap mendapat berkas, tetapi media fisik tanpa pengamanan dapat hilang dan tidak terlacak. Kriteria pembeda bobot 4 dan 3: kesesuaian dengan prosedur dan keterlacakan jalur resmi (kriteria a). Bobot 2 (E): surel pribadi berada di luar kendali instansi. Bobot 1 (B): tautan terbuka memungkinkan siapa pun mengakses data pribadi responden.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-036",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Setiap bulan Anda menyalin data kegiatan dari banyak berkas ke satu lembar rekap secara manual. Pekerjaan ini memakan dua hari dan beberapa kali memuat salah ketik. Aplikasi pengolah data di kantor Anda sebenarnya punya fitur otomatisasi yang belum Anda kuasai.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tetap mengerjakan secara manual karena sudah terbiasa dan dianggap aman.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Mempelajari fitur otomatisasi, mengujinya pada data contoh, lalu memakainya untuk rekap Anda sendiri.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Meminta rekan yang mahir membuatkan otomatisasi, lalu memakai hasilnya tanpa memeriksa kebenarannya.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Meminta atasan membeli aplikasi baru dan menunda rekap sampai aplikasi itu tersedia, karena fitur yang ada dianggap terlalu rumit untuk dipelajari.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Mempelajari fitur otomatisasi, membandingkan hasilnya dengan rekap manual, lalu mengusulkannya kepada atasan dan rekan.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): memanfaatkan teknologi yang sudah tersedia, memverifikasi akurasi, dan membagikan manfaatnya kepada tim dengan sepengetahuan atasan. Bobot 4 (B): ada inisiatif belajar dan pengujian, tetapi manfaat tidak dibagikan kepada tim dan atasan. Bobot 3 (C): efisiensi didapat, tetapi hasil dipakai tanpa diperiksa sehingga risiko kesalahan data tetap ada. Kriteria pembeda bobot 4 dan 3: pengujian dan verifikasi hasil sebelum dipakai (kriteria a dan c). Bobot 2 (A): tidak memanfaatkan teknologi sehingga masalah berulang. Bobot 1 (D): menunda pekerjaan menunggu pengadaan padahal solusi sudah tersedia, dan tidak bertanggung jawab atas tenggat.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

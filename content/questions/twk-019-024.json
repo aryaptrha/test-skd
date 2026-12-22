@@ -1,0 +1,218 @@
+[
+  {
+    "id": "twk-019",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Pasal 30 ayat (2) UUD Negara Republik Indonesia Tahun 1945 (setelah perubahan) mengatur bahwa usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta.\n\nMenurut ayat tersebut, bagaimana pembagian kedudukan pelaksananya?",
+    "options": [
+      {
+        "key": "A",
+        "text": "TNI dan Polri sebagai kekuatan utama, rakyat sebagai kekuatan pendukung"
+      },
+      {
+        "key": "B",
+        "text": "Rakyat sebagai kekuatan utama, TNI dan Polri sebagai kekuatan pendukung"
+      },
+      {
+        "key": "C",
+        "text": "TNI sebagai kekuatan utama, Polri dan rakyat sebagai kekuatan pendukung"
+      },
+      {
+        "key": "D",
+        "text": "TNI dan Polri sebagai satu-satunya pelaksana, rakyat hanya sebagai pihak yang dilindungi"
+      },
+      {
+        "key": "E",
+        "text": "Pemerintah daerah sebagai kekuatan utama, TNI dan Polri sebagai kekuatan pendukung"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 30 ayat (2) menyatakan usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh TNI dan Kepolisian Negara Republik Indonesia sebagai kekuatan utama, dan rakyat sebagai kekuatan pendukung. B membalik kedudukan. C memisahkan Polri dari kekuatan utama, padahal pasal menyebut TNI dan Polri bersama-sama. D menghapus peran rakyat, padahal sistemnya semesta dan rakyat adalah kekuatan pendukung. E memasukkan pemerintah daerah yang tidak disebut dalam ayat ini.",
+    "difficulty": 2,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 30 ayat (2): \"Usaha pertahanan dan keamanan negara dilaksanakan melalui sistem pertahanan dan keamanan rakyat semesta oleh Tentara Nasional Indonesia dan Kepolisian Negara Republik Indonesia, sebagai kekuatan utama, dan rakyat, sebagai kekuatan pendukung.\"",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-020",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Pasal 7 Undang-Undang Nomor 3 Tahun 2002 tentang Pertahanan Negara membedakan penempatan unsur utama dalam sistem pertahanan negara menurut jenis ancamannya. Ayat (2) mengatur ancaman militer, sedangkan ayat (3) mengatur ancaman nonmiliter.\n\nMenurut ayat (3), siapa yang ditempatkan sebagai unsur utama dalam menghadapi ancaman nonmiliter?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Tentara Nasional Indonesia sebagai komponen utama, didukung komponen cadangan dan komponen pendukung"
+      },
+      {
+        "key": "B",
+        "text": "Komponen cadangan, didukung Tentara Nasional Indonesia dan lembaga pemerintah"
+      },
+      {
+        "key": "C",
+        "text": "Kementerian yang menyelenggarakan urusan pertahanan sebagai satu-satunya pelaksana"
+      },
+      {
+        "key": "D",
+        "text": "Masyarakat sipil yang bergerak secara mandiri tanpa koordinasi dengan pemerintah"
+      },
+      {
+        "key": "E",
+        "text": "Lembaga pemerintah di luar bidang pertahanan sesuai bentuk dan sifat ancaman, didukung unsur-unsur lain dari kekuatan bangsa"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 7 ayat (3) menempatkan lembaga pemerintah di luar bidang pertahanan sebagai unsur utama, sesuai bentuk dan sifat ancaman, dengan dukungan unsur-unsur lain dari kekuatan bangsa. A adalah rumusan ayat (2) untuk ancaman militer, sehingga keliru bila dipakai untuk ancaman nonmiliter. B menjadikan komponen cadangan unsur utama, padahal tidak ada dasarnya di pasal ini. C menyempitkan pelaksana pada satu kementerian pertahanan, padahal pasal menyebut lembaga di luar bidang pertahanan. D meniadakan peran pemerintah.",
+    "difficulty": 3,
+    "reference": "UU Nomor 3 Tahun 2002 tentang Pertahanan Negara, Pasal 7 ayat (2) dan ayat (3): ayat (3) \"Sistem pertahanan negara dalam menghadapi ancaman nonmiliter menempatkan lembaga pemerintah di luar bidang pertahanan sebagai unsur utama, sesuai dengan bentuk dan sifat ancaman yang dihadapi dengan didukung oleh unsur-unsur lain dari kekuatan bangsa.\"",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-021",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Undang-Undang Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara membedakan Komponen Utama, Komponen Cadangan, dan Komponen Pendukung dalam Pasal 1.\n\nManakah pernyataan yang sesuai dengan definisi dalam pasal tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Komponen Utama adalah Sumber Daya Nasional yang telah disiapkan untuk dikerahkan melalui mobilisasi"
+      },
+      {
+        "key": "B",
+        "text": "Komponen Pendukung adalah Sumber Daya Nasional yang dapat digunakan untuk meningkatkan kekuatan dan kemampuan Komponen Utama dan Komponen Cadangan"
+      },
+      {
+        "key": "C",
+        "text": "Komponen Cadangan adalah Tentara Nasional Indonesia yang siap digunakan untuk melaksanakan tugas pertahanan"
+      },
+      {
+        "key": "D",
+        "text": "Komponen Cadangan adalah Sumber Daya Nasional yang dapat digunakan untuk meningkatkan kekuatan Komponen Utama dan Komponen Pendukung"
+      },
+      {
+        "key": "E",
+        "text": "Komponen Utama adalah Sumber Daya Nasional yang hanya berupa Sumber Daya Alam dan Sumber Daya Buatan"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Pasal 1 angka 10 mendefinisikan Komponen Pendukung sebagai Sumber Daya Nasional yang dapat digunakan untuk meningkatkan kekuatan dan kemampuan Komponen Utama dan Komponen Cadangan. A menukar definisi Komponen Utama dengan Komponen Cadangan (angka 9). C menukar definisi Komponen Cadangan dengan Komponen Utama (angka 8: TNI yang siap digunakan melaksanakan tugas pertahanan). D mencampur peran Komponen Cadangan dengan Komponen Pendukung. E menyempitkan Komponen Utama menjadi sumber daya nonmanusia, padahal Komponen Utama adalah TNI.",
+    "difficulty": 2,
+    "reference": "UU Nomor 23 Tahun 2019 tentang Pengelolaan Sumber Daya Nasional untuk Pertahanan Negara, Pasal 1 angka 8 (Komponen Utama), angka 9 (Komponen Cadangan), dan angka 10 (Komponen Pendukung).",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-022",
+    "component": "twk",
+    "topic": "bela-negara",
+    "stem": "Seorang ASN menerima pesan berantai di grup kerja yang menyatakan akan terjadi kelangkaan bahan pokok besok sehingga warga harus segera memborongnya. Pesan itu tidak mencantumkan sumber, dan ASN tersebut tidak dapat memastikan kebenarannya.\n\nSikap manakah yang paling mencerminkan bela negara nonmiliter oleh seorang ASN?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskan pesan ke grup keluarga dan tetangga agar mereka bersiap lebih awal"
+      },
+      {
+        "key": "B",
+        "text": "Mengabaikan pesan karena persoalan pasokan bahan pokok bukan tugas pokok unit kerjanya"
+      },
+      {
+        "key": "C",
+        "text": "Meneruskan pesan dengan tambahan keterangan bahwa isinya belum terverifikasi"
+      },
+      {
+        "key": "D",
+        "text": "Memeriksa kebenaran pesan pada sumber resmi pemerintah, tidak menyebarkannya, dan meluruskannya melalui kanal resmi bila ternyata keliru"
+      },
+      {
+        "key": "E",
+        "text": "Membeli bahan pokok dalam jumlah besar untuk keluarga agar tidak kehabisan"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Bela negara nonmiliter bagi ASN tampak pada sikap menjaga ketertiban dan ketahanan masyarakat melalui perilaku sehari-hari, termasuk tidak menjadi penyebar informasi yang dapat mengganggu stabilitas. Kriteria D: memverifikasi pada sumber resmi, menghentikan penyebaran, dan meluruskan lewat jalur resmi. A menyebarkan informasi tak terverifikasi sehingga dapat memicu pembelian panik. B bersikap pasif padahal ASN berperan menjaga ketenangan publik. C tetap ikut menyebarkan walau dengan catatan, karena pesan tetap sampai kepada banyak orang. E ikut memicu kelangkaan yang dikhawatirkan.",
+    "difficulty": 2,
+    "reference": "Tidak mengutip pasal. Prinsip bela negara nonmiliter sesuai definisi topik pada Kepmen PANRB 321/2024 (berperan aktif mempertahankan eksistensi bangsa dan negara).",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-023",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Kongres Pemuda Kedua yang ditutup pada 28 Oktober 1928 melahirkan tiga ikrar yang kemudian dikenal sebagai Sumpah Pemuda.\n\nManakah rumusan ikrar KEDUA dari ketiga ikrar tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengaku berdaulat yang satu, negara Indonesia"
+      },
+      {
+        "key": "B",
+        "text": "Mengaku bersuku yang satu, suku Indonesia"
+      },
+      {
+        "key": "C",
+        "text": "Mengaku berbangsa yang satu, bangsa Indonesia"
+      },
+      {
+        "key": "D",
+        "text": "Menjunjung bahasa persatuan, bahasa Indonesia"
+      },
+      {
+        "key": "E",
+        "text": "Mengaku bertumpah darah yang satu, tanah air Indonesia"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Tiga ikrar Sumpah Pemuda berurutan: bertumpah darah yang satu, tanah air Indonesia (pertama); berbangsa yang satu, bangsa Indonesia (kedua); menjunjung bahasa persatuan, bahasa Indonesia (ketiga). E adalah ikrar pertama dan D adalah ikrar ketiga, sehingga keliru karena soal menanyakan ikrar kedua. A dan B tidak ada dalam rumusan Sumpah Pemuda.",
+    "difficulty": 1,
+    "reference": "Sumpah Pemuda, Kongres Pemuda Kedua, 28 Oktober 1928. Rumusan tiga ikrar dalam ejaan baku dibaca dari ringkasan halaman id.wikipedia.org/wiki/Sumpah_Pemuda (sumber sekunder, bukan naskah primer).",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-024",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Dinas kebudayaan sebuah provinsi menyusun prinsip kebijakan pelestarian budaya. Panitia ingin prinsip tersebut sejalan dengan Pasal 32 UUD Negara Republik Indonesia Tahun 1945 setelah perubahan.\n\nPrinsip manakah yang paling sejalan dengan pasal tersebut?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Seluruh budaya daerah diseragamkan agar terbentuk satu kebudayaan nasional yang tunggal"
+      },
+      {
+        "key": "B",
+        "text": "Bahasa daerah dipelihara hanya apabila dipakai dalam pendidikan formal"
+      },
+      {
+        "key": "C",
+        "text": "Kebudayaan nasional dimajukan dengan membatasi pengaruh peradaban dunia"
+      },
+      {
+        "key": "D",
+        "text": "Pemeliharaan nilai budaya daerah sepenuhnya menjadi urusan masyarakat adat tanpa peran negara"
+      },
+      {
+        "key": "E",
+        "text": "Negara memajukan kebudayaan nasional di tengah peradaban dunia, menjamin kebebasan masyarakat mengembangkan nilai budayanya, serta menghormati dan memelihara bahasa daerah"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 32 ayat (1) menyatakan negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat memelihara dan mengembangkan nilai-nilai budayanya; ayat (2) menyatakan negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional. A meniadakan kebebasan masyarakat mengembangkan budayanya. B menambahkan syarat yang tidak ada pada ayat (2). C berlawanan dengan frasa di tengah peradaban dunia, yang tidak menutup diri. D menghilangkan peran negara yang justru ditegaskan pasal.",
+    "difficulty": 3,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 32 ayat (1): \"Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.\" Ayat (2): \"Negara menghormati dan memelihara bahasa daerah sebagai kekayaan budaya nasional.\"",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

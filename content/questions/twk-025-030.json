@@ -1,0 +1,218 @@
+[
+  {
+    "id": "twk-025",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Pasal 32 ayat (1) Undang-Undang Dasar Negara Republik Indonesia Tahun 1945 menyatakan bahwa negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya"
+      },
+      {
+        "key": "B",
+        "text": "menetapkan satu budaya daerah sebagai acuan tunggal kebudayaan nasional"
+      },
+      {
+        "key": "C",
+        "text": "mewajibkan seluruh daerah memakai tata cara adat yang sama"
+      },
+      {
+        "key": "D",
+        "text": "mengalihkan pemeliharaan budaya daerah sepenuhnya kepada pemerintah pusat"
+      },
+      {
+        "key": "E",
+        "text": "menyerahkan penilaian kelayakan budaya daerah kepada lembaga internasional"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 32 ayat (1) berbunyi: \"Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.\" Jadi kunci A. Pengecoh B dan C keliru karena menyeragamkan budaya, padahal pasal ini menjamin keberagaman nilai budaya masyarakat. D keliru karena pasal menyebut masyarakat sebagai pemelihara dan pengembang budaya, bukan hanya pemerintah pusat. E keliru karena pasal tidak menyerahkan penilaian budaya kepada pihak luar.",
+    "difficulty": 1,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 32 ayat (1): \"Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.\"",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-026",
+    "component": "twk",
+    "topic": "nasionalisme",
+    "stem": "Sekelompok warga pendatang di sebuah kampung hendak menggelar perayaan budaya asal daerahnya di balai kampung pada malam hari dengan musik yang keras. Sebagian warga setempat keberatan karena terganggu waktu istirahatnya. Sebagai ASN yang dimintai pendapat oleh ketua RW, sikap yang paling sesuai dengan semangat persatuan dalam keberagaman adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "menyarankan perayaan dilarang karena budaya pendatang tidak sesuai dengan lingkungan setempat"
+      },
+      {
+        "key": "B",
+        "text": "menyarankan perayaan tetap berjalan tanpa batasan apa pun karena kebebasan berbudaya dijamin konstitusi"
+      },
+      {
+        "key": "C",
+        "text": "menyarankan perayaan dipindahkan ke luar kampung untuk seterusnya agar tidak menimbulkan keberatan"
+      },
+      {
+        "key": "D",
+        "text": "meminta kelompok pendatang mengganti kegiatan dengan budaya setempat agar tidak ada perbedaan"
+      },
+      {
+        "key": "E",
+        "text": "memfasilitasi musyawarah untuk menyepakati waktu dan volume yang tetap memberi ruang berbudaya sekaligus menghormati ketenteraman warga"
+      }
+    ],
+    "correct": "E",
+    "explanation": "Pasal 32 ayat (1) menjamin kebebasan masyarakat memelihara dan mengembangkan nilai budayanya, sedangkan Pasal 28J ayat (1) mewajibkan setiap orang menghormati hak orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara. Kedua kepentingan dipenuhi lewat musyawarah (E). A dan D mengabaikan hak berbudaya kelompok pendatang. B mengabaikan kewajiban menghormati hak warga lain atas ketenteraman. C memberi pembatasan permanen tanpa dialog, sehingga menyingkirkan satu pihak.",
+    "difficulty": 3,
+    "reference": "UUD NRI 1945 (naskah MPR), Pasal 32 ayat (1): \"Negara memajukan kebudayaan nasional Indonesia di tengah peradaban dunia dengan menjamin kebebasan masyarakat dalam memelihara dan mengembangkan nilai-nilai budayanya.\" dan Pasal 28J ayat (1): \"Setiap orang wajib menghormati hak asasi manusia orang lain dalam tertib kehidupan bermasyarakat, berbangsa, dan bernegara.\" Penerapan pada situasi adalah penilaian penulis soal.",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-027",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Nilai dasar ASN \"akuntabel\" dijabarkan dalam kode etik dan kode perilaku ASN pada Pasal 4 ayat (2) huruf b Undang-Undang Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara. Perilaku berikut yang termasuk penjabaran nilai akuntabel adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "melakukan perbaikan tiada henti"
+      },
+      {
+        "key": "B",
+        "text": "membantu orang lain belajar"
+      },
+      {
+        "key": "C",
+        "text": "membangun lingkungan kerja yang kondusif"
+      },
+      {
+        "key": "D",
+        "text": "menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien"
+      },
+      {
+        "key": "E",
+        "text": "menjaga rahasia jabatan dan negara"
+      }
+    ],
+    "correct": "D",
+    "explanation": "Pasal 4 ayat (2) huruf b menjabarkan akuntabel antara lain: melaksanakan tugas dengan jujur, bertanggung jawab, cermat, disiplin, dan berintegritas tinggi; menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien; serta tidak menyalahgunakan kewenangan jabatan. Jadi kunci D. Pengecoh adalah perilaku yang benar-benar ada di pasal yang sama tetapi menjabarkan nilai lain: A berorientasi pelayanan, B kompeten, C harmonis, E loyal.",
+    "difficulty": 2,
+    "reference": "UU Nomor 20 Tahun 2023 tentang Aparatur Sipil Negara, Pasal 4 ayat (2) huruf b angka 2: \"menggunakan kekayaan dan barang milik negara secara bertanggung jawab, efektif, dan efisien\". Pengecoh: huruf a angka 3, huruf c angka 2, huruf d angka 3, huruf e angka 3.",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-028",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Seorang pegawai negeri menerima uang Rp15.000.000,00 dari pihak swasta yang urusan perizinannya baru saja ia proses. Pemberian itu berhubungan dengan jabatannya dan berlawanan dengan kewajibannya, serta belum dilaporkan kepada Komisi Pemberantasan Korupsi. Menurut Pasal 12B ayat (1) Undang-Undang Nomor 31 Tahun 1999 sebagaimana diubah dengan Undang-Undang Nomor 20 Tahun 2001, pembuktian bahwa pemberian tersebut bukan suap dilakukan oleh ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "penerima gratifikasi"
+      },
+      {
+        "key": "B",
+        "text": "penuntut umum"
+      },
+      {
+        "key": "C",
+        "text": "pihak swasta pemberi uang"
+      },
+      {
+        "key": "D",
+        "text": "hakim yang memeriksa perkara"
+      },
+      {
+        "key": "E",
+        "text": "atasan langsung penerima"
+      }
+    ],
+    "correct": "A",
+    "explanation": "Pasal 12B ayat (1) huruf a: untuk gratifikasi bernilai Rp10.000.000,00 atau lebih, pembuktian bahwa gratifikasi itu bukan suap dilakukan oleh penerima gratifikasi. Nilai Rp15.000.000,00 masuk kategori ini, sehingga kunci A. Pengecoh B adalah beban pembuktian untuk gratifikasi kurang dari Rp10.000.000,00 (huruf b). C, D, dan E tidak disebut dalam pasal sebagai pihak pembuktian. Ketentuan ini tidak berlaku jika penerima melaporkan gratifikasi kepada KPK (Pasal 12C ayat (1)), tetapi dalam soal belum dilaporkan.",
+    "difficulty": 3,
+    "reference": "UU Nomor 31 Tahun 1999 jo. UU Nomor 20 Tahun 2001, Pasal 12B ayat (1) huruf a dan b serta Pasal 12C ayat (1) (teks UU 20/2001 dibaca dari peraturan.bpk.go.id).",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-029",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Kepala seksi pengadaan di sebuah instansi berwenang menetapkan pemenang seleksi penyedia barang. Salah satu peserta seleksi adalah perusahaan milik adik kandungnya. Menurut Pasal 42 dan Pasal 43 Undang-Undang Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan, tindakan yang benar adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "tetap menetapkan sendiri pemenang seleksi dengan menjelaskan hubungan kekerabatan itu secara terbuka"
+      },
+      {
+        "key": "B",
+        "text": "tidak menetapkan sendiri, sehingga keputusan ditetapkan oleh atasannya atau pejabat lain yang berwenang"
+      },
+      {
+        "key": "C",
+        "text": "menetapkan sendiri pemenang tetapi menyerahkan penilaian dokumen seluruhnya kepada bawahan"
+      },
+      {
+        "key": "D",
+        "text": "mengundurkan diri dari jabatan agar tidak ada lagi pihak yang dapat mempersoalkan"
+      },
+      {
+        "key": "E",
+        "text": "meminta adiknya mundur dari seleksi lalu menetapkan sendiri pemenang dari peserta lain"
+      }
+    ],
+    "correct": "B",
+    "explanation": "Pasal 43 ayat (1) huruf b menyebut hubungan dengan kerabat dan keluarga sebagai latar belakang konflik kepentingan. Pasal 42 ayat (1) melarang pejabat yang berpotensi memiliki konflik kepentingan menetapkan keputusan, dan ayat (2) mengatur keputusan ditetapkan oleh atasan pejabat atau pejabat lain. Kunci B. A dan C tetap membuat pejabat itu menetapkan keputusan sendiri, sehingga larangan ayat (1) dilanggar, keterbukaan atau pendelegasian penilaian tidak menggantikannya. D berlebihan, karena pasal hanya mengalihkan kewenangan pada keputusan itu, bukan mewajibkan mundur. E tetap menjadikan pejabat berpotensi konflik sebagai penetap keputusan.",
+    "difficulty": 2,
+    "reference": "UU Nomor 30 Tahun 2014 tentang Administrasi Pemerintahan, Pasal 42 ayat (1) dan (2), Pasal 43 ayat (1) huruf b.",
+    "referenceChecked": true,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "twk-030",
+    "component": "twk",
+    "topic": "integritas",
+    "stem": "Anda mengetahui bahwa seorang rekan senior yang dihormati di unit Anda hampir setiap akhir pekan memakai kendaraan dinas untuk keperluan keluarganya, padahal tidak ada penugasan kedinasan. Sikap yang paling tepat adalah ...",
+    "options": [
+      {
+        "key": "A",
+        "text": "membiarkannya karena rekan itu senior dan banyak berjasa bagi unit"
+      },
+      {
+        "key": "B",
+        "text": "menyebarkan kejadian itu di grup percakapan unit agar ditegur bersama-sama"
+      },
+      {
+        "key": "C",
+        "text": "mencatat waktu dan kejadiannya, lalu menyampaikan kepada atasan langsung atau unit pengawasan melalui saluran resmi"
+      },
+      {
+        "key": "D",
+        "text": "meminta rekan itu mengganti biaya bahan bakar dan menganggap persoalan selesai tanpa dilaporkan"
+      },
+      {
+        "key": "E",
+        "text": "ikut memakai kendaraan dinas untuk keperluan pribadi karena hal itu sudah biasa terjadi"
+      }
+    ],
+    "correct": "C",
+    "explanation": "Kendaraan dinas adalah barang milik negara yang harus dipakai secara bertanggung jawab. Integritas berarti tidak ikut membiarkan penyalahgunaan dan menyampaikannya lewat mekanisme yang sah dengan bukti yang jelas (C). A membiarkan pelanggaran karena faktor senioritas. B memakai jalur tidak resmi dan dapat mencemarkan nama baik tanpa proses verifikasi. D menyelesaikan secara pribadi sehingga pemakaian tanpa penugasan tidak pernah ditangani dan sama saja dengan menutupi. E ikut menyalahgunakan, pembiasaan tidak membenarkan pelanggaran.",
+    "difficulty": 2,
+    "reference": "Tidak mengutip pasal. Soal berbasis prinsip akuntabilitas dan pemakaian barang milik negara secara bertanggung jawab serta pelaporan lewat saluran resmi, sesuai definisi topik integritas pada Kepmen PANRB 321/2024. Teks Kepmen belum saya baca langsung.",
+    "referenceChecked": false,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

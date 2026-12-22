@@ -1,0 +1,344 @@
+[
+  {
+    "id": "tkp-010",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda baru tiga bulan ditugaskan di kantor perwakilan di daerah. Dalam rapat koordinasi informal, beberapa rekan lama sering berbicara dengan bahasa daerah setempat, sehingga Anda belum sepenuhnya memahami pembahasan mereka. Tindakan apa yang Anda pilih?",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meminta rekan-rekan selalu menggunakan bahasa Indonesia selama rapat agar Anda tidak tertinggal informasi.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Mencatat istilah yang belum dipahami, lalu menanyakannya secara pribadi kepada rekan setelah rapat selesai.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Menjauh dari kelompok tersebut dan menganggap pembicaraan mereka tidak berkaitan dengan pekerjaan.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Tetap fokus pada substansi rapat, lalu meminta rekan merangkum poin utama dengan santun.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Ikut tertawa dan mengangguk bersama mereka meski tidak memahami isi pembicaraan, karena keakraban tim dianggap lebih penting daripada ketepatan informasi.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Setiap bobot dinilai dari seberapa tepat tindakan itu menunjukkan sikap adaptif dan inklusif ASN di lingkungan majemuk. Bobot 5 (D): tetap produktif, menghormati bahasa rekan, dan tetap meminta informasi dengan cara yang tidak memaksa. Bobot 4 (B): perilaku baik karena berinisiatif memahami, tetapi tindakan bertanya dilakukan setelah rapat sehingga kurang langsung menanggapi substansi. Bobot 3 (E): tampak ramah, namun menganggap keakraban lebih penting daripada ketepatan informasi dan berpura-pura memahami tidak membantu kerja dan dapat menimbulkan salah paham. Bobot 2 (A): wajar menginginkan informasi utuh, tetapi meminta seluruh rekan mengubah kebiasaan bicara menunjukkan kurang menghargai keberagaman. Bobot 1 (C): menjauh dan meremehkan pembicaraan kelompok lain merupakan sikap eksklusif yang bertentangan dengan kerja tim.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-011",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Tim Anda beranggotakan pegawai dengan latar agama dan kebiasaan makan yang berbeda. Tim akan mengadakan makan siang bersama dalam rangka akhir tahun, dan Anda ditunjuk sebagai koordinator kegiatan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Memesan menu sesuai selera mayoritas dan meminta anggota yang berbeda menyesuaikan diri.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Menanyakan kebutuhan konsumsi setiap anggota sejak awal, lalu memilih katering dengan menu beragam.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Tidak mengatur menu dan membiarkan setiap anggota membawa bekal sendiri, dengan alasan kebutuhan pribadi sebaiknya diurus masing-masing tanpa koordinasi.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Menetapkan satu menu yang Anda sukai dan menganggap perbedaan kebutuhan lain bukan urusan koordinator.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Menanyakan kebutuhan konsumsi hanya kepada anggota yang aktif, lalu memutuskan menu bersama mereka.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (B): koordinator menanyakan kebutuhan semua anggota sejak awal sehingga keputusan inklusif dan dapat dipertanggungjawabkan. Bobot 4 (E): sudah ada upaya menanyakan kebutuhan, tetapi hanya kepada sebagian anggota sehingga suara yang lain tidak terwakili. Bobot 3 (A): menu disusun untuk mayoritas, dan anggota lain diminta menyesuaikan diri; ada usaha koordinasi namun belum adil bagi keberagaman. Bobot 2 (C): alasan menyerahkan urusan kepada masing-masing terdengar wajar, tetapi tidak ada perencanaan sama sekali sehingga kebutuhan anggota tidak terakomodasi, walau tidak ada pemaksaan. Bobot 1 (D): keputusan sepihak yang mengabaikan kebutuhan anggota lain dan tidak sesuai peran koordinator.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-012",
+    "component": "tkp",
+    "topic": "sosial-budaya",
+    "stem": "Anda ditugaskan melakukan pemeriksaan lapangan di sebuah desa yang sedang menggelar upacara adat. Jadwal pemeriksaan sudah ditetapkan oleh pimpinan, dan upacara tersebut berlangsung pada hari yang sama.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Berkoordinasi dengan pimpinan dan pihak desa untuk mengatur ulang kunjungan agar adat dihormati.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Tetap berangkat sesuai jadwal, tetapi menyampaikan permohonan maaf singkat kepada tuan rumah.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Menganggap upacara itu tidak relevan dan tetap memaksakan jadwal tanpa pemberitahuan.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengusulkan jadwal alternatif kepada pimpinan untuk disetujui terlebih dahulu, lalu memberi tahu pihak desa setelah persetujuan itu diperoleh.",
+        "weight": 4
+      },
+      {
+        "key": "E",
+        "text": "Meminta pihak desa menunda upacara adat agar pemeriksaan berjalan sesuai rencana.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (A): menghormati kegiatan adat sambil menjaga tujuan tugas, dengan koordinasi resmi kepada pimpinan dan pihak desa. Bobot 4 (D): penghormatan terhadap adat dan jalur pimpinan sudah ada, tetapi pihak desa baru diberi tahu setelah usulan disetujui sehingga komunikasi kurang lengkap. Bobot 3 (B): tugas tetap berjalan dan ada itikad baik, namun tidak ada upaya menghormati adat secara nyata dan pimpinan tidak dilibatkan. Bobot 2 (E): meminta kegiatan adat dihentikan menunjukkan kurang menghargai budaya setempat. Bobot 1 (C): meremehkan adat dan bertindak tanpa komunikasi melanggar etika pelayanan dan tata kerja.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-013",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Kantor Anda baru saja memperkenalkan aplikasi pelaporan internal yang menggantikan formulir kertas. Beberapa rekan mengeluh karena prosesnya membingungkan dan data mereka sering gagal terkirim.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengikuti panduan tertulis yang tersedia, lalu menghubungi tim pengelola jika ada langkah yang belum jelas.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Tetap memakai formulir kertas dan menyerahkan data secara manual tanpa memberi tahu atasan.",
+        "weight": 2
+      },
+      {
+        "key": "C",
+        "text": "Mengikuti pelatihan, mencoba dengan data uji, lalu melaporkan kendala lewat kanal resmi.",
+        "weight": 5
+      },
+      {
+        "key": "D",
+        "text": "Membagikan akun Anda kepada rekan yang kesulitan agar mereka bisa langsung mengirim data hari ini, karena tenggat pelaporan sudah dekat dan sistem sering bermasalah.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Menggunakan aplikasi seadanya dan meminta rekan menginput ulang data yang gagal.",
+        "weight": 3
+      }
+    ],
+    "explanation": "Bobot 5 (C): ASN memanfaatkan pelatihan, menguji sistem dengan data uji, dan melaporkan kendala lewat jalur resmi sehingga masalah teratasi tanpa mengorbankan data. Bobot 4 (A): mengikuti panduan dan bertanya kepada pengelola sudah tepat, tetapi belum ada pengujian atau pelaporan yang sistematis. Bobot 3 (E): aplikasi dipakai, tetapi kegagalan tidak diselidiki sehingga masalah berulang dan pekerjaan rekan menjadi tidak efisien. Bobot 2 (B): menolak adaptasi dan kembali ke cara lama tanpa koordinasi menghambat transisi kerja. Bobot 1 (D): alasan tenggat dan sistem bermasalah tidak membenarkan tindakan ini; membagikan akun melanggar keamanan informasi dan dapat menimbulkan penyalahgunaan data.",
+    "difficulty": 1,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-014",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Di grup pesan kerja unit Anda beredar tangkapan layar yang berisi kabar perubahan aturan kepegawaian. Sumbernya tidak jelas, dan belum ada pengumuman resmi dari instansi.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Meneruskan pesan itu ke grup unit lain dengan catatan bahwa isinya belum diverifikasi.",
+        "weight": 3
+      },
+      {
+        "key": "B",
+        "text": "Menanyakan kebenaran kabar itu kepada atasan langsung sebelum mengambil tindakan apa pun.",
+        "weight": 4
+      },
+      {
+        "key": "C",
+        "text": "Menghapus pesan itu dari grup tanpa memberi komentar agar tidak menjadi bahan perdebatan, lalu menganggap persoalan selesai dengan sendirinya.",
+        "weight": 2
+      },
+      {
+        "key": "D",
+        "text": "Menyebarkan ulang pesan itu ke seluruh grup dengan huruf kapital agar segera dibaca.",
+        "weight": 1
+      },
+      {
+        "key": "E",
+        "text": "Memeriksa pengumuman di kanal resmi instansi, lalu mengingatkan pengirim dengan santun.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): memeriksa sumber resmi lebih dulu dan mengingatkan pengirim dengan santun mencegah penyebaran informasi keliru. Bobot 4 (B): berusaha memastikan kebenaran kepada atasan sudah benar, tetapi tidak ikut mengingatkan pengirim dan grup. Bobot 3 (A): meneruskan informasi yang belum terverifikasi, sekalipun dengan catatan, tetap ikut memperluas beredarnya kabar yang belum pasti. Bobot 2 (C): menghapus pesan tanpa klarifikasi dan menganggap persoalan selesai dengan sendirinya menghindari konflik, tetapi rekan tidak mendapat kepastian informasi. Bobot 1 (D): menyebarkan ulang informasi yang belum pasti dengan penekanan berlebihan memperbesar dampak hoaks.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-015",
+    "component": "tkp",
+    "topic": "tik",
+    "stem": "Anda harus menyelesaikan laporan pemeriksaan pada akhir pekan, sementara berkas kerjanya hanya tersedia di jaringan kantor. Anda ingin mengerjakannya dari rumah.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mengunduh berkas ke laptop pribadi melalui akses resmi instansi, lalu menghapusnya setelah selesai.",
+        "weight": 4
+      },
+      {
+        "key": "B",
+        "text": "Mengirim berkas ke ponsel pribadi lewat pesan langsung karena dianggap paling cepat.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Mencetak salinan berkas, membawanya pulang, lalu menyimpannya di meja kerja pribadi di rumah, karena dokumen cetak dianggap lebih aman daripada berkas digital.",
+        "weight": 3
+      },
+      {
+        "key": "D",
+        "text": "Bekerja dari rumah hanya lewat jaringan dan aplikasi resmi, tanpa menyimpan salinan data.",
+        "weight": 5
+      },
+      {
+        "key": "E",
+        "text": "Mengunggah berkas ke layanan berbagi berkas umum agar bisa diakses dari mana saja.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (D): data tetap berada di jalur resmi dan tidak tersimpan di perangkat pribadi, sehingga keamanan informasi terjaga. Bobot 4 (A): memakai akses resmi sudah tepat, tetapi tetap ada salinan data di perangkat pribadi meskipun dihapus kemudian. Bobot 3 (C): anggapan cetakan lebih aman keliru, karena salinan fisik keluar kantor tetap membawa risiko kebocoran dan kehilangan. Bobot 2 (E): layanan berbagi umum di luar sistem instansi tidak terkendali sehingga data rentan diakses pihak lain. Bobot 1 (B): mengirim data ke ponsel pribadi lewat kanal tidak resmi merupakan pelanggaran terang atas keamanan data.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-016",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Seorang rekan di grup kerja membagikan unggahan yang berisi ajakan membenci dan merendahkan kelompok masyarakat tertentu. Anda merasa unggahan itu tidak pantas, tetapi belum ada yang menanggapinya.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Ikut menanggapi dengan sindiran yang menyudutkan rekan tersebut agar ia sadar.",
+        "weight": 2
+      },
+      {
+        "key": "B",
+        "text": "Menegur rekan secara pribadi dengan santun, lalu melapor ke atasan bila terus disebarkan.",
+        "weight": 5
+      },
+      {
+        "key": "C",
+        "text": "Menyimpan unggahan itu sebagai bahan diskusi, lalu membagikannya ke grup lain.",
+        "weight": 1
+      },
+      {
+        "key": "D",
+        "text": "Mengabaikan unggahan itu tanpa menanggapi dan tidak menyampaikan apa pun kepada rekan.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Menegur rekan itu di dalam grup dengan kalimat tegas bahwa konten itu salah, di hadapan semua anggota yang sedang membaca percakapan.",
+        "weight": 4
+      }
+    ],
+    "explanation": "Bobot 5 (B): teguran santun secara pribadi, dan eskalasi ke atasan jika perilaku berlanjut, sesuai jalur yang benar. Bobot 4 (E): menolak konten itu dengan tegas sudah benar, tetapi dilakukan di depan seluruh anggota grup sehingga mempermalukan dan kurang membina. Bobot 3 (D): tidak ikut menyebarkan, tetapi membiarkan konten beredar tanpa tindakan apa pun. Bobot 2 (A): sindiran menyudutkan rekan bersifat merendahkan dan dapat memperkeruh suasana. Bobot 1 (C): membagikan ulang konten ujaran kebencian dengan dalih diskusi ikut menyebarkan paham yang bertentangan dengan Pancasila.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-017",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Di media sosial pribadi, seorang kolega Anda mengunggah konten yang menghasut kekerasan terhadap suatu kelompok. Unggahan itu dibuat di luar jam kerja, tetapi Anda mengenal kolega tersebut.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Membagikan ulang unggahan itu dengan kalimat setuju agar teman-teman lain ikut melihatnya dan menilai bahwa kolega tersebut hanya menyampaikan pendapatnya.",
+        "weight": 1
+      },
+      {
+        "key": "B",
+        "text": "Membiarkan unggahan itu karena dianggap urusan pribadi kolega.",
+        "weight": 3
+      },
+      {
+        "key": "C",
+        "text": "Membalas unggahan itu dengan komentar tidak setuju, lalu tidak mengambil langkah lanjutan.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Membuat tangkapan layar lalu menyebarkannya ke grup kantor sebagai peringatan.",
+        "weight": 2
+      },
+      {
+        "key": "E",
+        "text": "Menyimpan tangkapan layar sebagai bukti dan melapor kepada atasan lewat jalur resmi.",
+        "weight": 5
+      }
+    ],
+    "explanation": "Bobot 5 (E): menyimpan bukti dan melapor melalui jalur resmi adalah tindakan yang tepat terhadap konten yang menghasut kekerasan, tanpa ikut menyebarkannya. Bobot 4 (C): menyatakan tidak setuju sudah benar, tetapi berhenti di komentar sehingga konten berbahaya tetap ada dan tidak ditindaklanjuti. Bobot 3 (B): tidak ikut menyebarkan, tetapi membiarkan ajakan kekerasan tanpa tindak lanjut. Bobot 2 (D): menyebarkan tangkapan layar ke grup kantor memperluas paparan konten berbahaya, meskipun dimaksudkan sebagai peringatan. Bobot 1 (A): alasan hanya menyampaikan pendapat tidak berlaku untuk ajakan kekerasan; membagikan ulang dengan kalimat setuju secara langsung mendukung ajakan kekerasan.",
+    "difficulty": 2,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  },
+  {
+    "id": "tkp-018",
+    "component": "tkp",
+    "topic": "anti-radikalisme",
+    "stem": "Dalam kegiatan pelatihan internal, seorang pembicara menyampaikan materi yang menyudutkan kelompok agama tertentu dan mengajak peserta untuk memusuhinya. Panitia tampak tidak keberatan.",
+    "options": [
+      {
+        "key": "A",
+        "text": "Mencatat poin yang bermasalah, lalu menyampaikan keberatan tertulis kepada panitia atau atasan.",
+        "weight": 5
+      },
+      {
+        "key": "B",
+        "text": "Menyebarkan rekaman materi itu ke grup pribadi sambil menambahkan komentar setuju.",
+        "weight": 1
+      },
+      {
+        "key": "C",
+        "text": "Berdiskusi dengan rekan setelah acara tentang keberatan Anda, dengan tetap menghormati pembicara.",
+        "weight": 4
+      },
+      {
+        "key": "D",
+        "text": "Diam selama acara dan tidak menanggapi karena menganggap penyelenggara sudah menyetujui materinya.",
+        "weight": 3
+      },
+      {
+        "key": "E",
+        "text": "Menyela pembicara dengan nada tinggi di tengah acara untuk membantah materinya, lalu mengajak peserta lain ikut meninggalkan ruangan sebagai bentuk protes.",
+        "weight": 2
+      }
+    ],
+    "explanation": "Bobot 5 (A): keberatan disampaikan secara tertulis kepada panitia atau atasan sehingga mengikuti prosedur resmi sehingga ada tindak lanjut yang terukur tanpa mengganggu kegiatan. Bobot 4 (C): sikap menghormati dan keberatan sudah tepat, tetapi tidak disertai jalur pelaporan sehingga materi bermasalah tidak tercatat di pihak berwenang. Bobot 3 (D): tidak ikut mendukung, tetapi membiarkan materi yang menyudutkan kelompok lain tanpa tindakan. Bobot 2 (E): membantah dengan nada tinggi dan mengajak peserta lain keluar ruangan di tengah acara mengganggu kegiatan dan tidak menyelesaikan masalah. Bobot 1 (B): menyebarkan materi menyudutkan kelompok agama dengan komentar setuju ikut memperluas ujaran kebencian.",
+    "difficulty": 3,
+    "source": "ai",
+    "status": "draft",
+    "createdAt": 1797897600000
+  }
+]

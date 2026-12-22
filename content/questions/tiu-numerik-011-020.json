@@ -1,7 +1,7 @@
 [
   {
     "id": "tiu-011",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Sebuah proyek direncanakan selesai dalam 60 hari oleh 24 pekerja yang berkemampuan sama. Setelah 20 hari bekerja, ternyata baru seperempat bagian proyek yang selesai. Agar proyek tetap selesai tepat pada hari ke-60, pimpinan proyek menambah sejumlah pekerja dengan kemampuan yang sama sejak hari ke-21.\nJumlah pekerja tambahan yang diperlukan adalah ... orang.",
     "options": [
@@ -35,7 +35,7 @@
   },
   {
     "id": "tiu-012",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Sebuah bak kosong berkapasitas 1.400 liter diisi oleh pipa A dengan debit 30 liter/menit dan pipa B dengan debit 20 liter/menit. Kedua pipa dibuka bersamaan pada menit ke-0. Setelah 12 menit, sebuah pipa pembuangan C dengan debit 15 liter/menit dibuka (pipa A dan B tetap terbuka). Sepuluh menit kemudian, pipa B ditutup, sedangkan pipa A dan C tetap terbuka sampai bak tepat penuh.\nWaktu total sejak pipa A dan B pertama kali dibuka hingga bak penuh adalah ... menit.",
     "options": [
@@ -69,7 +69,7 @@
   },
   {
     "id": "tiu-013",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Huruf-huruf pada kata SEMARANG disusun kembali menjadi susunan delapan huruf (susunan tidak harus bermakna). Dua susunan dianggap sama jika urutan hurufnya sama.\nBanyak susunan yang tidak memiliki dua huruf vokal bersebelahan adalah ...",
     "options": [
@@ -103,7 +103,7 @@
   },
   {
     "id": "tiu-014",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Sebuah kotak berisi 4 bola merah, 3 bola biru, dan 3 bola hijau. Bola-bola hanya dibedakan menurut warnanya, tetapi setiap bola memiliki peluang terambil yang sama. Tiga bola diambil sekaligus secara acak.\nPeluang terambil tepat dua bola yang berwarna sama (dan bola ketiga berwarna lain) adalah ...",
     "options": [
@@ -137,7 +137,7 @@
   },
   {
     "id": "tiu-015",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Seorang pedagang membeli 200 kg beras dengan harga Rp10.000 per kg. Sebanyak 10% dari beras yang dibeli rusak sehingga tidak dapat dijual. Dari beras yang masih baik, 120 kg dijual dengan untung 25% dari harga beli per kg, dan sisanya dijual dengan rugi 20% dari harga beli per kg.\nTotal uang hasil penjualan beras tersebut adalah ...",
     "options": [
@@ -171,7 +171,7 @@
   },
   {
     "id": "tiu-016",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Dani menyimpan uang Rp25.000.000 di sebuah deposito dengan bunga majemuk 10% per tahun. Setiap akhir tahun, bunga yang diperoleh dikenai pajak 20% dan hanya bunga setelah pajak yang ditambahkan ke saldo. Tepat setelah bunga tahun pertama ditambahkan, Dani menambah setoran Rp5.000.000.\nSaldo Dani pada akhir tahun ketiga adalah ...",
     "options": [
@@ -205,7 +205,7 @@
   },
   {
     "id": "tiu-017",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Jarak kota P dan kota Q adalah 280 km. Pukul 06.00 sebuah sepeda motor berangkat dari kota P menuju kota Q dengan kecepatan tetap 40 km/jam. Pukul 07.30 sebuah mobil berangkat dari kota Q menuju kota P melalui jalan yang sama dengan kecepatan tetap 60 km/jam. Keduanya tidak berhenti di perjalanan.\nMobil dan sepeda motor berpapasan setelah mobil berjalan selama ... menit.",
     "options": [
@@ -239,7 +239,7 @@
   },
   {
     "id": "tiu-018",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-soal-cerita",
     "stem": "Sebuah perahu motor menempuh 48 km searah arus sungai dalam waktu 3 jam. Perahu yang sama menempuh 48 km melawan arus sungai dalam waktu 4 jam. Kecepatan perahu di air tenang dan kecepatan arus sungai selalu tetap. Sebuah rakit tanpa mesin dilepas di sungai itu dan hanyut hanya terbawa arus.\nWaktu yang diperlukan rakit untuk hanyut sejauh 56 km adalah ... jam.",
     "options": [
@@ -273,7 +273,7 @@
   },
   {
     "id": "tiu-019",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-berhitung",
     "stem": "Bilangan N = 7^2026 + 3^2026.\nDua angka terakhir dari N (puluhan dan satuan) membentuk bilangan ...",
     "options": [
@@ -307,7 +307,7 @@
   },
   {
     "id": "tiu-020",
-    "component": "TIU",
+    "component": "tiu",
     "topic": "numerik-deret-angka",
     "stem": "Perhatikan barisan bilangan berikut yang dibentuk dari dua pola bersilang, yaitu suku ke-1, 3, 5, ... dan suku ke-2, 4, 6, ... :\n3, 1, 6, 4, 12, 7, 24, 10, 48, 13, ...\nJumlah suku ke-11 sampai suku ke-16 (termasuk kedua suku tersebut) adalah ...",
     "options": [

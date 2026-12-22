@@ -32,6 +32,22 @@ interface Question {
 
 Daftar `topic` berasal dari kisi-kisi resmi Kepmen PANRB 321/2024 (`DECISIONS.md` bagian D).
 
+### Field tambahan
+
+| Field | Berlaku untuk | Aturan |
+|---|---|---|
+| `reference` | TWK (wajib) | Sumber, pasal, dan ayat persis. Untuk soal berbasis nilai tanpa pasal, tulis prinsip sumbernya apa adanya. Jangan mengarang nomor pasal |
+| `referenceChecked` | TWK (wajib) | `true` hanya bila bunyi sumber primer dibaca dan dicocokkan. Selain itu `false` |
+| `stemSvg` | Topik `figural-*` | String SVG gambar soal. Wajib untuk analogi dan serial. Tidak wajib untuk ketidaksamaan (yang dibandingkan ada di opsi) |
+| `options[].svg` | Topik `figural-*` (wajib) | SVG tiap opsi. `text` tetap wajib sebagai deskripsi gambar (teks alternatif untuk pembaca layar) dan harus berbeda antar opsi |
+
+Aturan SVG (dicek verifier): diawali `<svg`, punya `viewBox`, maksimum 6000 karakter, tanpa `<script>`, `<style>`, `<image>`, `<foreignObject>`, `<use>`, `<animate>`, atribut `href`, `xlink:`, `on...=`, dan `javascript:`. Pakai `currentColor` supaya terbaca di tema terang dan gelap, dan bedakan bentuk dengan pola isi, bukan warna. Aplikasi tetap harus menanam SVG lewat `<img src="data:...">` atau disanitasi, bukan `innerHTML` mentah.
+
+### Aturan TKP tambahan
+
+- Opsi berbobot 5 tidak boleh sistematis yang terpanjang. Verifier menolak bila lebih dari 35% soal TKP seperti itu. Pada batch pertama, 44 dari 45 soal melanggar ini dan harus direvisi.
+- Beda bobot 4 dan 3 harus dapat dijelaskan dengan kriteria yang bisa diperiksa orang lain, bukan selera.
+
 ### Status review dan hash isi
 
 `status` dan `reviewedAt` pada contoh skema di atas adalah gambaran logis. Sesuai `DECISIONS.md` butir 6, isi soal ada di git, sedangkan **status review disimpan di D1** dan dikaitkan dengan `id` dan `contentHash` (hash dari stem, opsi, kunci, dan pembahasan). Bila isi soal diedit, hash berubah dan status otomatis kembali ke `draft`. Berkas soal di git yang berstatus `draft` tidak pernah masuk ujian.
