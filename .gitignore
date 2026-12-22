@@ -1,2 +1,9 @@
 # Dokumen resmi pengumuman BPK (PDF dari Portal Informasi Rekrutmen ASN), tidak di-commit
 docs/*.pdf
+node_modules
+dist
+.wrangler
+.dev.vars
+test-results
+tsconfig.tsbuildinfo
+.scratch

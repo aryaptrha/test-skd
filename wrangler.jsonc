@@ -1,0 +1,14 @@
+{
+  "name": "skd-lab",
+  "main": "src/worker/index.ts",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": false,
+  "preview_urls": false,
+  "assets": {
+    "not_found_handling": "single-page-application",
+    "run_worker_first": ["/api/*"]
+  },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "skd-lab", "database_id": "GANTI-DENGAN-ID-D1", "migrations_dir": "migrations" }
+  ]
+}
