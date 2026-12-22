@@ -36,9 +36,9 @@ Daftar `topic` berasal dari kisi-kisi resmi Kepmen PANRB 321/2024 (`DECISIONS.md
 
 `status` dan `reviewedAt` pada contoh skema di atas adalah gambaran logis. Sesuai `DECISIONS.md` butir 6, isi soal ada di git, sedangkan **status review disimpan di D1** dan dikaitkan dengan `id` dan `contentHash` (hash dari stem, opsi, kunci, dan pembahasan). Bila isi soal diedit, hash berubah dan status otomatis kembali ke `draft`. Berkas soal di git yang berstatus `draft` tidak pernah masuk ujian.
 
-### Catatan untuk 20 soal TIU yang sudah ada
+### Topik 20 soal TIU yang sudah ada
 
-Soal tiu-001 sampai tiu-020 memakai `topic: "numerik"`, yang bukan slug resmi. Perlu dipetakan ke `numerik-berhitung`, `numerik-deret-angka`, `numerik-perbandingan-kuantitatif`, atau `numerik-soal-cerita`, lalu verifier diperbarui agar mengecek daftar topik dari profil.
+Sudah dipetakan ke slug resmi: 3 soal `numerik-deret-angka`, 1 soal `numerik-berhitung`, dan 16 soal `numerik-soal-cerita`. Belum ada soal `numerik-perbandingan-kuantitatif`. Verifier masih memakai daftar slug yang ditulis di kodenya dan akan pindah ke profil.
 
 ## Aturan khusus TKP
 

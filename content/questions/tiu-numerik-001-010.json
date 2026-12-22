@@ -2,7 +2,7 @@
   {
     "id": "tiu-001",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-deret-angka",
     "stem": "Perhatikan deret berikut: 3, 7, 15, 31, 63, ...\nAngka selanjutnya dalam deret tersebut adalah ...",
     "options": [
       { "key": "A", "text": "126" },
@@ -21,7 +21,7 @@
   {
     "id": "tiu-002",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Harga sebuah tas adalah Rp800.000. Toko memberi diskon 25%. Pembeli yang membawa kupon mendapat diskon tambahan 10% dari harga setelah diskon pertama.\nHarga yang harus dibayar pembeli yang membawa kupon adalah ...",
     "options": [
       { "key": "A", "text": "Rp520.000" },
@@ -40,7 +40,7 @@
   {
     "id": "tiu-003",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Sebuah mobil menempuh jarak 240 km dari kota P ke kota Q dengan kecepatan 60 km/jam, lalu kembali dari Q ke P melalui jalan yang sama dengan kecepatan 40 km/jam.\nKecepatan rata-rata mobil selama perjalanan pulang-pergi adalah ... km/jam.",
     "options": [
       { "key": "A", "text": "48" },
@@ -59,7 +59,7 @@
   {
     "id": "tiu-004",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Perbandingan umur ayah dan umur anak adalah 5 : 2. Jika selisih umur mereka 27 tahun, maka umur ayah adalah ... tahun.",
     "options": [
       { "key": "A", "text": "36" },
@@ -78,7 +78,7 @@
   {
     "id": "tiu-005",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Andi dapat menyelesaikan suatu pekerjaan dalam 10 hari, sedangkan Budi dalam 15 hari. Keduanya bekerja bersama selama 3 hari, kemudian Andi berhenti sehingga sisa pekerjaan dikerjakan Budi sendiri.\nBudi masih memerlukan waktu ... hari untuk menyelesaikan sisa pekerjaan.",
     "options": [
       { "key": "A", "text": "5" },
@@ -97,7 +97,7 @@
   {
     "id": "tiu-006",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Tiga lampu isyarat menyala berkedip masing-masing setiap 12 detik, 18 detik, dan 30 detik. Pada detik ke-0 ketiganya menyala bersamaan.\nBerapa kali ketiganya kembali menyala bersamaan antara detik ke-1 sampai detik ke-900 (termasuk detik ke-900)?",
     "options": [
       { "key": "A", "text": "3" },
@@ -116,7 +116,7 @@
   {
     "id": "tiu-007",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Harga 3 pensil dan 2 buku tulis adalah Rp19.000, sedangkan harga 2 pensil dan 3 buku tulis adalah Rp21.000.\nHarga 1 pensil dan 1 buku tulis adalah ...",
     "options": [
       { "key": "A", "text": "Rp6.000" },
@@ -135,7 +135,7 @@
   {
     "id": "tiu-008",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-deret-angka",
     "stem": "Jumlah 20 suku pertama dari deret 5 + 9 + 13 + 17 + ... adalah ...",
     "options": [
       { "key": "A", "text": "840" },
@@ -154,7 +154,7 @@
   {
     "id": "tiu-009",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Rina menabung Rp5.000.000 di sebuah koperasi dengan bunga tunggal 8% per tahun.\nSetelah 9 bulan, jumlah tabungan Rina (modal ditambah bunga) adalah ...",
     "options": [
       { "key": "A", "text": "Rp5.300.000" },
@@ -173,7 +173,7 @@
   {
     "id": "tiu-010",
     "component": "TIU",
-    "topic": "numerik",
+    "topic": "numerik-soal-cerita",
     "stem": "Sebanyak 40 liter larutan alkohol berkadar 25% dicampur dengan 10 liter alkohol murni (kadar 100%).\nKadar alkohol campuran tersebut adalah ...",
     "options": [
       { "key": "A", "text": "28%" },

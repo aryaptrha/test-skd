@@ -11,7 +11,9 @@
 - [ ] **(Manual, opsional)** Ambil Kepmen PANRB 674/2026 dari JDIH untuk memastikan format 2026 sama dengan 2024. Tanpa ini profil memakai `verified2026: false`.
 - [ ] **(Manual, opsional)** Jalankan simulasi `cat.bkn.go.id/simulasi` dan kirim tangkapan layarnya. Hasilnya hanya mengubah flag `ui` di profil.
 - [ ] Buat profil `content/profiles/bpk-cpns-2026-umum.json` dengan `verified2026: false`.
-- [ ] Petakan topik 20 soal TIU yang ada ke slug resmi dan perbarui verifier.
+- [x] Petakan topik 20 soal TIU yang ada ke slug resmi (verifier sudah memakai daftar slug).
+- [ ] Tambah soal `numerik-perbandingan-kuantitatif` (belum ada satu pun).
+- [ ] Tinjau ulang 16 soal yang masuk `numerik-soal-cerita`. Pemetaan itu catch-all dan bisa terlalu banyak.
 - [ ] Jangan implementasikan pembanding seri; aturannya tidak ditemukan di sumber.
 - [ ] Inisialisasi proyek Vite + React + TypeScript dengan Hono di Workers, D1, dan Cloudflare Access.
 

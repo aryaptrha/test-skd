@@ -10,6 +10,14 @@ import { createHash } from "node:crypto";
 import { join, resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 
+// Slug resmi TIU numerik (Kepmen PANRB 321/2024, Diktum KEDUA b.2). Akan pindah ke profil ujian.
+const TOPIK_NUMERIK = new Set([
+  "numerik-berhitung",
+  "numerik-deret-angka",
+  "numerik-perbandingan-kuantitatif",
+  "numerik-soal-cerita",
+]);
+
 const qDir = "content/questions";
 const files = process.argv.length > 2
   ? process.argv.slice(2)
@@ -101,7 +109,7 @@ for (const q of questions) {
   if (seenIds.has(id)) err(id, "id duplikat");
   seenIds.add(id);
   if (q.component !== "TIU") err(id, "component harus TIU");
-  if (q.topic !== "numerik") err(id, "topic harus numerik");
+  if (!TOPIK_NUMERIK.has(q.topic)) err(id, `topic "${q.topic}" bukan slug resmi TIU numerik`);
   if (!q.stem?.trim()) err(id, "stem kosong");
   if (!q.explanation?.trim()) err(id, "explanation kosong");
   if (!Array.isArray(q.options) || q.options.length !== 5) err(id, "harus 5 opsi");
@@ -132,6 +140,10 @@ for (const q of questions) {
 const dist = {};
 for (const q of questions) dist[q.correct] = (dist[q.correct] ?? 0) + 1;
 console.log("\nSebaran kunci:", JSON.stringify(dist));
+const topics = {};
+for (const q of questions) topics[q.topic] = (topics[q.topic] ?? 0) + 1;
+console.log("Sebaran topik:", JSON.stringify(topics));
+for (const slug of TOPIK_NUMERIK) if (!topics[slug]) console.log(`Catatan: belum ada soal untuk ${slug}`);
 if (errors.length) {
   console.error("\nGAGAL:\n" + errors.map((e) => " - " + e).join("\n"));
   process.exit(1);
